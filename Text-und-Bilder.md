@@ -12,7 +12,7 @@ unverändert.*
 
 ## Einstellungsdialog: Text
 
-![Einstellungsdialog des Solax-Textwidgets mit Bild und zwei Live-Platzhaltern](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-text.png?v=2)
+![Einstellungsdialog des Solax-Textwidgets mit Bild und zwei Live-Platzhaltern](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-text.png?v=15532f1)
 
 *Vom Anwender bereitgestellter Einstellungsdialog zum oben gezeigten Widget
 „Solax SK SU 500 E“. Proportional verkleinert, ohne den Inhalt zu verändern.*
