@@ -12,10 +12,30 @@ unverändert.*
 
 ## Einstellungsdialog: Text
 
-![Einstellungsdialog des Textwidgets mit WYSIWYG-Werkzeugleiste](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-text.png)
+![Einstellungsdialog des Solax-Textwidgets mit Bild und zwei Live-Platzhaltern](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-text.png?v=2)
 
-*Der echte Einstellungsdialog zeigt hier einen separaten neutralen Beispieltext
-mit Live-Platzhalter, nicht den Inhalt der Anwenderaufnahme.*
+*Vom Anwender bereitgestellter Einstellungsdialog zum oben gezeigten Widget
+„Solax SK SU 500 E“. Proportional verkleinert, ohne den Inhalt zu verändern.*
+
+### Vom Editor zur fertigen Anzeige
+
+Im Dialog siehst du dieselben Inhalte wie in der Widgetaufnahme darüber:
+
+1. Im Feld **Titel** steht „Solax SK SU 500 E“. Mit **Titel anzeigen** blendest
+   du die Widgettitelzeile ein oder aus.
+2. Das Wechselrichterbild ist links angeordnet; der Beschreibungstext fließt
+   rechts daneben. Über **Bild** öffnest du den Assetmanager. Ein eingefügtes
+   Bild kannst du anklicken, ausrichten und in der Größe ändern.
+3. Die beiden **grünen Bausteine** im Text stehen für aktuelle FHEM-Werte.
+   Im Editor siehst du Device, Reading und Filter; in der fertigen Anzeige
+   stehen an diesen Stellen die aktuellen Zahlen mit Einheit.
+4. Über **Farbe** formatierst du markierten Text bzw. einen markierten
+   Platzhalter. So lassen sich die Live-Werte wie in der fertigen Aufnahme
+   rot hervorheben.
+5. **Speichern** übernimmt deine Änderungen in den Entwurf. Nach dem
+   Veröffentlichen erscheinen sie in der normalen Ansicht.
+   **Abbrechen** verwirft die Dialogänderungen; **Widget löschen** entfernt
+   den gesamten Textbaustein, nicht die Bilddatei im Assetmanager.
 
 ## Text bearbeiten
 
@@ -43,14 +63,21 @@ Im Editor erscheint ein grüner Baustein:
 - Entf entfernt ihn.
 - Die umgebende Textformatierung lässt sich wie bei anderem Text verwenden.
 
-Beispiel für einen Satz:
+Die beiden Platzhalter aus dem Solax-Beispiel:
 
 ```text
-Im Garten sind es {{Garten:temperature|round(1)|suffix( °C)}}.
+{{virtualSolar:pv_total_power|suffix( W)}}
+{{virtualSolar:EnergyTotal|round(2)|suffix( kWh)}}
 ```
 
-In der normalen Ansicht wird der Platzhalter durch den aktuellen Wert ersetzt.
-`Garten` ist ein Beispiel-Device.
+Der erste liefert die aktuelle Leistung in W, der zweite den Energieertrag
+mit zwei Nachkommastellen und der Einheit kWh. In der Widgetaufnahme oben
+siehst du dafür **0 W** und **48126.26 kWh**. Das sind die Werte zum Zeitpunkt
+der Aufnahme; im Betrieb werden sie durch die jeweils aktuellen Werte ersetzt.
+
+`virtualSolar`, `pv_total_power` und `EnergyTotal` gehören zum gezeigten
+Anwenderbeispiel. Wähle in deiner Installation die passenden Devices und
+Readings aus. Eine angehängte Einheit rechnet den Readingwert nicht um.
 
 Details zu Filtern und Schreibweisen: [Platzhalter und HTML](Platzhalter-und-HTML).
 
