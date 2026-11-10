@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-labelledby="title description">
+  <title id="title">Schematisches fhem-cms-Dashboard</title>
+  <desc id="description">Neutrales Gestaltungsbeispiel mit Navigation, Temperatur, Uhr, Fensterstatus, Licht und Energiewerten. Alle Werte sind erfunden.</desc>
+  <style>
+    text { font-family:Arial,sans-serif; fill:#e8eef8 }
+    .title { font-size:29px; font-weight:bold }
+    .label { font-size:18px; fill:#b4c3d9 }
+    .value { font-size:54px; font-weight:bold }
+    .body { font-size:21px }
+    .tile { fill:#1b2b42; stroke:#415773; stroke-width:2 }
+    .muted { fill:#a9bdd7; font-size:17px }
+  </style>
+  <rect width="1120" height="680" fill="#101c2d"/>
+  <text x="40" y="52" class="title">Mein Zuhause</text>
+  <text x="40" y="82" class="muted">Eine mögliche Seitenaufteilung mit fiktiven Werten</text>
+  <rect x="40" y="110" width="1040" height="60" rx="14" class="tile"/>
+  <rect x="52" y="120" width="166" height="40" rx="10" fill="#3c70aa"/>
+  <text x="93" y="147" class="body">Start</text>
+  <text x="268" y="147" class="body">Wohnen</text>
+  <text x="460" y="147" class="body">Energie</text>
+  <text x="935" y="147" class="label">Navigation</text>
+  <rect x="40" y="194" width="332" height="176" rx="18" class="tile"/>
+  <text x="60" y="228" class="label">Außentemperatur</text>
+  <text x="92" y="309" class="value">18,6 <tspan font-size="28">°C</tspan></text>
+  <rect x="394" y="194" width="332" height="176" rx="18" class="tile"/>
+  <text x="414" y="228" class="label">Uhr und Datum</text>
+  <text x="444" y="299" class="value">14:32</text>
+  <text x="449" y="340" class="body">Dienstag, 10. November</text>
+  <rect x="748" y="194" width="332" height="176" rx="18" class="tile"/>
+  <text x="768" y="228" class="label">Fenster Wohnen</text>
+  <rect x="799" y="252" width="54" height="66" rx="5" fill="none" stroke="#90d5bb" stroke-width="5"/>
+  <path d="M826 254v62M800 284h51" stroke="#90d5bb" stroke-width="4"/>
+  <text x="882" y="294" class="body">Geschlossen</text>
+  <rect x="40" y="392" width="510" height="210" rx="18" class="tile"/>
+  <text x="60" y="427" class="label">Schnellzugriff – LinkWidget</text>
+  <rect x="60" y="450" width="220" height="128" rx="12" fill="#2a4667"/>
+  <path d="M133 513l28-25 28 25v38h-56z" fill="#a3c6f0"/>
+  <text x="127" y="475" class="body">Wohnen</text>
+  <rect x="298" y="450" width="232" height="128" rx="12" fill="#35504c"/>
+  <path d="M416 489l-22 35h18l-7 29 31-41h-20l12-23z" fill="#a4dfac"/>
+  <text x="375" y="475" class="body">Energie</text>
+  <rect x="572" y="392" width="508" height="210" rx="18" class="tile"/>
+  <text x="592" y="427" class="label">PV-Leistung – Beispielwert</text>
+  <text x="672" y="505" class="value">2,4 <tspan font-size="28">kW</tspan></text>
+  <path d="M598 559l49-13 48 7 48-38 48 13 48-26 48 17 48-8 52-45" fill="none" stroke="#90d5bb" stroke-width="4"/>
+  <text x="40" y="647" class="muted">Schematische Illustration · keine echte Produktaufnahme · keine privaten Installationsdaten</text>
+</svg>

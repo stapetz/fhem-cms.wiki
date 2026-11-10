@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560" role="img" aria-labelledby="title description">
+  <title id="title">Entwurf, Vorschau und Live</title>
+  <desc id="description">Editoränderungen landen im Entwurf. Die Vorschau zeigt ihn. Veröffentlichen übernimmt ihn nach Live und sichert den alten Live-Stand. Assetaktionen gelten unabhängig davon sofort.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L8 3L0 6" fill="#79b8f4"/></marker></defs>
+  <style>
+    text { font-family:Arial,sans-serif; fill:#18334d }
+    .heading { font-size:30px; font-weight:bold }
+    .title { font-size:24px; font-weight:bold }
+    .body { font-size:19px }
+    .small { font-size:17px; fill:#46617b }
+    .box { fill:#eef5ff; stroke:#5484b4; stroke-width:2 }
+    .arrow { stroke:#79b8f4; stroke-width:4; marker-end:url(#arrow); fill:none }
+  </style>
+  <rect width="1120" height="560" fill="#fff"/>
+  <text x="40" y="54" class="heading">Ändern, prüfen, veröffentlichen</text>
+  <text x="40" y="85" class="small">Konfiguration und Dateien haben unterschiedliche Speicherabläufe.</text>
+  <rect x="40" y="136" width="260" height="120" rx="16" class="box"/>
+  <text x="66" y="177" class="title">Editor</text>
+  <text x="66" y="210" class="body">Widgets und Seiten</text>
+  <text x="66" y="238" class="body">bearbeiten / speichern</text>
+  <path d="M302 197H389" class="arrow"/>
+  <rect x="400" y="136" width="280" height="120" rx="16" class="box"/>
+  <text x="426" y="177" class="title">Entwurf</text>
+  <text x="426" y="210" class="body">Noch nicht auf der</text>
+  <text x="426" y="238" class="body">veröffentlichten Homepage</text>
+  <path d="M682 197H785" class="arrow"/>
+  <text x="740" y="120" text-anchor="middle" class="small">Veröffentlichen</text>
+  <rect x="800" y="136" width="280" height="120" rx="16" fill="#edf8ef" stroke="#4d9262" stroke-width="2"/>
+  <text x="826" y="177" class="title">Live / Homepage</text>
+  <text x="826" y="210" class="body">Neuer Stand sichtbar</text>
+  <text x="826" y="238" class="body">Alter Live-Stand gesichert</text>
+  <path d="M540 258V304" class="arrow"/>
+  <rect x="400" y="318" width="280" height="82" rx="14" class="box"/>
+  <text x="426" y="351" class="title">Vorschau</text>
+  <text x="426" y="380" class="body">Entwurf ohne Werkzeuge</text>
+  <text x="44" y="335" class="body">Entwurf verwerfen:</text>
+  <text x="44" y="366" class="small">Entfernt nur den Entwurf.</text>
+  <text x="44" y="392" class="small">Live bleibt unverändert.</text>
+  <rect x="40" y="436" width="1040" height="86" rx="14" fill="#fff4dd" stroke="#b48b3a" stroke-width="2"/>
+  <text x="60" y="469" class="title">Assetmanager: sofort wirksam</text>
+  <text x="60" y="501" class="body">Uploads, Ordner, Namen, Verschieben und Löschen sind nicht Teil des Seitenentwurfs.</text>
+</svg>

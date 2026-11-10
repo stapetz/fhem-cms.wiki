@@ -1,0 +1,76 @@
+# Updates und Versionen
+
+## Stabile Version aktualisieren
+
+Für den produktiven Einsatz die Quelle **`main`** verwenden:
+
+```text
+update all https://raw.githubusercontent.com/stapetz/fhem-cms/main/controls_fhem-cms.txt
+shutdown restart
+```
+
+Falls die Quelle noch nicht registriert ist, vorher einmal:
+
+```text
+update add https://raw.githubusercontent.com/stapetz/fhem-cms/main/controls_fhem-cms.txt
+```
+
+Prüfen Sie das FHEM-Updateprotokoll und danach das Internal `VERSION`.
+Browserseiten anschließend vollständig neu laden; ein noch geöffneter Tab
+kann alte JavaScript-Dateien behalten.
+
+## Wann reicht rebuild?
+
+| Änderung | Vorgehen |
+|---|---|
+| Das Perl-Modul oder zugehörige Perl-Helfer haben sich geändert | FHEM neu starten; zusätzliches `rebuild` ist normalerweise nicht nötig. |
+| Ausschließlich Frontenddateien wurden geändert | `set CMS rebuild`, danach Browser hart neu laden. |
+| Umfang unklar | Releasehinweise beachten; nach einem vollständigen Modulupdate neu starten. |
+
+```text
+set CMS rebuild
+```
+
+`rebuild` erneuert die generierte Startseite und die Versionsparameter der
+Assetlinks. Es löscht weder Seiten noch Entwurf oder Backups.
+Dieselbe Neuerzeugung erfolgt bei einem FHEM-Neustart.
+
+## Entwicklungsstände
+
+`dev` dient ausdrücklich Tests und kann unfertige Funktionen enthalten.
+Ein `-dev` im Versionsnamen kennzeichnet einen Entwicklungsstand.
+Für produktive Installationen nicht versehentlich beide Quellen parallel
+für dieselben Dateien verwenden.
+
+Nur wenn Sie bewusst einen Teststand installieren möchten:
+
+```text
+update all https://raw.githubusercontent.com/stapetz/fhem-cms/dev/controls_fhem-cms.txt
+shutdown restart
+```
+
+Ein anschließender Wechsel auf `main` ist kein garantierter Daten-Rollback.
+Bei geänderten Datenformaten kann eine vollständige zusammengehörige
+Sicherung erforderlich sein.
+
+## Version 1.6.1
+
+- LinkWidget mit mehreren Bild-/Textlinks und grafischem innerem Raster.
+- Gemeinsamer Assetmanager für Bilder und Dokumente.
+- Ordner, Mehrfachupload, Drag-and-drop, Vorschau und EXIF.
+- Verwendungsschutz und vereinheitlichte Dialoge.
+- Einheitliche Titeldarstellung im Textwidget.
+
+Nicht enthalten sind die spätere Assetsuche und die vollständige deutsche/
+englische Gerätehilfe. Das Wiki beschreibt keine dieser offenen Arbeiten
+als bereits verfügbar.
+
+## Wenn das Update nichts lädt
+
+Kurz nach einer Veröffentlichung muss die Controls-Datei noch automatisch
+erzeugt werden. Einige Minuten später erneut prüfen; bei Bedarf Proxy- oder
+Browsercache berücksichtigen. Keine einzelne Moduldatei ohne ihre zugehörigen
+Frontenddateien austauschen.
+
+Weiter: [Fehlerhilfe](Fehlerhilfe-und-FAQ) ·
+[Sicherungen und Umstellung](Sicherungen-und-Umstellung)
