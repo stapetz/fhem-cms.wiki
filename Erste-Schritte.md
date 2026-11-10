@@ -21,7 +21,7 @@ Falls eine alte Installation **Jetzt umstellen** anbietet, zunächst die
 7. Mit **Speichern** bestätigen.
 
 Device- und Reading-Namen sind Beispiele, keine automatisch angelegten
-Sensoren. Wählen Sie die tatsächlichen Namen aus Ihrer FHEM-Installation.
+Sensoren. Wähle die tatsächlichen Namen aus deiner FHEM-Installation.
 
 ## 3. Größe und Position anpassen
 
@@ -30,14 +30,14 @@ Beide Änderungen rasten im Seitenraster ein.
 Die Werkzeuge erscheinen auf Mausgeräten beim Überfahren oder Tastaturfokus,
 auf Touchgeräten ohne Hover dauerhaft.
 
-Warten Sie, bis die Speicherung abgeschlossen ist. Die Änderung liegt nun
+Warte, bis die Speicherung abgeschlossen ist. Die Änderung liegt nun
 als **Entwurf** vor.
 
 ## 4. Eine Überschrift ergänzen
 
 Ein **Textwidget** hinzufügen, eine Überschrift und einen kurzen Einleitungstext
 eingeben, speichern und oberhalb der Anzeige platzieren.
-Eine große Seitentitelzeile entsteht nicht automatisch; Sie gestalten sie selbst.
+Eine große Seitentitelzeile entsteht nicht automatisch; du gestaltest sie selbst.
 
 ## 5. Vorschau prüfen
 

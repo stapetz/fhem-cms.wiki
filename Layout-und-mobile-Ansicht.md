@@ -43,7 +43,7 @@ Seite nach oben und links.
 - Lücken können zugunsten der Reihenfolge bestehen bleiben.
 - Die Anordnung landet sofort im Entwurf, nicht in Live.
 
-Nutzen Sie das nach dem Entfernen großer Kacheln oder nach manuellen Umbauten.
+Nutze das nach dem Entfernen großer Kacheln oder nach manuellen Umbauten.
 
 ## Desktop und Browserzoom
 
@@ -72,7 +72,7 @@ Auch die gewählte Rasterdichte bestimmt nicht, ob die schmale Ansicht aktiv ist
 ## Geräte-Vorschau
 
 Oben rechts im Editor ein Smartphone-, Tablet- oder Desktopprofil wählen.
-Die Drehfunktion wechselt Hoch-/Querformat. Damit prüfen Sie den responsiven
+Die Drehfunktion wechselt Hoch-/Querformat. Damit prüfst du den responsiven
 Entwurf, ohne Desktoppositionen zu überschreiben.
 
 Zum eigentlichen Positionieren wieder in den normalen Editor wechseln:

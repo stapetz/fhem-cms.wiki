@@ -79,7 +79,7 @@ Die ausgewählten Readings müssen zur erwarteten Vorzeichenkonvention passen:
 - **Positiv:** Einspeisung bzw. Batterie lädt, grüner Ring.
 
 Das CMS übernimmt die Werte der Geräte; es kennt nicht automatisch jede
-Herstellerkonvention. Prüfen Sie Netzbezug und Batterieladung an einem bekannten
+Herstellerkonvention. Prüfe Netzbezug und Batterieladung an einem bekannten
 Betriebszustand. Gegebenenfalls bereits in FHEM ein passendes Reading bereitstellen.
 
 Die W-/kW-Auswahl steuert die Behandlung der Leistungsreadings.

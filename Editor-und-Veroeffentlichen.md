@@ -46,7 +46,7 @@ Nach dem Veröffentlichen bestehende Homepage-/Vorschaufenster neu laden.
 Hochgeladene Dateien, Ordneränderungen, Umbenennungen, Verschiebungen und
 Löschungen gelten **sofort**, unabhängig vom Entwurf.
 
-Beispiel: Sie laden im LinkWidget-Dialog ein Bild hoch und brechen den
+Beispiel: Du lädst im LinkWidget-Dialog ein Bild hoch und brichst den
 Widgetdialog ab. Der Link wird nicht gespeichert, die hochgeladene Datei
 bleibt jedoch im Assetmanager.
 

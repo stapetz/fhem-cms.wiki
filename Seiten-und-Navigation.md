@@ -9,9 +9,9 @@ eines CMS-Devices. Sie ist nicht nur eine unveränderliche Leiste am Seitenrand.
 2. Das **Stiftsymbol** öffnen.
 3. Im Dialog **Navigation bearbeiten** die Seiten verwalten.
 
-Je Seite können Sie Dateiname, Seitentitel, Navigationsbeschriftung,
+Je Seite kannst du Dateiname, Seitentitel, Navigationsbeschriftung,
 Sichtbarkeit und Größe der Navigationsschaltfläche einstellen.
-Über **Neue Seite erstellen** ergänzen Sie weitere Seiten.
+Über **Neue Seite erstellen** ergänzt du weitere Seiten.
 
 ### Reihenfolge
 
@@ -70,7 +70,7 @@ Die Prüfung reagiert auch auf Drehen, neue Beschriftungen und geladene Schrifte
 
 ## Interne Links
 
-Seiten werden über Hash-Routen wie `#/start` aufgerufen. Verwenden Sie für
+Seiten werden über Hash-Routen wie `#/start` aufgerufen. Verwende für
 Linkkacheln die Seitenauswahl des [LinkWidgets](LinkWidget), statt Seitenpfade
 unnötig von Hand zu pflegen. Beim Umbenennen einer Seitendatei werden dessen
 interne Seitenverweise automatisch mitgeführt.

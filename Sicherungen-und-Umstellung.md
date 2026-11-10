@@ -15,7 +15,7 @@ gelöschte Assetdatei nicht zurück.
 
 Die Pfade stehen unter [Dateien und Befehle](Dateien-und-Befehle).
 Für konsistente externe Sicherungen Schreibzugriffe vermeiden bzw. die
-FHEM-Instanz passend zu Ihrem Sicherungsverfahren anhalten.
+FHEM-Instanz passend zu deinem Sicherungsverfahren anhalten.
 
 ## Automatische Konfigurationsbackups
 
@@ -34,7 +34,7 @@ Backup und keine Prüfung auf Wiederherstellbarkeit.
 
 Ein vorhandener Entwurf muss für diese Wiederherstellung vorher veröffentlicht
 oder verworfen werden. Nicht unüberlegt veröffentlichen, nur um die Sperre zu lösen:
-entscheiden Sie fachlich, welcher Stand erhalten bleiben soll.
+entscheide fachlich, welcher Stand erhalten bleiben soll.
 
 **Eine ausgewählte Entwurfssicherung wird nicht automatisch als Entwurf
 wiederhergestellt.** Der Restore ersetzt den Live-Stand.
@@ -106,6 +106,6 @@ Code-, Asset- und Datenstand verwenden und zunächst isoliert testen.
 `version5draft`, `migrationcommit` und weitere zustandsgebundene
 Transaktionsbefehle sind Schnittstellen der Oberfläche.
 Die alten direkten `config`-/`draft`-Schreibwege sind für Schema 5 nicht
-der unterstützte Bearbeitungsweg. Verwenden Sie die Dialoge.
+der unterstützte Bearbeitungsweg. Verwende die Dialoge.
 
 [Updates](Updates-und-Versionen) · [Fehlerhilfe](Fehlerhilfe-und-FAQ)

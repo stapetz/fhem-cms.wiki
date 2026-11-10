@@ -15,7 +15,7 @@ Falls die Quelle noch nicht registriert ist, vorher einmal:
 update add https://raw.githubusercontent.com/stapetz/fhem-cms/main/controls_fhem-cms.txt
 ```
 
-Prüfen Sie das FHEM-Updateprotokoll und danach das Internal `VERSION`.
+Prüfe das FHEM-Updateprotokoll und danach das Internal `VERSION`.
 Browserseiten anschließend vollständig neu laden; ein noch geöffneter Tab
 kann alte JavaScript-Dateien behalten.
 
@@ -42,7 +42,7 @@ Ein `-dev` im Versionsnamen kennzeichnet einen Entwicklungsstand.
 Für produktive Installationen nicht versehentlich beide Quellen parallel
 für dieselben Dateien verwenden.
 
-Nur wenn Sie bewusst einen Teststand installieren möchten:
+Nur wenn du bewusst einen Teststand installieren möchtest:
 
 ```text
 update all https://raw.githubusercontent.com/stapetz/fhem-cms/dev/controls_fhem-cms.txt

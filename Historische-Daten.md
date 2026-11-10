@@ -75,7 +75,7 @@ blockieren. Bei großen Datenbanken:
 - Zunächst kurze Zeiträume wählen.
 - Grobe Granularität verwenden.
 - Nicht unnötig viele Jahresdiagramme gleichzeitig öffnen.
-- Datenbank und Abfragezeiten auf Ihrer Installation beobachten.
+- Datenbank und Abfragezeiten auf deiner Installation beobachten.
 
 Eine Diagrammvergrößerung ersetzt keine effizientere Datenquelle.
 

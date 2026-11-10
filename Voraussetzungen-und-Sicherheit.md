@@ -22,10 +22,10 @@ können erreichbare Benutzer unter Umständen Geräte schalten und Inhalte ände
 **Weder eine ausgeblendete Navigation noch die Homepage ohne Editor ist eine
 Zugriffssperre.** Der Parameter `?mode=edit` ist nur eine Ansichtsumschaltung.
 
-Richten Sie die FHEM-Anmeldung und die passenden Rechte ein, bevor Sie die
-Oberfläche produktiv oder außerhalb eines vertrauenswürdigen Netzes einsetzen.
-Die genaue Konfiguration hängt von Ihren FHEMWEB- und `allowed`-Devices ab.
-Verwenden Sie dafür die zu Ihrer Installation passende FHEM-Dokumentation.
+Richte die FHEM-Anmeldung und die passenden Rechte ein, bevor du die
+Oberfläche produktiv oder außerhalb eines vertrauenswürdigen Netzes einsetzt.
+Die genaue Konfiguration hängt von deinen FHEMWEB- und `allowed`-Devices ab.
+Verwende dafür die zu deiner Installation passende FHEM-Dokumentation.
 
 ### Beispiel für die Zuordnung eines allowed-Devices
 
@@ -52,11 +52,11 @@ Netze einen geschützten Transport verwenden.
 ## Dateien und Metadaten
 
 Dokumente werden nur als Download angeboten. Formatprüfung ersetzt keinen
-Virenscanner. Öffnen Sie nur vertrauenswürdige Dokumente.
+Virenscanner. Öffne nur vertrauenswürdige Dokumente.
 
 EXIF-Daten können Kamera-, Zeit- und **GPS-Informationen** enthalten. Das CMS liest
-sie lokal im Browser, entfernt sie aber nicht aus der Originaldatei. Entfernen
-Sie sensible Metadaten vor einem Upload, wenn andere Nutzer Zugriff erhalten.
+sie lokal im Browser, entfernt sie aber nicht aus der Originaldatei. Entferne
+deshalb sensible Metadaten vor einem Upload, wenn andere Nutzer Zugriff erhalten.
 
 ## Vor Änderungen sichern
 

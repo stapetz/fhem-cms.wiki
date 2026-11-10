@@ -2,7 +2,7 @@
 
 Das Beispiel beschreibt einen möglichen Aufbau mit **erfundenen Namen und
 Messwerten**. Die genannten Sensoren/Aktoren werden dadurch nicht in FHEM angelegt.
-Wählen Sie in Ihrer Installation passende vorhandene Devices.
+Wähle in deiner Installation passende vorhandene Devices.
 
 ## Zielbild
 

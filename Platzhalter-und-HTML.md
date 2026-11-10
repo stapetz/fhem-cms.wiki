@@ -27,7 +27,7 @@ die unten beschriebene Attributform.
 | `{{Garten:@name}}` | Technischer Device-Name. |
 | `{{Garten:@type}}` | Device-Typ. |
 
-Die Namen sind Beispiele und müssen in Ihrer Installation existieren.
+Die Namen sind Beispiele und müssen in deiner Installation existieren.
 Für Device-Namen sind Buchstaben, Ziffern, `_`, `.` und `-` vorgesehen.
 Je Kachel sind höchstens **20 verschiedene Devices** möglich.
 

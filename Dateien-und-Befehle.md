@@ -38,7 +38,7 @@ stillschweigend als neue leere Installation ersetzt. Zuerst Sicherung prüfen.
 
 ## Häufige lesende Befehle
 
-`CMS` jeweils durch Ihren CMS-Device-Namen ersetzen.
+`CMS` jeweils durch deinen CMS-Device-Namen ersetzen.
 
 | Befehl | Zweck |
 |---|---|

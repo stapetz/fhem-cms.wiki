@@ -5,8 +5,8 @@ Die Befehle gehören in die FHEM-Befehlszeile, nicht in ein Betriebssystemtermin
 
 ## 1. Voraussetzungen prüfen
 
-Lesen Sie [Voraussetzungen und Sicherheit](Voraussetzungen-und-Sicherheit).
-Erstellen Sie eine vollständige Sicherung Ihrer FHEM-Installation.
+Lies [Voraussetzungen und Sicherheit](Voraussetzungen-und-Sicherheit).
+Erstelle eine vollständige Sicherung deiner FHEM-Installation.
 
 ## 2. Updatequelle hinzufügen und Dateien laden
 
@@ -29,8 +29,8 @@ Nach dem Neustart:
 define CMS fhemcms
 ```
 
-`CMS` ist ein Beispielname. Wählen Sie bei Bedarf einen anderen Namen und
-verwenden Sie ihn in allen folgenden Befehlen. Erlaubt sind Buchstaben,
+`CMS` ist ein Beispielname. Wähle bei Bedarf einen anderen Namen und
+verwende ihn in allen folgenden Befehlen. Erlaubt sind Buchstaben,
 Ziffern, Punkt, Unterstrich und Bindestrich.
 
 Das Device erscheint standardmäßig im Raum **FHEM CMS**.
@@ -44,7 +44,7 @@ Die FHEM-Konfiguration anschließend wie üblich speichern.
 | **Zeige Homepage** | Veröffentlichten Stand öffnen. |
 | `get CMS url` | Relativen Pfad zur Homepage anzeigen. |
 
-Die Einbindung erfolgt unter Ihrem FHEMWEB-Pfad. Bei einem üblichen Webnamen
+Die Einbindung erfolgt unter deinem FHEMWEB-Pfad. Bei einem üblichen Webnamen
 `fhem` und Device `CMS` ist das beispielsweise:
 
 ```text
@@ -52,8 +52,8 @@ Die Einbindung erfolgt unter Ihrem FHEMWEB-Pfad. Bei einem üblichen Webnamen
 /fhem/fhem-cms/CMS/index.html?mode=edit
 ```
 
-Host, Port, FHEMWEB-Webname und Device hängen von Ihrer Installation ab.
-Verwenden Sie bevorzugt die erzeugten Device-Links.
+Host, Port, FHEMWEB-Webname und Device hängen von deiner Installation ab.
+Verwende bevorzugt die erzeugten Device-Links.
 
 ## 5. Ergebnis kontrollieren
 

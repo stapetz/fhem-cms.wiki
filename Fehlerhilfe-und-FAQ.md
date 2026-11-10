@@ -3,7 +3,7 @@
 ## Zuerst kontrollieren
 
 1. Installierte Version im Internal **VERSION** am CMS-Device ansehen.
-2. Prüfen, ob Sie `main` oder bewusst `dev` verwenden.
+2. Prüfen, ob du `main` oder bewusst `dev` verwendest.
 3. Nach Modulupdate FHEM neu starten und Browser vollständig neu laden.
 4. Fehlermeldung im Dialog und FHEM-Log lesen.
 5. Bei unklarem Schreibstatus zuerst erneut laden, nicht mehrfach speichern.

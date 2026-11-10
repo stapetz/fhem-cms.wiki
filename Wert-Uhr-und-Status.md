@@ -21,7 +21,7 @@ Es liest nur und sendet keine Gerätebefehle.
 | Reading | Dessen Temperaturreading |
 | Einheit | `°C` |
 
-Die tatsächlichen Namen aus Ihrer FHEM-Installation auswählen.
+Die tatsächlichen Namen aus deiner FHEM-Installation auswählen.
 Für Gesamtenergie die Einheit des zugrunde liegenden Readings prüfen:
 `kWh` als Text ist keine automatische Wh-/kWh-Umrechnung.
 
