@@ -77,6 +77,10 @@ Andere Filter wie `round(1)` bleiben erhalten.
 *Echtes HTML-Widget mit fiktiven Live-Werten und eigener Inhaltsüberschrift;
 die zusätzliche Widgettitelzeile ist in diesem Beispiel ausgeblendet.*
 
+### Einstellungsdialog: Freies HTML
+
+![Einstellungsdialog des Widgets Freies HTML](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-html.png)
+
 Unter **Bearbeiten → Widget hinzufügen → Freies HTML** einen erlaubten
 HTML-Inhalt eingeben. Kein vollständiges HTML-Dokument mit `html`, `head`
 oder eigenen Skripten einfügen.

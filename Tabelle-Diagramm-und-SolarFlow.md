@@ -6,6 +6,13 @@
 
 *Echte Widgetdarstellung mit fiktiven Readingwerten und Summenzeile.*
 
+### Einstellungsdialog: Tabelle
+
+![Einstellungsdialog des Tabellenwidgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-tabelle.png)
+
+*Der Dialog zeigt für die Übersicht eine Readingzeile. Weitere Zeilen legst du
+mit „Reading hinzufügen“ an; die Widgetaufnahme darüber zeigt drei Zeilen.*
+
 Die Tabelle fasst mehrere Readings zusammen, etwa Energiezähler oder
 Temperaturen verschiedener Räume.
 
@@ -42,6 +49,10 @@ Einheitenbeschriftungen führen keine Umrechnung aus.
 
 *Synthetische Messreihe im echten Diagrammwidget, einschließlich Min-/Max-Band.*
 
+### Einstellungsdialog: Diagramm
+
+![Einstellungsdialog des Diagrammwidgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-diagramm.png)
+
 Ein Liniendiagramm zeigt den Verlauf eines **geloggten numerischen Readings**.
 Aktuelle Readings allein erzeugen keine rückwirkende Historie.
 
@@ -70,6 +81,10 @@ Einrichtung und Leistungsgrenzen: [Historische Daten](Historische-Daten).
 ![Screenshot des SolarFlow-Widgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-solarflow.png)
 
 *Fiktives Beispiel: PV 2400 W, Haus 900 W, Einspeisung 500 W und Batterieladung 1000 W.*
+
+### Einstellungsdialog: SolarFlow
+
+![Einstellungsdialog des SolarFlow-Widgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-solarflow.png)
 
 SolarFlow stellt Leistungen zwischen PV, Haus, Netz und Batterie sowie einen
 optionalen Batterieladestand dar.

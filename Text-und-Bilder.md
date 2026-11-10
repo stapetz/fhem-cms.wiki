@@ -3,9 +3,19 @@
 Das Textwidget verbindet redaktionelle Inhalte mit Bildern und aktuellen
 FHEM-Werten. Geeignet für Raumüberschriften, Erklärungen, Tabellen und Anleitungen.
 
-![Screenshot des Textwidgets mit formatiertem Inhalt und Live-Platzhalter](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-text.png)
+![Textwidget mit Solax-Bild, formatiertem Text und Live-Werten](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-text.png?v=2)
 
-*Echtes Widget aus Version 1.6.1 mit neutralem Beispieltext und fiktivem Temperaturwert.*
+*Vom Anwender bereitgestellte Aufnahme: Bild und Text stehen nebeneinander,
+Live-Werte sind farbig hervorgehoben. Für die Dokumentation proportional
+verkleinert und in denselben dunklen Bildrahmen eingebettet; der Inhalt bleibt
+unverändert.*
+
+## Einstellungsdialog: Text
+
+![Einstellungsdialog des Textwidgets mit WYSIWYG-Werkzeugleiste](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-text.png)
+
+*Der echte Einstellungsdialog zeigt hier einen separaten neutralen Beispieltext
+mit Live-Platzhalter, nicht den Inhalt der Anwenderaufnahme.*
 
 ## Text bearbeiten
 

@@ -6,6 +6,10 @@
 
 *Echtes Widget aus Version 1.6.1 mit fiktiven Beispieldaten im dunklen Theme.*
 
+### Einstellungsdialog: Wert
+
+![Einstellungsdialog des Wertwidgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-wert.png)
+
 1. **Wert** hinzufügen.
 2. Device auswählen.
 3. Reading aus der Liste auswählen.
@@ -35,6 +39,10 @@ Für Gesamtenergie die Einheit des zugrunde liegenden Readings prüfen:
 
 *Beispiel der digitalen Uhr mit Datum; weitere Darstellungsvarianten sind einstellbar.*
 
+### Einstellungsdialog: Uhr
+
+![Einstellungsdialog des Uhrwidgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-uhr.png)
+
 Als digitale Uhr, digitale Uhr mit Datum oder Analoguhr darstellbar.
 Sekunden, Datum und Wochentag lassen sich ergänzend einblenden.
 
@@ -47,6 +55,10 @@ Anzeigegeräts kontrollieren.
 ![Screenshot des Statuswidgets mit Fenstersymbol](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-status.png)
 
 *Echtes Statuswidget mit einem neutralen Beispielicon für ein geschlossenes Fenster.*
+
+### Einstellungsdialog: Status-Symbol
+
+![Einstellungsdialog des Statuswidgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-status.png)
 
 Ein Reading wird anhand von Zuordnungen in ein Symbol mit Farbe übersetzt.
 

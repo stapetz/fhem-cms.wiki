@@ -9,6 +9,10 @@ Ideal für bildgestützte Raumwahl, Schnellzugriffe und Dokumentationen.
 *Echtes Widget aus Version 1.6.1: zwei interne Seitenlinks und ein externer Link,
 hier bewusst ohne optionale Kachelbilder.*
 
+## Einstellungsdialog: LinkWidget
+
+![Einstellungsdialog des LinkWidgets mit innerem Raster und Linkeigenschaften](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-links.png)
+
 ## Anlegen
 
 1. **Bearbeiten → Widget hinzufügen → LinkWidget** öffnen.

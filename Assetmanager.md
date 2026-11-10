@@ -3,6 +3,15 @@
 Der Assetmanager ist die gemeinsame Ablage des aktuellen CMS-Devices.
 Textwidget und LinkWidget verwenden dieselben Bilder und Dokumente.
 
+Die folgenden Aufnahmen zeigen den **echten Assetmanager aus Version 1.6.1**
+mit einem isolierten Beispielkatalog. Dateien, Verwendungen und EXIF-Werte sind
+Beispiele; keine produktiven Dateien werden gezeigt oder verändert.
+
+![Assetmanager mit Ordnern, Bildern, Dokument und Uploadauswahl](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/assetmanager-overview.png)
+
+*Übersicht im Stammordner: Ordner direkt öffnen, neue Ordner anlegen oder
+mehrere Dateien in den geöffneten Ordner hochladen.*
+
 ## Öffnen
 
 - **Datei → Assetmanager**: Dateien verwalten, ohne sie unmittelbar einzufügen.
@@ -68,6 +77,11 @@ Die physischen Dateien behalten ihre **Hash-Dateinamen**.
 Umbenennen verändert keine eingebundenen Bild-/Dokumentadressen.
 Es ist keine Umstellung auf echte Dateinamen im Dateisystem vorgesehen.
 
+![Assetmanager mit ausgewähltem Bild und Dateidetails rechts](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/assetmanager-detail.png)
+
+*Rechts siehst du die Bildvorschau, den Namen mit geschützter Endung und die
+Aktionen Umbenennen, Verschieben, Verwendungen anzeigen und Löschen.*
+
 ## Verschieben
 
 1. Ein Asset auswählen.
@@ -80,6 +94,11 @@ Ein weiterer Speichern-Knopf ist nicht notwendig.
 Nicht gespeicherte Änderungen im Namensfeld werden dabei nicht übernommen.
 Nach Erfolg wird das Asset im Zielordner gezeigt.
 Abbrechen der Zielauswahl verschiebt nichts.
+
+![Grafischer Zielordnerdialog zum Verschieben eines Assets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/assetmanager-move.png)
+
+*Ordner und Inhalte im selben Fenster; „Diesen Ordner verwenden“ führt das
+Verschieben unmittelbar aus.*
 
 ## Bildvorschau und EXIF
 
@@ -99,12 +118,21 @@ Vorhandene EXIF-Daten in JPEG-/PNG-Bildern werden lokal im Browser gelesen:
 Es erfolgt keine Übertragung an einen externen Metadatendienst und keine
 Bereinigung der Originaldatei. Sensible Standortdaten vor Upload selbst entfernen.
 
+![EXIF-Popup mit synthetischen Kamera- und Datumsinformationen](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/assetmanager-exif.png)
+
+*Das i-Symbol der Vorschau öffnet dieses Popup. Hier sind ausschließlich
+synthetische Kamera-/Datumswerte zu sehen, keine echten Standortdaten.*
+
 ## Verwendungen prüfen und löschen
 
 **Verwendungen anzeigen** öffnet ein Popup mit Fundstellen:
 **Live oder Entwurf, Seite und Widget**.
 Auch eine leere Liste wird ausdrücklich gemeldet.
 Die Schließen-Schaltfläche steht rechts.
+
+![Popup mit den Verwendungen eines Assets in Live und Entwurf](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/assetmanager-usage.png)
+
+*Beispielhafte Fundstellen nennen Quelle, Seite und Widget.*
 
 **Löschen** öffnet einen Bestätigungsdialog.
 Abbrechen und Löschen stehen rechts und verwenden dieselbe Standarddarstellung.
@@ -146,6 +174,11 @@ Unter **Administration: Dateitypen und Speichergrenzen**:
 Aktive Web-/Skriptformate wie HTML, SVG und JavaScript bleiben gesperrt.
 Ein später gesperrter Typ wird nicht aus dem Bestand gelöscht.
 Ein niedrigeres Limit löscht ebenfalls nichts, kann aber neue Uploads verhindern.
+
+![Assetmanager mit aufgeklappter Administration für Dateitypen und Speichergrenzen](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/assetmanager-admin.png)
+
+*Die Administration bündelt erlaubte Dateitypen sowie Einzeldatei- und
+Gesamtspeichergrenzen.*
 
 Technische Obergrenzen:
 

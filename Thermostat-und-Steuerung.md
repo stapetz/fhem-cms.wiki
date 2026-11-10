@@ -10,6 +10,10 @@
 
 *Echtes Widget aus Version 1.6.1 mit fiktiven Temperatur-, Ventil- und Batteriewerten.*
 
+### Einstellungsdialog: Thermostat
+
+![Einstellungsdialog des Thermostatwidgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-thermostat.png)
+
 ### Einrichten
 
 1. **Thermostat** hinzufügen oder ein vorhandenes Widget bearbeiten.
@@ -48,9 +52,14 @@ aufgeteilt, um den vorhandenen Platz zu nutzen.
 
 ## Schalter
 
-![Screenshot des Schalterwidgets im Zustand An](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-schalter.png)
+![Screenshot des Schalterwidgets im Zustand An](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-schalter.png?v=2)
 
-*Beispiel mit Standardsymbol und eingeblendeter Beschriftung.*
+*Aktuelle Standarddarstellung „Nur Symbol“ mit eingebautem An-Symbol.
+Die optionale Beschriftung ist ausgeblendet.*
+
+### Einstellungsdialog: Schalter
+
+![Einstellungsdialog des Schalterwidgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-schalter.png)
 
 Device, Zustandsreading (häufig `state`) sowie die Befehle für **An** und **Aus**
 auswählen. Die verfügbaren Befehle richten sich nach FHEM und dem Device.
@@ -64,9 +73,14 @@ geschaltet.
 
 ## Taster
 
-![Screenshot des Tasterwidgets zum Umschalten](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-taster.png)
+![Screenshot des Tasterwidgets zum Umschalten](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-taster.png?v=2)
 
-*Beispiel für einen Toggle-Taster mit Symbol und Beschriftung; kein reales Gerät verbunden.*
+*Toggle-Taster in der aktuellen Standarddarstellung „Nur Symbol“ mit
+eingebauten Umschaltpfeilen; kein reales Gerät verbunden.*
+
+### Einstellungsdialog: Taster
+
+![Einstellungsdialog des Tasters mit Toggle-Befehl](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-taster.png)
 
 Device und einen **Befehl ohne Parameter** auswählen, zum Beispiel einen vom
 Device angebotenen `toggle`, `on` oder `up`.
@@ -91,6 +105,10 @@ Aus-Icon gesetzt ist. Gespeicherte Beschriftungen bleiben beim Ausblenden erhalt
 ![Screenshot des Schiebereglerwidgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-regler.png)
 
 *Beispiel eines vom Device angebotenen `pct`-Sliders von 0 bis 100.*
+
+### Einstellungsdialog: Schieberegler
+
+![Einstellungsdialog des Schiebereglers](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-regler.png)
 
 Das Device muss in seiner Set-Liste einen Slider deklarieren, beispielsweise:
 
