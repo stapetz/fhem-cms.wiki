@@ -4,6 +4,11 @@ Ein LinkWidget enthält **1 bis 200 Linkkacheln**. Jede kann zu einer internen
 CMS-Seite, einer externen Webseite oder einem Dokument führen.
 Ideal für bildgestützte Raumwahl, Schnellzugriffe und Dokumentationen.
 
+![Screenshot des LinkWidgets mit drei Linkkacheln](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-links.png)
+
+*Echtes Widget aus Version 1.6.1: zwei interne Seitenlinks und ein externer Link,
+hier bewusst ohne optionale Kachelbilder.*
+
 ## Anlegen
 
 1. **Bearbeiten → Widget hinzufügen → LinkWidget** öffnen.

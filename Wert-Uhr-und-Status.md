@@ -2,6 +2,10 @@
 
 ## Wert: ein Reading im Mittelpunkt
 
+![Screenshot des Wertwidgets mit Temperaturanzeige](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-wert.png)
+
+*Echtes Widget aus Version 1.6.1 mit fiktiven Beispieldaten im dunklen Theme.*
+
 1. **Wert** hinzufügen.
 2. Device auswählen.
 3. Reading aus der Liste auswählen.
@@ -27,6 +31,10 @@ Für Gesamtenergie die Einheit des zugrunde liegenden Readings prüfen:
 
 ## Uhr / Datum
 
+![Screenshot des Uhrwidgets mit Datum](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-uhr.png)
+
+*Beispiel der digitalen Uhr mit Datum; weitere Darstellungsvarianten sind einstellbar.*
+
 Als digitale Uhr, digitale Uhr mit Datum oder Analoguhr darstellbar.
 Sekunden, Datum und Wochentag lassen sich ergänzend einblenden.
 
@@ -35,6 +43,10 @@ FHEM-Zeitreading. Bei falscher Zeit daher Uhrzeit und Zeitzone des
 Anzeigegeräts kontrollieren.
 
 ## Status-Symbol
+
+![Screenshot des Statuswidgets mit Fenstersymbol](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-status.png)
+
+*Echtes Statuswidget mit einem neutralen Beispielicon für ein geschlossenes Fenster.*
 
 Ein Reading wird anhand von Zuordnungen in ein Symbol mit Farbe übersetzt.
 

@@ -2,6 +2,10 @@
 
 ## Tabelle
 
+![Screenshot des Tabellenwidgets mit Energiebeispielen](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-tabelle.png)
+
+*Echte Widgetdarstellung mit fiktiven Readingwerten und Summenzeile.*
+
 Die Tabelle fasst mehrere Readings zusammen, etwa Energiezähler oder
 Temperaturen verschiedener Räume.
 
@@ -34,6 +38,10 @@ Einheitenbeschriftungen führen keine Umrechnung aus.
 
 ## Diagramm
 
+![Screenshot des Diagrammwidgets mit Temperaturverlauf](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-diagramm.png)
+
+*Synthetische Messreihe im echten Diagrammwidget, einschließlich Min-/Max-Band.*
+
 Ein Liniendiagramm zeigt den Verlauf eines **geloggten numerischen Readings**.
 Aktuelle Readings allein erzeugen keine rückwirkende Historie.
 
@@ -58,6 +66,10 @@ zu Mittelwert, Minimum und Maximum zusammengefasst. Abfrageergebnisse sind
 Einrichtung und Leistungsgrenzen: [Historische Daten](Historische-Daten).
 
 ## SolarFlow
+
+![Screenshot des SolarFlow-Widgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-solarflow.png)
+
+*Fiktives Beispiel: PV 2400 W, Haus 900 W, Einspeisung 500 W und Batterieladung 1000 W.*
 
 SolarFlow stellt Leistungen zwischen PV, Haus, Netz und Batterie sowie einen
 optionalen Batterieladestand dar.

@@ -3,6 +3,10 @@
 Das Textwidget verbindet redaktionelle Inhalte mit Bildern und aktuellen
 FHEM-Werten. Geeignet für Raumüberschriften, Erklärungen, Tabellen und Anleitungen.
 
+![Screenshot des Textwidgets mit formatiertem Inhalt und Live-Platzhalter](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-text.png)
+
+*Echtes Widget aus Version 1.6.1 mit neutralem Beispieltext und fiktivem Temperaturwert.*
+
 ## Text bearbeiten
 
 1. **Bearbeiten → Widget hinzufügen → Text** wählen.

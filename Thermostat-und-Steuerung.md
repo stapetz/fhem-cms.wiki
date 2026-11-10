@@ -6,6 +6,10 @@
 
 ## Thermostat
 
+![Screenshot des Thermostatwidgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-thermostat.png)
+
+*Echtes Widget aus Version 1.6.1 mit fiktiven Temperatur-, Ventil- und Batteriewerten.*
+
 ### Einrichten
 
 1. **Thermostat** hinzufügen oder ein vorhandenes Widget bearbeiten.
@@ -44,6 +48,10 @@ aufgeteilt, um den vorhandenen Platz zu nutzen.
 
 ## Schalter
 
+![Screenshot des Schalterwidgets im Zustand An](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-schalter.png)
+
+*Beispiel mit Standardsymbol und eingeblendeter Beschriftung.*
+
 Device, Zustandsreading (häufig `state`) sowie die Befehle für **An** und **Aus**
 auswählen. Die verfügbaren Befehle richten sich nach FHEM und dem Device.
 
@@ -55,6 +63,10 @@ Ein Klick in der normalen Ansicht schaltet. Im Bearbeitungsmodus wird nicht
 geschaltet.
 
 ## Taster
+
+![Screenshot des Tasterwidgets zum Umschalten](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-taster.png)
+
+*Beispiel für einen Toggle-Taster mit Symbol und Beschriftung; kein reales Gerät verbunden.*
 
 Device und einen **Befehl ohne Parameter** auswählen, zum Beispiel einen vom
 Device angebotenen `toggle`, `on` oder `up`.
@@ -75,6 +87,10 @@ Bei einem Schalter gilt ein eigenes An-Icon auch für Aus, solange kein eigenes
 Aus-Icon gesetzt ist. Gespeicherte Beschriftungen bleiben beim Ausblenden erhalten.
 
 ## Schieberegler
+
+![Screenshot des Schiebereglerwidgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-regler.png)
+
+*Beispiel eines vom Device angebotenen `pct`-Sliders von 0 bis 100.*
 
 Das Device muss in seiner Set-Liste einen Slider deklarieren, beispielsweise:
 

@@ -3,6 +3,11 @@
 Widgets über **Bearbeiten → Widget hinzufügen** einfügen. Die Suche erleichtert
 die Auswahl. Einstellungen später über den Stift am Widget öffnen.
 
+Auf den verlinkten Beschreibungsseiten findest du zu **jedem der 13 Widgettypen
+einen Screenshot**. Die Aufnahmen zeigen die echten Komponenten aus Version
+1.6.1 mit neutralen Beispieldaten, keine privaten Geräte. Größe, Theme,
+Titelanzeige und weitere Einstellungen können deine Darstellung verändern.
+
 | Widget | Aufgabe | Geräte bedienen? | Anleitung |
 |---|---|---|---|
 | Wert | Ein einzelnes Reading groß anzeigen. | Nein | [Wert](Wert-Uhr-und-Status) |
