@@ -14,7 +14,7 @@ Bei einer neuen, leeren Konfiguration erscheint der **Einrichtungsassistent**:
 
 ![Einrichtungsassistent mit Beispieldaten](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/einrichtungsassistent-start.png)
 
-* **Leer beginnen:** Die Oberfläche selbst gestalten.
+* **Mit leerer Startseite fortfahren:** Die Oberfläche selbst gestalten.
 * **Räume und Geräte auswählen:** Räume und Geräte auswählen, die Vorschau
   prüfen und das Ergebnis ausdrücklich als Entwurf übernehmen.
 * **Magic - auf gut Glück:** Einen Entwurf aus erkannten Geräten erzeugen.
@@ -27,7 +27,7 @@ Geräte steuern. Die Abbildungen zeigen ausschließlich erfundene Testdaten.
 
 ![Raumauswahl mit Beispieldaten](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/einrichtungsassistent-raeume.png)
 
-Die folgenden Schritte beschreiben den manuellen Ausbau nach **Leer beginnen**
+Die folgenden Schritte beschreiben den manuellen Ausbau mit leerer Startseite
 oder einer bereits bestehenden Einrichtung.
 
 ## 2. Ein Wert-Widget hinzufügen
