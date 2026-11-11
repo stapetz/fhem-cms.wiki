@@ -38,6 +38,8 @@ werden. Die letzte verbleibende Seite kann nicht einfach entfernt werden.
 
 - **Horizontal:** Die Navigationspunkte bilden eine Zeile.
 - **Vertikal:** Die Punkte stehen untereinander.
+- Der aktive Punkt wird über die Hintergrundfarbe hervorgehoben; Schriftstil
+  und Breite bleiben unverändert.
 - Die Navigation selbst am Rastergriff verschieben und unten rechts skalieren.
 - Beim Speichern eines Ausrichtungswechsels wird ihre äußere Größe passend
   zu den Punkten auf Rasterzellen aufgerundet.

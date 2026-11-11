@@ -53,6 +53,18 @@ Ein anschließender Wechsel auf `main` ist kein garantierter Daten-Rollback.
 Bei geänderten Datenformaten kann eine vollständige zusammengehörige
 Sicherung erforderlich sein.
 
+## Version 1.7.0
+
+- Erststart-Assistent für leere CMS-Konfigurationen mit manueller Auswahl,
+  Vorschau und einem begrenzten Magic-Modus.
+- Erkannte Thermostate, Schalter und Messwerte werden passend vorgeschlagen;
+  SolaxModbus-SolarFlow verwendet nur eindeutig zugeordnete Readings.
+- Der Assistent speichert einen Entwurf und veröffentlicht nicht.
+- Die Hervorhebung aktiver Navigationspunkte verändert deren Breite nicht.
+
+Automatische Temperaturverläufe sind nicht enthalten und werden separat
+weiterentwickelt.
+
 ## Version 1.6.1
 
 - LinkWidget mit mehreren Bild-/Textlinks und grafischem innerem Raster.

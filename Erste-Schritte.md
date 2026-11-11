@@ -10,6 +10,26 @@ Am CMS-Device **CMS starten** wählen. Die Werkzeugleiste enthält die Menüs
 Falls eine alte Installation **Jetzt umstellen** anbietet, zunächst die
 [Umstellungsanleitung](Sicherungen-und-Umstellung) lesen.
 
+Bei einer neuen, leeren Konfiguration erscheint der **Einrichtungsassistent**:
+
+![Einrichtungsassistent mit Beispieldaten](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/einrichtungsassistent-start.png)
+
+* **Leer beginnen:** Die Oberfläche selbst gestalten.
+* **Räume und Geräte auswählen:** Räume und Geräte auswählen, die Vorschau
+  prüfen und das Ergebnis ausdrücklich als Entwurf übernehmen.
+* **Magic - auf gut Glück:** Einen Entwurf aus erkannten Geräten erzeugen.
+  Magic berücksichtigt höchstens acht Räume mit je acht Widgets; nicht
+  erkannte Geräte können später von Hand ergänzt werden.
+
+Der Assistent veröffentlicht keine Änderungen. Nach `purge` und Neuanlage
+eines Devices kann er erneut erscheinen. Erzeugte Bedienelemente können reale
+Geräte steuern. Die Abbildungen zeigen ausschließlich erfundene Testdaten.
+
+![Raumauswahl mit Beispieldaten](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/einrichtungsassistent-raeume.png)
+
+Die folgenden Schritte beschreiben den manuellen Ausbau nach **Leer beginnen**
+oder einer bereits bestehenden Einrichtung.
+
 ## 2. Ein Wert-Widget hinzufügen
 
 1. **Bearbeiten → Widget hinzufügen** öffnen.

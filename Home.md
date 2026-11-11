@@ -6,8 +6,8 @@ fhem-cms verbindet die Geräte und Readings von FHEM mit einem grafischen
 Seiteneditor. Aus Anzeigen, Bedienelementen, Texten, Bildern und Links entsteht
 eine persönliche Oberfläche für Rechner, Tablet und Smartphone.
 
-Dieses Wiki beschreibt die **stabile Version 1.6.1** und den aktuellen
-Schema-5-Editor. Stand: **10. November 2026**. Entwicklungsfunktionen sind
+Dieses Wiki beschreibt die **stabile Version 1.7.0** und den aktuellen
+Schema-5-Editor. Entwicklungsfunktionen sind
 nicht automatisch Bestandteil der stabilen Version.
 
 ![Schematische Beispieloberfläche](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/beispiel-dashboard.png)

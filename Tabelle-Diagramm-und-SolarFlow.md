@@ -98,6 +98,10 @@ optionalen Batterieladestand dar.
 - Fehlt das Hausverbrauchsreading, wird der Hausverbrauch berechnet.
 - Ohne Netz-/Batteriereading entfällt die jeweilige Station.
 
+Für mit Magic vorgeschlagene SolaxModbus-Geräte bleibt diese Berechnung
+zunächst ausgeschaltet, wenn sich der Hausverbrauch nicht eindeutig zuordnen
+lässt. Sie kann in der Widget-Konfiguration bewusst aktiviert werden.
+
 ### Vorzeichen und Einheiten
 
 Die ausgewählten Readings müssen zur erwarteten Vorzeichenkonvention passen:
