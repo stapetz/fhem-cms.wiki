@@ -12,8 +12,10 @@
 ### Oberfläche gestalten
 - [Editor und Veröffentlichen](Editor-und-Veroeffentlichen)
 - [Seiten und Navigation](Seiten-und-Navigation)
+- [Theme-Manager und Hintergrundbilder](Theme-Manager)
 - [Layout und mobile Ansicht](Layout-und-mobile-Ansicht)
 - [Widgetübersicht](Widgets)
+- [Anrufliste](Anrufliste)
 - [Wert, Uhr und Status](Wert-Uhr-und-Status)
 - [Thermostat und Steuerung](Thermostat-und-Steuerung)
 - [Tabelle, Diagramm, SolarFlow](Tabelle-Diagramm-und-SolarFlow)

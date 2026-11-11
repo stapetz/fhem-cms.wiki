@@ -53,6 +53,16 @@ Ein anschließender Wechsel auf `main` ist kein garantierter Daten-Rollback.
 Bei geänderten Datenformaten kann eine vollständige zusammengehörige
 Sicherung erforderlich sein.
 
+## Version 1.8.0
+
+- [Theme-Manager](Theme-Manager) mit Liquid Glass, OLED Black und Catppuccin
+  Mocha; das bisherige Dunkel heißt Forest Green.
+- Seitenbilder für alle Themes, optional gemeinsam, sowie Liquid-Effekt,
+  Transparenz und direkte Smartphone-Vorschau.
+- [Anrufliste](Anrufliste) für FB_CALLLIST mit konfigurierbaren Spalten und
+  1 bis 20 Anrufen.
+- Smartphone- und Tabletansichten ohne horizontalen Raster-Scrollbar.
+
 ## Version 1.7.0
 
 - Erststart-Assistent für leere CMS-Konfigurationen mit manueller Auswahl,

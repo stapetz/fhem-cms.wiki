@@ -3,10 +3,10 @@
 Widgets über **Bearbeiten → Widget hinzufügen** einfügen. Die Suche erleichtert
 die Auswahl. Einstellungen später über den Stift am Widget öffnen.
 
-Auf den verlinkten Beschreibungsseiten findest du zu **jedem der 13 Widgettypen
-eine Widgetaufnahme und einen Screenshot des Einstellungsdialogs**.
-Die Aufnahmen zeigen die echten Komponenten des aktuellen stabilen Stands
-**1.6.1** mit Beispieldaten. Die Textwidget-Aufnahme wurde vom Anwender
+Auf den verlinkten Beschreibungsseiten findest du Anleitungen zu allen 14
+Widgettypen. Für die bisherigen 13 Widgettypen gibt es Widgetaufnahmen und
+Screenshots der Einstellungsdialoge aus **1.6.1** mit Beispieldaten.
+Die Textwidget-Aufnahme wurde vom Anwender
 bereitgestellt; die übrigen Beispiele sind lokal ohne private Geräte erstellt.
 Größe, Theme, Titelanzeige und weitere Einstellungen können deine Darstellung
 verändern. Schalter und Toggle-Taster zeigen hier die Standarddarstellung
@@ -27,6 +27,7 @@ Alle Vorschaubilder sind gleich groß dargestellt. **Ein Klick auf das Bild
 | <a href="https://github.com/stapetz/fhem-cms/wiki/Tabelle-Diagramm-und-SolarFlow#tabelle"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/thumb-tabelle.png" width="160" alt="Tabellenwidget – zur Anleitung"></a> | [Tabelle](Tabelle-Diagramm-und-SolarFlow#tabelle) | Mehrere Readings mit optionaler Summe anzeigen. | Nein |
 | <a href="https://github.com/stapetz/fhem-cms/wiki/Tabelle-Diagramm-und-SolarFlow#diagramm"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/thumb-diagramm.png" width="160" alt="Diagrammwidget – zur Anleitung"></a> | [Diagramm](Tabelle-Diagramm-und-SolarFlow#diagramm) | Geloggte numerische Messwerte darstellen. | Nein |
 | <a href="https://github.com/stapetz/fhem-cms/wiki/Tabelle-Diagramm-und-SolarFlow#solarflow"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/thumb-solarflow.png" width="160" alt="SolarFlow – zur Anleitung"></a> | [SolarFlow](Tabelle-Diagramm-und-SolarFlow#solarflow) | Leistungen zwischen PV, Haus, Netz und Batterie zeigen. | Nein |
+| <a href="https://github.com/stapetz/fhem-cms/wiki/Anrufliste"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-anrufliste-1.8.0.png" width="160" alt="Anrufliste – zur Anleitung"></a> | [Anrufliste](Anrufliste) | Anrufe eines FB_CALLLIST-Devices mit wählbaren Spalten anzeigen. | Nein |
 | <a href="https://github.com/stapetz/fhem-cms/wiki/Text-und-Bilder"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/thumb-text.png" width="160" alt="Textwidget – zur Anleitung"></a> | [Text](Text-und-Bilder) | Formatierten Inhalt, Bilder und Live-Platzhalter kombinieren. | Nein |
 | <a href="https://github.com/stapetz/fhem-cms/wiki/Platzhalter-und-HTML#freies-html-einrichten"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/thumb-html.png" width="160" alt="HTML-Widget – zur Anleitung"></a> | [Freies HTML](Platzhalter-und-HTML#freies-html-einrichten) | Bereinigtes HTML mit Live-Werten darstellen. | Keine freien Skripte |
 | <a href="https://github.com/stapetz/fhem-cms/wiki/LinkWidget"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/thumb-links.png" width="160" alt="LinkWidget – zur Anleitung"></a> | [LinkWidget](LinkWidget) | Interne/externe Ziele oder Dokumente als Kacheln anbieten. | Navigation/Download |

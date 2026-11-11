@@ -6,7 +6,7 @@ fhem-cms verbindet die Geräte und Readings von FHEM mit einem grafischen
 Seiteneditor. Aus Anzeigen, Bedienelementen, Texten, Bildern und Links entsteht
 eine persönliche Oberfläche für Rechner, Tablet und Smartphone.
 
-Dieses Wiki beschreibt die **stabile Version 1.7.0** und den aktuellen
+Dieses Wiki beschreibt die **stabile Version 1.8.0** und den aktuellen
 Schema-5-Editor. Entwicklungsfunktionen sind
 nicht automatisch Bestandteil der stabilen Version.
 
@@ -14,6 +14,14 @@ nicht automatisch Bestandteil der stabilen Version.
 
 *Die Grafik ist ein Gestaltungsbeispiel mit erfundenen Daten, kein Screenshot
 einer produktiven Installation.*
+
+## Neu: Theme-Manager
+
+Mit **Forest Green, Hell, Liquid Glass, OLED Black und Catppuccin Mocha**
+gestaltest du dein CMS unter **Bearbeiten → Seiteneinstellungen**. Bilder
+können pro Seite oder gemeinsam verwendet werden; die Smartphone-Vorschau
+zeigt Änderungen direkt. [Theme-Manager und Hintergrundbilder](Theme-Manager)
+erklärt auch die Liquid-Glass-Regler und das Veröffentlichen.
 
 ## Neu hier?
 
@@ -29,8 +37,8 @@ einer produktiven Installation.*
 |---|---|
 | Einführung | [Systemidee](Systemidee), [Begriffe](Begriffe), [Voraussetzungen und Sicherheit](Voraussetzungen-und-Sicherheit) |
 | Einrichtung | [Installation](Installation), [Updates und Versionen](Updates-und-Versionen), [Erste Schritte](Erste-Schritte) |
-| Gestaltung | [Editor und Veröffentlichen](Editor-und-Veroeffentlichen), [Seiten und Navigation](Seiten-und-Navigation), [Layout und mobile Ansicht](Layout-und-mobile-Ansicht) |
-| Widgets | [Übersicht](Widgets), [Wert, Uhr und Status](Wert-Uhr-und-Status), [Thermostat und Steuerung](Thermostat-und-Steuerung), [Tabelle, Diagramm und SolarFlow](Tabelle-Diagramm-und-SolarFlow) |
+| Gestaltung | [Editor und Veröffentlichen](Editor-und-Veroeffentlichen), [Theme-Manager](Theme-Manager), [Seiten und Navigation](Seiten-und-Navigation), [Layout und mobile Ansicht](Layout-und-mobile-Ansicht) |
+| Widgets | [Übersicht](Widgets), [Anrufliste](Anrufliste), [Wert, Uhr und Status](Wert-Uhr-und-Status), [Thermostat und Steuerung](Thermostat-und-Steuerung), [Tabelle, Diagramm und SolarFlow](Tabelle-Diagramm-und-SolarFlow) |
 | Inhalte | [Text und Bilder](Text-und-Bilder), [Platzhalter und freies HTML](Platzhalter-und-HTML), [LinkWidget](LinkWidget), [Assetmanager](Assetmanager) |
 | Betrieb | [Historische Daten](Historische-Daten), [Sicherungen und Umstellung](Sicherungen-und-Umstellung), [Dateien und Befehle](Dateien-und-Befehle), [Fehlerhilfe und FAQ](Fehlerhilfe-und-FAQ) |
 | Praxis | [Beispielprojekt](Beispielprojekt) |

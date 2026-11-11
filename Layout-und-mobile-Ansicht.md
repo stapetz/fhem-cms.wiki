@@ -4,13 +4,15 @@
 
 Unter **Bearbeiten → Seiteneinstellungen**:
 
-- Helles oder dunkles **Theme** wählen.
+- **Theme** aus Forest Green, Hell, Liquid Glass, OLED Black und Catppuccin Mocha wählen.
 - Widgetrahmen ein-/ausblenden.
 - Globale **Titelausrichtung** links, zentriert oder rechts festlegen.
 - Die **Rastergröße** wählen: 12, 24, 48, 96 oder 192 Spalten.
 
 Die gemeinsamen Einstellungen wirken auf alle Seiten dieses CMS-Devices.
 Sie werden als Entwurf gespeichert und erst durch Veröffentlichen live.
+Hintergrundbilder, Liquid-Glass-Regler und die direkte Smartphone-Vorschau
+beschreibt der [Theme-Manager](Theme-Manager).
 
 ### Widgettitel
 
@@ -60,6 +62,8 @@ Werkzeugleiste bleibt außerhalb dieses Inhaltsrasters.
 
 Bis einschließlich **600 Pixel Inhaltsbreite** ordnen Homepage und Vorschau
 die Widgets automatisch in Leserichtung mit Zeilenumbruch an.
+Smartphone- und Tabletansichten sowie deren Geräte-Vorschau sind an die
+verfügbare Breite angepasst, sodass kein horizontaler Raster-Scrollbar entsteht.
 Kleine Kacheln erhalten dort mindestens ein Viertel der Bezugsbreite und
 6 rem Höhe. Das gespeicherte Seitenverhältnis bleibt maßgeblich.
 
