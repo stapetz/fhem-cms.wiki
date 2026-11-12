@@ -18,6 +18,43 @@ Drei Seiten:
 
 *Gestaltungsbeispiel, keine exakte Abbildung des Editors.*
 
+## Echte Seiten aus der Praxis
+
+Die folgenden Aufnahmen vom 12.11.2026 stammen aus der vom Entwickler für
+die Dokumentation freigegebenen CMS-Instanz. Sie zeigen den Funktionsstand
+zu 1.9.0. Es wurden nur Seiten geöffnet, keine Geräte geschaltet oder Inhalte
+verändert. Die oben und unten beschriebenen Beispielnamen bleiben davon
+unabhängige Vorschläge.
+
+### Startseite
+
+![Startseite mit Thermostaten, Uhr, Bildlinks und Verlauf](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/cms-start-1.9.0.png)
+
+Mehrere Widgettypen teilen das volle Seitenraster. Die Homeserver-Kachel
+zeigt mehrere Bild-/Textlinks innerhalb eines einzigen LinkWidgets.
+
+### Thermometer und Live-Text
+
+![Thermometer-Unterseite mit Thermostat, Text und Messwerten](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/cms-thermometer-1.9.0.png)
+
+Ein Textwidget kombiniert Bild, Formatierung und aktuelle Readingwerte.
+Thermostat und Messwertanzeigen stehen daneben.
+
+### Weitere Widgets
+
+![Unterseite mit Uhr, Schalter, Taster, Regler, Status und Tabelle](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/cms-widgets-1.9.0.png)
+
+Die unterschiedlich großen Widgets sind frei auf dem Raster angeordnet.
+Die Darstellung von Einheiten und Tabellen ist der aktuelle Stand; geplante
+Typografieverbesserungen sind nicht als bereits umgesetzt zu verstehen.
+
+### Energieübersicht
+
+![Solaranlage mit SolarFlow, Leistungstabelle und Temperaturverlauf](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/cms-solar-1.9.0.png)
+
+SolarFlow zeigt die vorhandenen Leistungswerte. Eine Tabelle bündelt die
+PV-Stränge, ein Diagramm den Temperaturverlauf.
+
 ## 1. Grundstruktur
 
 1. [Installieren](Installation) und CMS-Device öffnen.

@@ -102,6 +102,34 @@ Verschieben unmittelbar aus.*
 
 ## Bildvorschau und EXIF
 
+### Neu in 1.9.0: Bildbearbeitung und Varianten
+
+Beim ausgewählten Bild werden Dateiname, Dateigröße und **Breite × Höhe in
+Pixeln** gezeigt. Original und Varianten sind einzeln auswählbar.
+**Bild bearbeiten** öffnet die lokale Bildbearbeitung:
+
+1. Zum Zuschneiden das Crop-Werkzeug einschalten. Einen Rahmen aufziehen,
+   innen verschieben oder an den acht Griffen skalieren, per Maus oder Touch.
+2. **Seitenverhältnis beibehalten** erscheint kompakt erst beim aktiven
+   Zuschneidewerkzeug. Pfeiltasten bewegen die Auswahl, Umschalt in größeren Schritten.
+3. **OK** bestätigt den Ausschnitt, **Abbrechen** verwirft ihn.
+4. Die Ausgabegröße darf den Ausschnitt verkleinern, nicht vergrößern.
+   Zum reinen Verkleinern muss das Zuschneidewerkzeug nicht aktiviert werden.
+5. Erst **Variante erstellen** speichert eine neue Datei. Das Original bleibt erhalten.
+
+PNG/JPEG behalten ihr Format; ein statisches GIF wird als PNG gespeichert.
+Animationen werden abgewiesen. Grenzen: 8192 Pixel pro Seite, 16 Megapixel und
+die konfigurierten Uploadlimits. Metadaten werden nicht in Varianten übernommen.
+Beim Verschieben folgt die Variantengruppe dem Original; beim Löschen des
+Originals bleiben Varianten eigenständige Bilder. Der Verwendungsschutz gilt
+pro Datei. Assetänderungen wirken sofort und nicht erst beim Veröffentlichen.
+
+**Schließen** und gegebenenfalls **Auswählen** stehen über der eingeklappten
+Administration. **Neu laden** liegt dort für Änderungen aus anderen Fenstern
+oder einen erneuten Ladeversuch; eigene Änderungen erscheinen automatisch.
+
+### Vorschau und Metadaten
+
 Ausgewählte Bilder erscheinen rechts nochmals als Vorschau.
 Beim Überfahren steht **Bild in voller Größe anschauen**.
 Ein Klick öffnet das Original in einem neuen Tab.

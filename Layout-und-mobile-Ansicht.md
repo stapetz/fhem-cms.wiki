@@ -53,22 +53,28 @@ Bei gleicher Inhaltsbreite zeigen Editor, Vorschau und Homepage dieselben
 Desktoppositionen und Proportionen. Navigation und Widgets skalieren gemeinsam
 mit der Fensterbreite.
 
-Browserzoom wird nicht durch vollständiges Einpassen aufgehoben:
-Hineinzoomen vergrößert, Hinauszoomen verkleinert die Darstellung.
-Reicht der Platz nicht, kann der Rasterbereich seitlich scrollen; die
-Werkzeugleiste bleibt außerhalb dieses Inhaltsrasters.
+Seit Version 1.9.0 nutzt das Raster die gesamte verfügbare Inhaltsbreite,
+abzüglich normaler Außenabstände und Safe-Area-Ränder. Auch bei Browserzoom
+bleibt der präzise Editor vollständig eingepasst, ohne horizontalen
+Raster-Scrollbar. Das ersetzt bewusst das frühere Zoomverhalten mit breiterem
+Canvas. Ansicht und Vorschau können früher umbrechen; gespeicherte Positionen
+und Proportionen ändern sich durch Zoom oder Fenstergröße nicht.
 
 ## Smartphone und Tablet
 
-Bis einschließlich **600 Pixel Inhaltsbreite** ordnen Homepage und Vorschau
-die Widgets automatisch in Leserichtung mit Zeilenumbruch an.
+Auf schmalen Desktopansichten sowie in mobilen Ansichten ordnen Homepage und
+Vorschau die Widgets in Leserichtung mit Zeilenumbruch an.
 Smartphone- und Tabletansichten sowie deren Geräte-Vorschau sind an die
 verfügbare Breite angepasst, sodass kein horizontaler Raster-Scrollbar entsteht.
-Kleine Kacheln erhalten dort mindestens ein Viertel der Bezugsbreite und
-6 rem Höhe. Das gespeicherte Seitenverhältnis bleibt maßgeblich.
+Im schmalen Smartphone-Hochformat nutzen Widgets die gesamte verfügbare Breite;
+im kurzen Querformat erhalten sie mindestens 40 Prozent. Im weiteren mobilen
+Fluss gelten die responsiven Mindestgrößen; das gespeicherte Seitenverhältnis
+bleibt maßgeblich.
 
-Die Navigation steht in der schmalen Ansicht vor den Widgets; bei Platzmangel
-verwendet sie ihr aufklappbares Menü.
+Die Navigation steht vor den Widgets. Vertikale Navigation wird auf mobilen
+Geräten kompakt; horizontale Einträge werden bei knapper Höhe höchstens um
+20 Prozent verkleinert, bevor das Burger-Menü erscheint. Das geöffnete Menü
+liegt über den Widgets und belegt keinen zusätzlichen Rasterplatz.
 
 Das Drehen des Geräts verändert **keine gespeicherten Rasterpositionen**.
 Auch die gewählte Rasterdichte bestimmt nicht, ob die schmale Ansicht aktiv ist.
@@ -78,6 +84,7 @@ Auch die gewählte Rasterdichte bestimmt nicht, ob die schmale Ansicht aktiv ist
 Oben rechts im Editor ein Smartphone-, Tablet- oder Desktopprofil wählen.
 Die Drehfunktion wechselt Hoch-/Querformat. Damit prüfst du den responsiven
 Entwurf, ohne Desktoppositionen zu überschreiben.
+Escape schließt die Vorschau seit Version 1.9.0 auch bei Fokus in deren Inhalt.
 
 Zum eigentlichen Positionieren wieder in den normalen Editor wechseln:
 Dessen exaktes Raster bricht nicht automatisch um.

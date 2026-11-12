@@ -53,6 +53,26 @@ Ein anschließender Wechsel auf `main` ist kein garantierter Daten-Rollback.
 Bei geänderten Datenformaten kann eine vollständige zusammengehörige
 Sicherung erforderlich sein.
 
+## Version 1.9.0
+
+- [Seiten-Modals](LinkWidget) mit drei Größen, Livewerten und Schließen per
+  Kreuz, Escape oder Hintergrundklick ohne Seitenwechsel.
+- [Bildbearbeitung](Assetmanager) mit direktem Zuschnitt per Maus/Touch,
+  Verkleinerung und Varianten; Originale bleiben erhalten.
+- LinkWidget-Größe folgt den Kacheln. Bei Platzmangel zeigt eine Vorschau die
+  nötigen Verschiebungen; erst die ausdrückliche Bestätigung speichert.
+- Kachelbilder sind bereits im inneren Bearbeitungsraster sichtbar.
+- Gesamte Rasterbreite nutzbar; Browserzoom passt den Editor weiter ein, statt
+  einen horizontal scrollenden Canvas zu erzeugen.
+- Verbesserte mobile Navigation, Hoch-/Querformat und Safe-Area-Ränder.
+- Escape schließt die Geräte-Vorschau auch bei Fokus im Iframe.
+- `VERSION` wird auch bei fehlgeschlagener Initialisierung gesetzt; allein
+  belegt es keine erfolgreiche Initialisierung.
+
+Schema 5 bleibt erhalten. Neue optionale Link- und Assetfelder können von
+älteren Validatoren abgewiesen werden. Für Rollback Code, Konfiguration,
+Assetkatalog und Dateien als zusammengehörige Sicherung wiederherstellen.
+
 ## Version 1.8.0
 
 - [Theme-Manager](Theme-Manager) mit Liquid Glass, OLED Black und Catppuccin

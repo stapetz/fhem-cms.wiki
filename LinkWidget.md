@@ -29,7 +29,7 @@ Vor Speichern für jede Kachel das tatsächliche Ziel prüfen.
 
 | Ziel | Verhalten |
 |---|---|
-| **Interne CMS-Seite** | Auswahl aus vorhandenen Seiten; immer gleiches Fenster/Tab, aktueller Ansichtsmodus bleibt erhalten. |
+| **Interne CMS-Seite** | Auswahl aus vorhandenen Seiten; Seitenwechsel im gleichen Fenster oder Popup, aktueller Ansichtsmodus bleibt erhalten. |
 | **Externe Webseite** | Vollständige `http://`- oder `https://`-Adresse; gleiches Fenster, neuer Tab oder neues Fenster wählbar. |
 | **Dokument aus Assetmanager** | Dokument auswählen; wird als Download angeboten. |
 
@@ -38,6 +38,21 @@ erlaubt. Keine Kennwörter oder Zugriffstokens in Links eintragen.
 
 Ein „neues Fenster“ ist eine Anforderung an den Browser. Dessen Einstellungen
 können daraus einen Tab machen oder das Öffnen blockieren.
+
+## Interne Seite als Popup
+
+Seit Version 1.9.0 lässt sich bei internen Linkkacheln unter **Öffnen als**
+**Popup (Modal)** statt Seitenwechsel wählen. Die Größen klein, mittel und groß
+passen sich an die verfügbare Fläche an. Die bestehende Zielseite erscheint
+mit Livewerten über der Hauptseite, ohne deren Seitenkontext zu verlassen.
+
+**×**, Escape und ein Klick außerhalb schließen das Popup. Klicks im Inhalt
+schließen es nicht. Ein weiteres Modal innerhalb eines Modals wird ausdrücklich
+abgewiesen. Bestehende Links bleiben normale Seitenwechsel.
+
+Einzelne Widgets als Modal-Inhalt und ein neuer navigationsfreier Seitentyp
+sind **noch nicht enthalten**; siehe
+[Folgeissue 157](https://github.com/stapetz/fhem-cms/issues/157).
 
 ## Linktext und Bild
 
@@ -53,6 +68,7 @@ Mit **Linktext anzeigen** ein-/ausblenden. Bei sichtbarem Text:
 **Bild hinzufügen …** öffnet den gemeinsamen [Assetmanager](Assetmanager).
 **Bild entfernen** entfernt nur den Kachelverweis, nicht die Datei.
 Ein Upload bleibt auch bei anschließendem Abbrechen des Widgetdialogs gespeichert.
+Ausgewählte Bilder erscheinen sofort auch auf den Kacheln im Bearbeitungsraster.
 
 ## Inneres und äußeres Raster
 
@@ -75,6 +91,16 @@ Ein feines Raster bleibt während der Bearbeitung sichtbar.
 - Über ihre Beschriftung die Einstellungen auswählen.
 - Keine numerischen Positionseingaben erforderlich.
 - Überlappungen sind nicht speicherbar.
+
+Seit Version 1.9.0 passt sich die äußere Größe beim Speichern an die belegten
+inneren Kacheln an. Bestehende Widgets behalten ihren bisherigen Maßstab.
+Müssen Nachbarn weichen, erscheint eine **Vorher-/Nachher-Vorschau** mit den
+betroffenen Widgets. Erst **Platz schaffen und speichern** verschiebt sie nach
+unten und speichert alles gemeinsam im Entwurf. Inhalte, Größen und horizontale
+Positionen der Nachbarn bleiben erhalten; Navigation und andere Seiten ändern
+sich nicht. **Zurück zur Linkbearbeitung** erhält die Eingaben, **Abbrechen**
+schreibt nichts. Bei Seiten-/Höhengrenzen oder einer Navigationskollision muss
+die Anordnung manuell angepasst werden.
 
 ## Speichern und Prüfen
 

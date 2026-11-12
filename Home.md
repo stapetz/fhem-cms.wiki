@@ -6,14 +6,25 @@ fhem-cms verbindet die Geräte und Readings von FHEM mit einem grafischen
 Seiteneditor. Aus Anzeigen, Bedienelementen, Texten, Bildern und Links entsteht
 eine persönliche Oberfläche für Rechner, Tablet und Smartphone.
 
-Dieses Wiki beschreibt die **stabile Version 1.8.0** und den aktuellen
+Dieses Wiki beschreibt die **stabile Version 1.9.0** und den aktuellen
 Schema-5-Editor. Entwicklungsfunktionen sind
 nicht automatisch Bestandteil der stabilen Version.
 
-![Schematische Beispieloberfläche](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/beispiel-dashboard.png)
+![CMS-Startseite mit Thermostaten, Linkkacheln und Verlauf](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/cms-start-1.9.0.png)
 
-*Die Grafik ist ein Gestaltungsbeispiel mit erfundenen Daten, kein Screenshot
-einer produktiven Installation.*
+*Echte, für die Dokumentation freigegebene CMS-Ansicht vom 12.11.2026.
+Die Aufnahme zeigt den zu 1.9.0 gehörenden Funktionsstand auf der Testinstanz.*
+
+## Neu in 1.9.0
+
+- [Interne Seiten als Modal-Popup](LinkWidget) öffnen, ohne die Hauptseite zu verlassen.
+- [Bilder zuschneiden und skalieren](Assetmanager), als Varianten neben dem Original.
+- LinkWidget-Größe passend zum Inhalt; nötige Nachbarverschiebungen vorab
+  ansehen und ausdrücklich bestätigen. Kachelbilder bereits im Editor sehen.
+- [Gesamte Inhaltsbreite nutzen](Layout-und-mobile-Ansicht), mit verbessertem
+  mobilen Umbruch und Navigation im Hoch-/Querformat.
+- Escape schließt auch die fokussierte Geräte-Vorschau; `VERSION` bleibt bei
+  fehlgeschlagener Initialisierung sichtbar.
 
 ## Neu: Theme-Manager
 
