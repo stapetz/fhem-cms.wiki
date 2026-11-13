@@ -50,6 +50,14 @@ Auf schmalen Ansichten werden Widgets in Leserichtung umgebrochen.
 
 ## Grenzen und bewusste Abgrenzungen
 
+Das FHEM-CMS ist bewusst **kein klassisches Mehrbenutzer-CMS**, sondern ein
+leichtgewichtiges Frontend, um schnell FHEM-Oberflächen und redaktionelle Texte
+zu erstellen. Eigene CMS-Konten, Rollen und persönliche Entwürfe gehören nicht
+zum Kernumfang. Anmeldung und Zugriffsrechte bleiben Aufgabe von FHEMWEB.
+Alle berechtigten Bearbeiter arbeiten am selben CMS-Datenbestand; parallele
+Bearbeitungen können zu Konflikten führen. Ein ausgeblendeter Menüpunkt oder
+der Ansichtsmodus ersetzt keine Zugriffskontrolle.
+
 - FHEM bleibt für Geräte, Automatisierungen, Berechtigungen und historische
   Daten zuständig. Das CMS ersetzt diese Funktionen nicht.
 - Nicht jedes Gerät bietet jeden Set-Befehl oder jedes benötigte Reading.
@@ -57,7 +65,8 @@ Auf schmalen Ansichten werden Widgets in Leserichtung umgebrochen.
 - Historische Daten müssen bereits in DbLog oder FileLog aufgezeichnet werden.
 - Es gibt keine Office-Vorschau, keinen Virenscanner und keine freie
   JavaScript-Ausführung in Inhaltswidgets.
-- Die Assetsuche und die vollständige zweisprachige Gerätehilfe sind in
-  Version 1.6.1 nicht enthalten.
+- Eine Assetsuche ist weiterhin nicht enthalten. Die deutsche Gerätehilfe
+  ist seit 1.10.0 eingebettet (`help CMS de`); der englische Einstieg verweist
+  darauf, eine vollständige englische Referenz ist noch nicht enthalten.
 
 Weiter: [Voraussetzungen und Sicherheit](Voraussetzungen-und-Sicherheit)

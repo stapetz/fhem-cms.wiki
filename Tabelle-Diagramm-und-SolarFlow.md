@@ -74,6 +74,12 @@ Es werden höchstens **400 Punkte** dargestellt; größere Datenmengen werden
 zu Mittelwert, Minimum und Maximum zusammengefasst. Abfrageergebnisse sind
 30 Sekunden zwischengespeichert.
 
+Seit 1.10.0 laufen DbLog-/FileLog-Abfragen und die Reading-Erkennung in
+Hintergrundprozessen statt in FHEMs Hauptschleife. Das Diagramm zeigt einen
+Ladezustand; Fehler und Zeitüberschreitungen bleiben sichtbar. Die Datenbank
+und der Datenträger werden dadurch weiterhin belastet, aber FHEM wartet
+nicht synchron auf den Verlauf.
+
 Einrichtung und Leistungsgrenzen: [Historische Daten](Historische-Daten).
 
 ## SolarFlow

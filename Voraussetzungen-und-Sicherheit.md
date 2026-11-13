@@ -22,6 +22,20 @@ können erreichbare Benutzer unter Umständen Geräte schalten und Inhalte ände
 **Weder eine ausgeblendete Navigation noch die Homepage ohne Editor ist eine
 Zugriffssperre.** Der Parameter `?mode=edit` ist nur eine Ansichtsumschaltung.
 
+### Warum keine eigene Benutzerverwaltung?
+
+Das CMS ist bewusst kein klassisches Mehrbenutzer-CMS, sondern ein
+leichtgewichtiges Frontend für schnell erstellte FHEM-Oberflächen samt
+redaktionellen Texten. Eigene Konten, Rollen und persönliche Entwürfe sind
+deshalb nicht Bestandteil des Kernumfangs. FHEMWEB übernimmt Anmeldung und
+Zugriffsrechte; alle berechtigten Bearbeiter teilen sich den CMS-Datenbestand
+und den Entwurf. Parallele Änderungen können Konflikte verursachen.
+
+Eine eigene Berechtigungsweiterentwicklung wird getrennt in
+[Issue #181](https://github.com/stapetz/fhem-cms/issues/181) geplant.
+Das ist kein bereits vorhandener Schutz: Für den heutigen Betrieb müssen
+FHEMWEB und gegebenenfalls vorgeschaltete Komponenten wirksam abgesichert sein.
+
 Richte die FHEM-Anmeldung und die passenden Rechte ein, bevor du die
 Oberfläche produktiv oder außerhalb eines vertrauenswürdigen Netzes einsetzt.
 Die genaue Konfiguration hängt von deinen FHEMWEB- und `allowed`-Devices ab.
