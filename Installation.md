@@ -8,6 +8,24 @@ Die Befehle gehören in die FHEM-Befehlszeile, nicht in ein Betriebssystemtermin
 Lies [Voraussetzungen und Sicherheit](Voraussetzungen-und-Sicherheit).
 Erstelle eine vollständige Sicherung deiner FHEM-Installation.
 
+### Empfehlung: WebSockets für zeitnahe Live-Werte
+
+Für möglichst unmittelbare Wertaktualisierungen empfehlen wir eine nutzbare
+WebSocket-Verbindung zum FHEMWEB-Inform-Endpunkt. Das CMS öffnet diese Verbindung
+selbst (`ws://` bei HTTP, `wss://` bei HTTPS). Ein Reverse Proxy muss
+WebSocket-Upgrades und langlebige Verbindungen zum FHEMWEB-Endpunkt weiterleiten.
+
+**WebSockets sind keine Pflichtvoraussetzung:** Ohne diese Verbindung bleibt das
+CMS bedienbar und liest Gerätewerte alle **30 Sekunden per HTTP-Polling** neu ein.
+Laden, Speichern und Gerätebefehle laufen über HTTP-Anfragen.
+Dieses Polling ist **kein FHEMWEB-Longpoll**; eine vorhandene Longpoll-Einstellung
+allein erfordert deshalb keine Umstellung von FHEMWEB.
+
+Nach dem Öffnen des CMS kannst du die Verbindung in den Browser-Entwicklerwerkzeugen
+unter **Netzwerk → WS** prüfen: `101 Switching Protocols` bestätigt den
+WebSocket-Verbindungsaufbau. Fehlt die Verbindung, Proxy, Anmeldung und Verbindung
+prüfen; den FHEMWEB-Zugriffsschutz nicht abschalten.
+
 ## 2. Updatequelle hinzufügen und Dateien laden
 
 ```text
@@ -61,6 +79,8 @@ Verwende bevorzugt die erzeugten Device-Links.
 - Der Editor öffnet sich.
 - Ein neues Device beginnt in **Schema 5 mit 12 Spalten**.
 - Die installierte Modulversion steht im Internal **VERSION** des Devices.
+- Empfohlen: Die WebSocket-Verbindung ist unter **Netzwerk → WS** sichtbar.
+  Ohne WebSocket bleiben Live-Werte mit HTTP-Polling im 30-Sekunden-Takt verfügbar.
 
 Vorhandene alte Daten werden nicht automatisch durch eine neue Startkonfiguration
 ersetzt. Wird eine fehlende oder beschädigte Konfiguration gemeldet, zuerst
