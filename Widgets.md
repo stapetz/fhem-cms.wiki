@@ -31,6 +31,7 @@ Alle Vorschaubilder sind gleich groß dargestellt. **Ein Klick auf das Bild
 | <a href="https://github.com/stapetz/fhem-cms/wiki/Text-und-Bilder"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/thumb-text.png" width="160" alt="Textwidget – zur Anleitung"></a> | [Text](Text-und-Bilder) | Formatierten Inhalt, Bilder und Live-Platzhalter kombinieren. | Nein |
 | <a href="https://github.com/stapetz/fhem-cms/wiki/Platzhalter-und-HTML#freies-html-einrichten"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/thumb-html.png" width="160" alt="HTML-Widget – zur Anleitung"></a> | [Freies HTML](Platzhalter-und-HTML#freies-html-einrichten) | Bereinigtes HTML mit Live-Werten darstellen. | Keine freien Skripte |
 | <a href="https://github.com/stapetz/fhem-cms/wiki/LinkWidget"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/thumb-links.png" width="160" alt="LinkWidget – zur Anleitung"></a> | [LinkWidget](LinkWidget) | Interne/externe Ziele oder Dokumente als Kacheln anbieten. | Navigation/Download |
+| <a href="https://github.com/stapetz/fhem-cms/wiki/VolvoConnect-Widget"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/volvoconnect-widget.png" width="160" alt="VolvoConnect-Widget – zur Anleitung"></a> | [VolvoConnect](VolvoConnect-Widget) | Fahrzeugdaten des FHEM-Moduls VolvoConnect anzeigen. | Nein |
 
 ## Gemeinsame Einstellungen
 

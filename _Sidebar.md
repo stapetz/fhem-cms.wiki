@@ -22,6 +22,7 @@
 - [Text und Bilder](Text-und-Bilder)
 - [Platzhalter und HTML](Platzhalter-und-HTML)
 - [LinkWidget](LinkWidget)
+- [VolvoConnect-Widget](VolvoConnect-Widget)
 - [Assetmanager](Assetmanager)
 
 ### Betrieb und Praxis
