@@ -1,9 +1,9 @@
 # Widgetübersicht
 
-Widgets über **Bearbeiten → Widget hinzufügen** einfügen. Die Suche erleichtert
+Widgets über **Einfügen → Widget hinzufügen** einfügen. Die Suche erleichtert
 die Auswahl. Einstellungen später über den Stift am Widget öffnen.
 
-Auf den verlinkten Beschreibungsseiten findest du Anleitungen zu allen 14
+Auf den verlinkten Beschreibungsseiten findest du Anleitungen zu allen 17
 Widgettypen. Für die bisherigen 13 Widgettypen gibt es Widgetaufnahmen und
 Screenshots der Einstellungsdialoge aus **1.6.1** mit Beispieldaten.
 Die Textwidget-Aufnahme wurde vom Anwender
@@ -11,6 +11,11 @@ bereitgestellt; die übrigen Beispiele sind lokal ohne private Geräte erstellt.
 Größe, Theme, Titelanzeige und weitere Einstellungen können deine Darstellung
 verändern. Schalter und Toggle-Taster zeigen hier die Standarddarstellung
 **Nur Symbol**; eine Beschriftung kannst du im Dialog zuschalten.
+
+Seit 1.11.0 verwenden die Widgets ein gemeinsames themegerechtes Design.
+Die älteren Aufnahmen bleiben als Bedienbeispiele gekennzeichnet.
+Die [VolvoConnect-Seite](VolvoConnect-Widget) zeigt aktuelle Kompakt- und
+Vollansichten aus 1.11.0.
 
 Alle Vorschaubilder sind gleich groß dargestellt. **Ein Klick auf das Bild
 öffnet direkt den passenden Abschnitt der Anleitung.**
@@ -31,7 +36,18 @@ Alle Vorschaubilder sind gleich groß dargestellt. **Ein Klick auf das Bild
 | <a href="https://github.com/stapetz/fhem-cms/wiki/Text-und-Bilder"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/thumb-text.png" width="160" alt="Textwidget – zur Anleitung"></a> | [Text](Text-und-Bilder) | Formatierten Inhalt, Bilder und Live-Platzhalter kombinieren. | Nein |
 | <a href="https://github.com/stapetz/fhem-cms/wiki/Platzhalter-und-HTML#freies-html-einrichten"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/thumb-html.png" width="160" alt="HTML-Widget – zur Anleitung"></a> | [Freies HTML](Platzhalter-und-HTML#freies-html-einrichten) | Bereinigtes HTML mit Live-Werten darstellen. | Keine freien Skripte |
 | <a href="https://github.com/stapetz/fhem-cms/wiki/LinkWidget"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/thumb-links.png" width="160" alt="LinkWidget – zur Anleitung"></a> | [LinkWidget](LinkWidget) | Interne/externe Ziele oder Dokumente als Kacheln anbieten. | Navigation/Download |
-| <a href="https://github.com/stapetz/fhem-cms/wiki/VolvoConnect-Widget"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/volvoconnect-widget.png" width="160" alt="VolvoConnect-Widget – zur Anleitung"></a> | [VolvoConnect](VolvoConnect-Widget) | Fahrzeugdaten des FHEM-Moduls VolvoConnect anzeigen. | Nein |
+| [Zur Anleitung](Thermostat-und-Steuerung#wert-auswählen) | [Wert auswählen](Thermostat-und-Steuerung#wert-auswählen) | Diskrete Set-Werte als Dropdown oder Buttonleiste. | Ja |
+| [Zur Anleitung](Tabelle-Diagramm-und-SolarFlow#solar-und-energiefluss) | [Solar und Energiefluss](Tabelle-Diagramm-und-SolarFlow#solar-und-energiefluss) | Solarfluss mit optionalen Ertragskarten. | Nein |
+| <a href="https://github.com/stapetz/fhem-cms/wiki/VolvoConnect-Widget"><img src="https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/volvoconnect-kompakt-1.11.0.png" width="160" alt="VolvoConnect – zur Anleitung"></a> | [VolvoConnect](VolvoConnect-Widget) | Fahrzeugdaten und Aktionen; ausschließlich mit dem VolvoConnect-Modul. | Ja, über Aktionen |
+
+## Gerät zuerst hinzufügen
+
+Unter **Einfügen → Gerät hinzufügen** zuerst ein Device nach Name, Alias,
+Typ oder Raum suchen. Danach passende Widgets anhand seiner Readings und
+Set-Angebote auswählen. Der normale Konfigurationsdialog öffnet sich mit
+änderbaren Vorgaben. Erst **Speichern** schreibt den Entwurf; Abbrechen
+kehrt zur Vorschlagsliste zurück. Geräteauswahl und Vorschläge schalten nichts.
+Wartungsbefehle wie Aufwecken oder Werksreset werden nicht als Taster empfohlen.
 
 ## Gemeinsame Einstellungen
 
@@ -41,6 +57,13 @@ Alle Vorschaubilder sind gleich groß dargestellt. **Ein Klick auf das Bild
 - Position und Größe direkt im Seitenraster ändern.
 - **Widget löschen** entfernt das Widget aus dem Entwurf; nicht automatisch
   seine im Assetmanager gespeicherten Dateien.
+- Widgetdialoge sind auf dem Desktop einheitlich bis 1100 Pixel breit und
+  auf kleinen Displays responsiv. Lange Formulare bleiben scrollbar.
+- Widget-IDs sind CMS-weit eindeutig, auch nach Kopien und Vorlagenübernahme.
+  Bestehende Duplikate werden erst beim Entwurfsspeichern/Veröffentlichen
+  bereinigt; Lesen allein ändert keine Konfiguration.
+- Erkennbare Datumswerte erscheinen als `dd.mm.yyyy`, mit Uhrzeit soweit
+  vorhanden; Zahlen, Zeitdauern und selbst geschriebener HTML-Text bleiben unverändert.
 
 ## Device und Reading auswählen
 

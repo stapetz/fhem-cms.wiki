@@ -15,7 +15,7 @@ hier bewusst ohne optionale Kachelbilder.*
 
 ## Anlegen
 
-1. **Bearbeiten → Widget hinzufügen → LinkWidget** öffnen.
+1. **Einfügen → Widget hinzufügen → LinkWidget** öffnen.
 2. Einen aussagekräftigen Widgettitel setzen.
 3. Linkkacheln hinzufügen und jeweils auswählen.
 4. Ziel, Linktext und optional ein Bild einstellen.

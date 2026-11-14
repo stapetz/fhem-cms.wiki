@@ -22,12 +22,18 @@ statt einen alten Dialog blind erneut zu speichern.
 | Menü | Typische Aufgaben |
 |---|---|
 | **Datei** | Entwurf veröffentlichen/verwerfen, Assetmanager, Sicherungen und Wiederherstellung. |
-| **Bearbeiten** | Seiteneinstellungen, Widget hinzufügen, Widgets automatisch anordnen. |
-| **Ansicht** | Vorschau und Rasteranzeige. |
+| **Bearbeiten** | Seiteneinstellungen und gegebenenfalls globale CMS-Administration. |
+| **Einfügen** | Widget hinzufügen, Gerät hinzufügen und Widget-Vorlagen. |
+| **Ansicht** | Vorschau, Rasteranzeige und Widgets automatisch anordnen. |
 
 Seiten und Navigation über das Stiftsymbol des Navigationswidgets verwalten.
-Ältere Anleitungen mit einem separaten Menü **Einfügen** beziehen sich auf die
-frühere Oberfläche; im aktuellen Editor **Bearbeiten → Widget hinzufügen** nutzen.
+Seit 1.11.0 sind Einfügen und Ansicht nach Aufgaben getrennt.
+**Ansicht → Raster anzeigen** merkt die Präferenz pro Browser und CMS.
+Das Raster erscheint nur bei der Bearbeitung, auch in inneren
+Bearbeitungsrastern wie den VolvoConnect-Karten. **Ansicht → Vorschau**
+blendet es vorübergehend aus; zurück im Editor ist es wieder wie eingestellt.
+Escape schließt zuerst den obersten Dialog und verwirft dessen ungespeicherte
+Eingaben, nicht gleichzeitig darunterliegende Fenster.
 
 ## Speichern ist nicht Veröffentlichen
 

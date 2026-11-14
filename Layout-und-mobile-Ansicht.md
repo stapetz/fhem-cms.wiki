@@ -34,7 +34,7 @@ nicht der hier beschriebene Arbeitsablauf.
 
 ## Automatisch anordnen
 
-**Bearbeiten → Widgets automatisch anordnen** rückt die Widgets der aktuellen
+**Ansicht → Widgets automatisch anordnen** rückt die Widgets der aktuellen
 Seite nach oben und links.
 
 - Die Leserichtung bleibt erhalten: zeilenweise von links nach rechts.
@@ -68,8 +68,12 @@ Smartphone- und Tabletansichten sowie deren Geräte-Vorschau sind an die
 verfügbare Breite angepasst, sodass kein horizontaler Raster-Scrollbar entsteht.
 Im schmalen Smartphone-Hochformat nutzen Widgets die gesamte verfügbare Breite;
 im kurzen Querformat erhalten sie mindestens 40 Prozent. Im weiteren mobilen
-Fluss gelten die responsiven Mindestgrößen; das gespeicherte Seitenverhältnis
-bleibt maßgeblich.
+Fluss wachsen Widgets mit ihrem Inhalt: Titel, Messwerte, Solar-Ertragskarten
+und Summen bleiben sichtbar, statt einen unnötigen inneren Scrollbalken zu
+erzeugen. Absichtlich scrollbare Tabellen/Listen und eigene HTML-Scrollbereiche
+sind ausgenommen. Gespeicherte Desktopgrößen bleiben erhalten.
+Liveupdates bauen unveränderte Inhalte nicht neu auf und erhalten die
+Scrollposition; auch auf Safari und als Home-Bildschirm-App.
 
 Die Navigation steht vor den Widgets. Vertikale Navigation wird auf mobilen
 Geräten kompakt; horizontale Einträge werden bei knapper Höhe höchstens um

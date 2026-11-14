@@ -53,6 +53,47 @@ Ein anschließender Wechsel auf `main` ist kein garantierter Daten-Rollback.
 Bei geänderten Datenformaten kann eine vollständige zusammengehörige
 Sicherung erforderlich sein.
 
+## Version 1.11.0
+
+- [VolvoConnect](VolvoConnect-Widget): Kompaktkachel mit Info-/Aktionspopup
+  oder Vollansicht; Detailkarten verschieben, skalieren, ein-/ausblenden und
+  automatisch anordnen. **Ausschließlich mit dem VolvoConnect-Modul**;
+  dessen [Installation und Bedienung](VolvoConnect-Widget#modul-installieren-und-einrichten)
+  sind in der bebilderten Anleitung verlinkt.
+- [Solar und Energiefluss](Tabelle-Diagramm-und-SolarFlow#solar-und-energiefluss)
+  mit Ertragskarten; beide Solarwidgets für passende Leistungsmesser.
+  Unbekannter Hausverbrauch bleibt unbekannt.
+- Einheitliches themegerechtes Widgetdesign, bessere Safari-/Mobilansicht,
+  passende Inhaltshöhen und stabile Scrollposition bei Liveupdates.
+- Geräte zuerst wählen, passende Widgets vorschlagen lassen und diskrete
+  Set-Listen als Dropdown oder Buttonleiste bedienen.
+- Breite Widgetdialoge, übersichtliche Tabelleneinheiten, automatische
+  Bezeichner und eindeutige Widget-IDs.
+- Geprüftes freies HTML/SVG/CSS, sichere Einbettungen und lokale
+  Live-Fahrzeugkarte; keine freie Skriptausführung.
+- Neue Menüaufteilung, gemerktes Bearbeitungsraster, rasterfreie Vorschau,
+  oberster Dialog per Escape und deutsche Datumsdarstellung.
+
+Schema 5 bleibt erhalten. Neue optionale Fahrzeug-, Karten- und
+Widgetfelder können von älteren Validatoren abgewiesen werden.
+Für einen Rollback Code, Konfiguration und Medien als zusammengehörige
+Sicherung wiederherstellen. Die noch offene globale Schriftgrößenwahl
+und weitergehende Diagrammverbesserungen gehören nicht zu diesem Release.
+
+## Version 1.10.0
+
+- Seiten/Widgets duplizieren, Vorlagen mit neuem Zielgerät nutzen und
+  Widgets direkt im Entwurf löschen.
+- Gruppierte Widgetdialoge, Geräte-/Reading-Vorschläge und semantische
+  Statusfarben; Diagrammabfragen im Hintergrund.
+- Einrichtungsassistent mit Temperaturverläufen und Magic-Strandfoto;
+  leer oder geführt angelegte Seiten starten ohne Hintergrundbild.
+- Globale Administration unter `/fhem/fhem-cms/admin.html`. Der Menüpunkt
+  wird pro CMS mit `attr <CMS> adminMenu 1` freigeschaltet und übernimmt
+  dessen Theme/Hintergrund. Sammellöschungen verlangen Auswahl und `DELETE`
+  und sind unwiderruflich; kein automatisches Backup oder globales `save`.
+- Eingebettete deutsche FHEM-Gerätehilfe und zuverlässiger Liquid-Glass-Erststart.
+
 ## Version 1.9.0
 
 - [Seiten-Modals](LinkWidget) mit drei Größen, Livewerten und Schließen per

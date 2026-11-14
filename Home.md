@@ -6,7 +6,7 @@ fhem-cms verbindet die Geräte und Readings von FHEM mit einem grafischen
 Seiteneditor. Aus Anzeigen, Bedienelementen, Texten, Bildern und Links entsteht
 eine persönliche Oberfläche für Rechner, Tablet und Smartphone.
 
-Dieses Wiki beschreibt die **stabile Version 1.9.0** und den aktuellen
+Dieses Wiki beschreibt die **stabile Version 1.11.0** und den aktuellen
 Schema-5-Editor. Entwicklungsfunktionen sind
 nicht automatisch Bestandteil der stabilen Version.
 
@@ -14,6 +14,32 @@ nicht automatisch Bestandteil der stabilen Version.
 
 *Echte, für die Dokumentation freigegebene CMS-Ansicht vom 12.11.2026.
 Die Aufnahme zeigt den zu 1.9.0 gehörenden Funktionsstand auf der Testinstanz.*
+
+## Neu in 1.11.0
+
+- [VolvoConnect-Fahrzeugwidget](VolvoConnect-Widget) mit Kompakt-/Vollansicht,
+  Info- und Aktionspopup sowie verschiebbaren, skalierbaren Detailkarten.
+  **Nur zusammen mit dem
+  [VolvoConnect-Modul](https://github.com/stapetz/fhem-modules/tree/main/docs/volvo)**;
+  die Widgetanleitung verlinkt Installation und Bedienung des Moduls.
+- [Solar und Energiefluss](Tabelle-Diagramm-und-SolarFlow#solar-und-energiefluss)
+  mit optionalen Ertragskarten; beide Solarwidgets auch für passende
+  Leistungsmesser, ohne unbekannten Hausverbrauch zu erfinden.
+- Einheitliches themegerechtes Widgetdesign, bessere Safari-/Mobilansicht
+  und stabile Scrollposition bei Liveupdates.
+- [Gerät zuerst hinzufügen](Widgets#gerät-zuerst-hinzufügen),
+  [Wert auswählen](Thermostat-und-Steuerung#wert-auswählen), breite
+  Konfigurationsdialoge und übersichtliche Tabelleneinheiten.
+- [Freies HTML mit HTML/SVG/CSS-Positivliste und Live-Fahrzeugkarte](Platzhalter-und-HTML),
+  neue Menüs, gemerkte Bearbeitungsraster und rasterfreie Vorschau.
+- Einheitliches Escape-Verhalten und deutsche Datumsdarstellung.
+
+## Ebenfalls enthalten: 1.10.0
+
+Widget-/Seitenkopien, Widgetvorlagen, gruppierte Konfigurationsdialoge,
+semantische Statusfarben, Hintergrundabfragen für Diagramme, verbesserter
+Einrichtungsassistent und globale CMS-Administration.
+[Details und Updatehinweise](Updates-und-Versionen).
 
 ## Neu in 1.9.0
 
@@ -49,7 +75,7 @@ erklärt auch die Liquid-Glass-Regler und das Veröffentlichen.
 | Einführung | [Systemidee](Systemidee), [Begriffe](Begriffe), [Voraussetzungen und Sicherheit](Voraussetzungen-und-Sicherheit) |
 | Einrichtung | [Installation](Installation), [Updates und Versionen](Updates-und-Versionen), [Erste Schritte](Erste-Schritte) |
 | Gestaltung | [Editor und Veröffentlichen](Editor-und-Veroeffentlichen), [Theme-Manager](Theme-Manager), [Seiten und Navigation](Seiten-und-Navigation), [Layout und mobile Ansicht](Layout-und-mobile-Ansicht) |
-| Widgets | [Übersicht](Widgets), [Anrufliste](Anrufliste), [Wert, Uhr und Status](Wert-Uhr-und-Status), [Thermostat und Steuerung](Thermostat-und-Steuerung), [Tabelle, Diagramm und SolarFlow](Tabelle-Diagramm-und-SolarFlow) |
+| Widgets | [Übersicht](Widgets), [VolvoConnect](VolvoConnect-Widget), [Anrufliste](Anrufliste), [Wert, Uhr und Status](Wert-Uhr-und-Status), [Thermostat und Steuerung](Thermostat-und-Steuerung), [Tabelle, Diagramm und SolarFlow](Tabelle-Diagramm-und-SolarFlow) |
 | Inhalte | [Text und Bilder](Text-und-Bilder), [Platzhalter und freies HTML](Platzhalter-und-HTML), [LinkWidget](LinkWidget), [Assetmanager](Assetmanager) |
 | Betrieb | [Historische Daten](Historische-Daten), [Sicherungen und Umstellung](Sicherungen-und-Umstellung), [Dateien und Befehle](Dateien-und-Befehle), [Fehlerhilfe und FAQ](Fehlerhilfe-und-FAQ) |
 | Praxis | [Beispielprojekt](Beispielprojekt) |

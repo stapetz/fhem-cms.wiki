@@ -18,7 +18,7 @@ fehlenden Readings unterschieden.
 
 ## Einrichten
 
-1. Im Editor **Bearbeiten → Widget hinzufügen → Anrufliste** auswählen.
+1. Im Editor **Einfügen → Widget hinzufügen → Anrufliste** auswählen.
 2. Gibt es genau ein passendes Device, ist es vorausgewählt. Bei mehreren das
    gewünschte über das Feld oder **Wählen …** auswählen.
 3. Anzahl und sichtbare Spalten einstellen und speichern. Standardmäßig

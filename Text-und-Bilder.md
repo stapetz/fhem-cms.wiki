@@ -39,7 +39,7 @@ Im Dialog siehst du dieselben Inhalte wie in der Widgetaufnahme darüber:
 
 ## Text bearbeiten
 
-1. **Bearbeiten → Widget hinzufügen → Text** wählen.
+1. **Einfügen → Widget hinzufügen → Text** wählen.
 2. Titel vergeben und bei Bedarf **Titel anzeigen** deaktivieren.
 3. Inhalt im WYSIWYG-Editor eingeben.
 4. Text markieren und formatieren.

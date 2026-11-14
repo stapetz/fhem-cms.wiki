@@ -81,7 +81,7 @@ die zusätzliche Widgettitelzeile ist in diesem Beispiel ausgeblendet.*
 
 ![Einstellungsdialog des Widgets Freies HTML](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-html.png)
 
-Unter **Bearbeiten → Widget hinzufügen → Freies HTML** einen erlaubten
+Unter **Einfügen → Widget hinzufügen → Freies HTML** einen erlaubten
 HTML-Inhalt eingeben. Kein vollständiges HTML-Dokument mit `html`, `head`
 oder eigenen Skripten einfügen.
 
@@ -133,19 +133,51 @@ Die im Widget definierten Klassen gelten für dieses Widget.
 
 | Kategorie | Zulässig |
 |---|---|
-| Elemente | `div span p h1 h2 h3 h4 strong b em i u small br hr ul ol li table thead tbody tr th td style` |
-| Attribute | `class style title colspan rowspan data-cms-class device reading filter` |
+| Elemente | Passive Text-/Strukturelemente, Tabellen, `style`, `img`, `a`, `iframe` und statisches SVG; siehe die vollständige Positivliste unten. |
+| Attribute | `class style title colspan rowspan data-cms-class device reading filter`, lokale IDs, passive `data-*`-/ARIA-Attribute sowie geprüfte Medien-/Link-/SVG-Attribute. |
 | Länge | Höchstens 20.000 Zeichen. |
 
 Attribute in **doppelten Anführungszeichen** schreiben.
 `title` darf Platzhalter enthalten.
 
-Nicht erlaubt sind unter anderem Skripte, Iframes, Bilder, Formulare,
-Ereignisattribute wie `onclick`, Links, Kommentare, `url()`, `@import`
-und `position: fixed`. Eine Verletzung wird beim Speichern gemeldet.
+Seit 1.11.0 sind passive Strukturen, HTML-Kommentare, statisches SVG,
+geprüfte Bilder/Links und sandboxgeschützte Iframes möglich.
+Die CSS-Positivliste unterstützt Flex/Grid, Positionierung, Animationen,
+Transformationen, Variablen und Gradienten; unbekannte Eigenschaften,
+Funktionen und At-Regeln werden abgelehnt. `z-index` ist auf 100 begrenzt;
+feste Elemente bleiben innerhalb der Kachel.
 
-Für Bilder und Links stattdessen [Textwidget](Text-und-Bilder) oder
-[LinkWidget](LinkWidget) verwenden.
+`url()` und `@import` dürfen lokale oder HTTP-/HTTPS-Ressourcen verwenden.
+Diese Anfragen übertragen Daten an den jeweiligen Anbieter; nur
+vertrauenswürdige Ressourcen einbinden. Der Browser kann unsichere
+HTTP-Inhalte auf HTTPS-Seiten blockieren.
+
+Skripte, Formulare, Ereignisattribute wie `onclick`, aktive SVG-Inhalte,
+`javascript:`, `data:`, `srcdoc` und eigene Sandboxfreigaben bleiben gesperrt.
+Ungültiger Code wird beim Speichern mit einem Fehler abgewiesen.
+
+[Vollständige HTML-/CSS-/URL-Regeln und Beispiele](https://github.com/stapetz/fhem-cms/blob/main/docs/PLATZHALTER.md#erlaubter-code)
+beschreiben auch numerische Inline-Styles, Bilder/Links aus Readings,
+OpenStreetMap- und Grafana-Einbettungen sowie deren Datenschutzgrenzen.
+
+### Lokale Live-Fahrzeugkarte
+
+```html
+<div id="fahrzeugkarte" data-map="vehicle"
+  data-latitude="{{Volvo1:location_latitude}}"
+  data-longitude="{{Volvo1:location_longitude}}"
+  data-zoom="16" style="width:100%;height:220px"></div>
+```
+
+Leaflet und das Kartenmodul werden lokal geladen; Kartenkacheln kommen
+von `tile.openstreetmap.org`. Der Dienst erfährt den dargestellten Bereich;
+die Karte ist nicht offline. Ein weißes Auto markiert gültige Koordinaten.
+Geänderte Koordinaten zentrieren neu, unveränderte Updates erhalten den
+manuellen Zoom/Kartenausschnitt. Ungültige Werte entfernen die alte Markierung
+und zeigen einen Hinweis. Das ist keine zusätzliche Live-Ortung des Fahrzeugs.
+
+Für eine fertige Fahrzeugdarstellung ist das
+[native VolvoConnect-Widget](VolvoConnect-Widget) meist einfacher.
 
 ## Fehler finden
 

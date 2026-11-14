@@ -32,7 +32,7 @@ oder einer bereits bestehenden Einrichtung.
 
 ## 2. Ein Wert-Widget hinzufügen
 
-1. **Bearbeiten → Widget hinzufügen** öffnen.
+1. **Einfügen → Widget hinzufügen** öffnen.
 2. Das Widget **Wert** auswählen; die Widgetsuche hilft bei der Auswahl.
 3. Über die Geräteauswahl ein vorhandenes FHEM-Device suchen.
 4. Ein Reading auswählen, beispielsweise eine Temperatur.

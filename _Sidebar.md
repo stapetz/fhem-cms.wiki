@@ -19,10 +19,10 @@
 - [Wert, Uhr und Status](Wert-Uhr-und-Status)
 - [Thermostat und Steuerung](Thermostat-und-Steuerung)
 - [Tabelle, Diagramm, SolarFlow](Tabelle-Diagramm-und-SolarFlow)
+- [VolvoConnect: Fahrzeug und Modul](VolvoConnect-Widget)
 - [Text und Bilder](Text-und-Bilder)
 - [Platzhalter und HTML](Platzhalter-und-HTML)
 - [LinkWidget](LinkWidget)
-- [VolvoConnect-Widget](VolvoConnect-Widget)
 - [Assetmanager](Assetmanager)
 
 ### Betrieb und Praxis

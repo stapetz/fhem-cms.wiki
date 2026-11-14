@@ -135,4 +135,18 @@ set MeinDevice ?
 `MeinDevice` durch einen echten Device-Namen ersetzen; diese Hilfe ist nicht
 als Schaltbefehl für einen Beispielaktor zu verstehen.
 
+## Wert auswählen
+
+**Einfügen → Widget hinzufügen → Wert auswählen** zeigt diskrete Set-Angebote
+wie `mode:auto,eco,boost` als Dropdown oder kompakte Buttons.
+**Gerät hinzufügen** bietet den Typ bei passenden Wertelisten ebenfalls an.
+Gerät, Befehl und optionales Statusreading im Dialog wählen; eigene
+Anzeigenamen können etwa `eco` als „Sparbetrieb“ beschriften.
+Gesendet wird weiterhin der technische Wert.
+
+Slider- und Freitextdeklarationen sind keine diskreten Listen.
+Das Widget sendet nur in der Ansicht und prüft die aktuell angebotenen
+Befehle/Werte. Während einer Anfrage sind die Elemente gesperrt;
+Fehler bleiben sichtbar. Im Editor wird nicht geschaltet.
+
 [Widgetübersicht](Widgets) · [Fehlerhilfe](Fehlerhilfe-und-FAQ)

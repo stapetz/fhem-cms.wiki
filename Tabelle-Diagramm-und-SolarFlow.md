@@ -26,8 +26,11 @@ Temperaturen verschiedener Räume.
 6. Überschriften und optionale Summe konfigurieren.
 
 Beim Umschalten zwischen den Gerätemodi bleiben die vorhandenen Zeilen erhalten.
-Als Zeilenname dient normalerweise der Alias, sonst der Device-Name.
-Ein eigener **Bezeichner** überschreibt diese sichtbare Benennung.
+**Ab 1.11.0:** Ohne eigenen Bezeichner zählt die tatsächliche Quelle:
+bei einem Device der Readingname, bei mehreren **Gerätename: Readingname**.
+Der Dialog zeigt diese Vorgabe im leeren Feld; eigene Bezeichner bleiben
+erhalten. Ein Gerätewechsel lädt die Readings frisch und belegt die Auswahl
+neu vor. Einheit und Vorschläge stehen in einer eigenen Zeile über die Breite.
 
 ### Überschriften und Summe
 
@@ -101,12 +104,13 @@ optionalen Batterieladestand dar.
 - **Mehrere Devices:** für jede Station Device und Reading wählen,
   höchstens fünf Devices.
 - Nur die **PV-Leistung ist Pflicht**.
-- Fehlt das Hausverbrauchsreading, wird der Hausverbrauch berechnet.
+- Ohne Hausverbrauchsreading bleibt der Wert unbekannt; es wird kein
+  Hausverbrauch erfunden. Eine alte Ableitungsoption ersetzt keinen Messwert.
 - Ohne Netz-/Batteriereading entfällt die jeweilige Station.
 
-Für mit Magic vorgeschlagene SolaxModbus-Geräte bleibt diese Berechnung
-zunächst ausgeschaltet, wenn sich der Hausverbrauch nicht eindeutig zuordnen
-lässt. Sie kann in der Widget-Konfiguration bewusst aktiviert werden.
+Auch geeignete Leistungsmesser, etwa ein Messstecker am Balkonkraftwerk,
+werden unter **Gerät hinzufügen** angeboten. Bei mehreren möglichen
+Leistungsreadings muss die passende Quelle ausdrücklich gewählt werden.
 
 ### Vorzeichen und Einheiten
 
@@ -132,5 +136,19 @@ Bei aktivierter Systemeinstellung **Bewegung reduzieren** gibt es keine Bewegung
 Der Titel behält seinen eigenen Bereich oberhalb des Diagramms.
 Ist er ausgeblendet, steht mehr Diagrammfläche zur Verfügung.
 Das Widget liest Daten und schaltet keine Geräte.
+
+## Solar und Energiefluss
+
+Zusätzlicher Widgettyp neben SolarFlow mit verbundenen Stationen für
+PV, Haus, Batterie und Netz sowie optionalen Tages-/Gesamtertragskarten.
+Die Reading-Zuordnung und Einheiten werden im Standarddialog festgelegt;
+passende Readings können vorgeschlagen werden. Nur PV-Leistung ist Pflicht.
+Nicht zugeordnete Stationen und Ertragskarten entfallen; echte Nullwerte
+bleiben sichtbar. Unbekannter Hausverbrauch wird nicht berechnet.
+
+Auch hier sind ein Device oder mehrere Quellen möglich, einschließlich
+geeigneter Leistungsmesser. Die Flusslinien enden an den Boxrändern.
+Auf kleinen Displays passen sich Stationen und Inhaltshöhe an; Safari
+und Home-Bildschirm-Ansicht verwenden dieselbe responsive Darstellung.
 
 [Widgetübersicht](Widgets) · [Beispielprojekt](Beispielprojekt)
