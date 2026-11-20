@@ -21,6 +21,25 @@ gilt für die Widgettitel, nicht für Dialogüberschriften oder frei formatierte
 Überschriften innerhalb von Text-/HTML-Inhalten.
 Die Sichtbarkeit eines Titels wird weiterhin am einzelnen Widget eingestellt.
 
+## Frei platzieren (Schema 6)
+
+In den Seiteneinstellungen unter **Modus** zwischen **Raster (Standard)** und
+**Frei (Pixelgenau)** wählen. Freie Widgets lassen sich verschieben, skalieren
+oder über ihre Pixeleigenschaften einstellen. Beim Rückwechsel ins Raster
+gehen die Pixelpositionen verloren; der Editor warnt vorher.
+
+Die **Startseite** gibt Darstellungsgröße und Skalierung für Raster- und
+Freeform-Seiten vor. Im Hochformat folgt die Stapelung der Leserichtung;
+ein Hintergrundbild wird mittig zugeschnitten und nicht gekachelt.
+Im Querformat wird die Fläche ausgenutzt. Navigationslinks bleiben sichtbar,
+solange sie lesbar und bedienbar passen; sonst erscheint das Burger-Menü.
+
+Vor der ersten Freeform-Veröffentlichung empfiehlt sich eine vollständige
+Sicherung des CMS-Datenverzeichnisses einschließlich Medien. Für ein Rollback
+auf eine Modulversion ohne Schema 6 reicht ein Code-Tag nicht aus:
+FHEM anhalten und den gesicherten Stand aus der Zeit vor Freeform zusammen
+mit der dazu passenden Modulversion wiederherstellen.
+
 ## Rasterdichte
 
 Mehr Spalten erlauben feinere Schritte für Positionen und Größen. Die
@@ -28,7 +47,7 @@ Rasterdichte ist keine zusätzliche Bildschirmauflösung.
 Widgets werden direkt im Editor verschoben und skaliert, nicht über
 numerische Positionsfelder in den Widgetdialogen.
 
-Der aktuelle Schema-5-Editor arbeitet mit dem präzisen Raster. Frühere
+Der Rastermodus arbeitet mit dem präzisen Raster. Frühere
 Layoutmodi wie „Fluss“, „Masonry“ oder „Frei“ aus älteren Anleitungen sind
 nicht der hier beschriebene Arbeitsablauf.
 

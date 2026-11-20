@@ -59,7 +59,11 @@ Wartungsbefehle wie Aufwecken oder Werksreset werden nicht als Taster empfohlen.
   seine im Assetmanager gespeicherten Dateien.
 - Widgetdialoge sind auf dem Desktop einheitlich bis 1100 Pixel breit und
   auf kleinen Displays responsiv. Lange Formulare bleiben scrollbar.
-- Widget-IDs sind CMS-weit eindeutig, auch nach Kopien und Vorlagenübernahme.
+- Widget-IDs sind CMS-weit eindeutig, auch nach Kopien. Für Wiederverwendung
+  **Widget kopieren** nutzen; das Vorlagenmenü entfällt.
+
+Vorhersagen, amtliche Warnungen und die eigene Ist-Temperatur sind im
+[DWD-Wetterwidget](DWD-Wetter) beschrieben.
   Bestehende Duplikate werden erst beim Entwurfsspeichern/Veröffentlichen
   bereinigt; Lesen allein ändert keine Konfiguration.
 - Erkennbare Datumswerte erscheinen als `dd.mm.yyyy`, mit Uhrzeit soweit

@@ -53,6 +53,13 @@ Ein anschließender Wechsel auf `main` ist kein garantierter Daten-Rollback.
 Bei geänderten Datenformaten kann eine vollständige zusammengehörige
 Sicherung erforderlich sein.
 
+## Version 1.12.0
+
+[Release 1.12.0](https://github.com/stapetz/fhem-cms/releases/tag/v1.12.0):
+Freeform, gemeinsame Seitengröße, bessere Mobilansicht, DWD-Wetter mit
+wählbarer Ist-Temperatur und Scrollschutz für Popups. Ein bloßes Update
+schaltet bestehende Rasterseiten nicht auf Freeform um.
+
 ## Version 1.11.0
 
 - [VolvoConnect](VolvoConnect-Widget): Kompaktkachel mit Info-/Aktionspopup

@@ -16,6 +16,7 @@
 - [Layout und mobile Ansicht](Layout-und-mobile-Ansicht)
 - [Widgetübersicht](Widgets)
 - [Anrufliste](Anrufliste)
+- [DWD-Wetter](DWD-Wetter)
 - [Wert, Uhr und Status](Wert-Uhr-und-Status)
 - [Thermostat und Steuerung](Thermostat-und-Steuerung)
 - [Tabelle, Diagramm, SolarFlow](Tabelle-Diagramm-und-SolarFlow)

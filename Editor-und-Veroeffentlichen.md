@@ -17,13 +17,13 @@ Die Oberfläche bindet Änderungen an den gelesenen Zustand. Meldungen über
 veraltete Zustände oder konkurrierende Änderungen ernst nehmen; neu laden,
 statt einen alten Dialog blind erneut zu speichern.
 
-## Die Menüs im Schema-5-Editor
+## Die Menüs im Editor
 
 | Menü | Typische Aufgaben |
 |---|---|
 | **Datei** | Entwurf veröffentlichen/verwerfen, Assetmanager, Sicherungen und Wiederherstellung. |
 | **Bearbeiten** | Seiteneinstellungen und gegebenenfalls globale CMS-Administration. |
-| **Einfügen** | Widget hinzufügen, Gerät hinzufügen und Widget-Vorlagen. |
+| **Einfügen** | Widget hinzufügen und Gerät hinzufügen. Vorhandene Widgets können über ihre Bearbeitungsaktionen kopiert werden. |
 | **Ansicht** | Vorschau, Rasteranzeige und Widgets automatisch anordnen. |
 
 Seiten und Navigation über das Stiftsymbol des Navigationswidgets verwalten.

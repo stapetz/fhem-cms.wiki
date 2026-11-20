@@ -6,9 +6,18 @@ fhem-cms verbindet die Geräte und Readings von FHEM mit einem grafischen
 Seiteneditor. Aus Anzeigen, Bedienelementen, Texten, Bildern und Links entsteht
 eine persönliche Oberfläche für Rechner, Tablet und Smartphone.
 
-Dieses Wiki beschreibt die **stabile Version 1.11.0** und den aktuellen
-Schema-5-Editor. Entwicklungsfunktionen sind
+Dieses Wiki beschreibt die **stabile Version 1.12.0** mit Raster und
+pixelgenauem Freeform-Layout (Schema 6). Entwicklungsfunktionen sind
 nicht automatisch Bestandteil der stabilen Version.
+
+## Neu in 1.12.0
+
+- [Freeform und mobile Darstellung](Layout-und-mobile-Ansicht): Widgets frei
+  platzieren, gemeinsame Seitengröße und ruhige Navigation beim Seitenwechsel.
+- [DWD-Wetter](DWD-Wetter): Vorhersage, amtliche Warnungen und wählbare
+  Temperaturquelle bis hin zum eigenen FHEM-Thermometer.
+- Korrigierte analoge Uhr und Popup-Scrollschutz auch in Safari.
+  Statt des Vorlagenmenüs steht weiterhin **Widget kopieren** zur Verfügung.
 
 ![CMS-Startseite mit Thermostaten, Linkkacheln und Verlauf](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/cms-start-1.9.0.png)
 
@@ -36,7 +45,7 @@ Die Aufnahme zeigt den zu 1.9.0 gehörenden Funktionsstand auf der Testinstanz.*
 
 ## Ebenfalls enthalten: 1.10.0
 
-Widget-/Seitenkopien, Widgetvorlagen, gruppierte Konfigurationsdialoge,
+Widget-/Seitenkopien, gruppierte Konfigurationsdialoge,
 semantische Statusfarben, Hintergrundabfragen für Diagramme, verbesserter
 Einrichtungsassistent und globale CMS-Administration.
 [Details und Updatehinweise](Updates-und-Versionen).

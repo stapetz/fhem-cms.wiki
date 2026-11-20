@@ -14,7 +14,8 @@
 | Vorschau | Darstellung des Entwurfs ohne Editorwerkzeuge; nicht mit einer gefahrlosen Simulation aller Geräteaktionen gleichsetzen. |
 | Asset | Eine im CMS abgelegte Bild- oder Dokumentdatei. |
 | Stammordner | Oberste Ebene im Assetmanager. |
-| Schema 5 | Aktuelles Format für Layout und Editor. Die Schema-Version ist nicht die Modulversionsnummer. |
+| Schema 5 | Speicherformat für Rasterseiten. Die Schema-Version ist nicht die Modulversionsnummer. |
+| Schema 6 | Speicherformat für Freeform. Raster- und Freeform-Seiten können im selben CMS liegen. |
 | Rasterdichte | Anzahl der Spalten für das grafische Positionieren; kein festes Pixelmaß. |
 | Platzhalter | Ein Ausdruck wie `{{Garten:temperature}}`, der durch einen aktuellen Wert ersetzt wird. |
 | `main` | Veröffentlichter, stabiler Projektstand. |
