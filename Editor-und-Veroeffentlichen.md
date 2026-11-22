@@ -28,6 +28,9 @@ statt einen alten Dialog blind erneut zu speichern.
 
 Seiten und Navigation über das Stiftsymbol des Navigationswidgets verwalten.
 Seit 1.11.0 sind Einfügen und Ansicht nach Aufgaben getrennt.
+Seit 1.13.0 liegen JSON-Import und -Export ausschließlich in der
+[globalen Administration](Dateien-und-Befehle#zentrale-administration),
+direkt je CMS-Bestandszeile; nicht im lokalen Dateimenü.
 **Ansicht → Raster anzeigen** merkt die Präferenz pro Browser und CMS.
 Das Raster erscheint nur bei der Bearbeitung, auch in inneren
 Bearbeitungsrastern wie den VolvoConnect-Karten. **Ansicht → Vorschau**

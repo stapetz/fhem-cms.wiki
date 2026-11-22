@@ -53,6 +53,19 @@ Ein anschließender Wechsel auf `main` ist kein garantierter Daten-Rollback.
 Bei geänderten Datenformaten kann eine vollständige zusammengehörige
 Sicherung erforderlich sein.
 
+## Version 1.13.0
+
+[Release 1.13.0](https://github.com/stapetz/fhem-cms/releases/tag/v1.13.0):
+erweiterte passive HTML/SVG/CSS-Unterstützung, 50.000 Unicode-Zeichen
+und präzise HTML-Diagnosen, globale Administration mit JSON-Transfer,
+Kioskseiten und besser lesbare Standardwidgets.
+Bestehende Seiten werden nicht automatisch zu Kioskseiten.
+
+CMS-Startseiten revalidieren seit dieser Version den Browsercache vor dem
+Laden des Modulgraphen. Beim ersten Wechsel von einer älteren Version
+den alten CMS-Tab schließen und über den FHEMWEB-Startlink neu öffnen.
+Der HTML-Dialog zeigt unter **Geladene Codeprüfung** den Browserstand.
+
 ## Version 1.12.0
 
 [Release 1.12.0](https://github.com/stapetz/fhem-cms/releases/tag/v1.12.0):

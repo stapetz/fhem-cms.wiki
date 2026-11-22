@@ -6,9 +6,21 @@ fhem-cms verbindet die Geräte und Readings von FHEM mit einem grafischen
 Seiteneditor. Aus Anzeigen, Bedienelementen, Texten, Bildern und Links entsteht
 eine persönliche Oberfläche für Rechner, Tablet und Smartphone.
 
-Dieses Wiki beschreibt die **stabile Version 1.12.0** mit Raster und
+Dieses Wiki beschreibt die **stabile Version 1.13.0** mit Raster und
 pixelgenauem Freeform-Layout (Schema 6). Entwicklungsfunktionen sind
 nicht automatisch Bestandteil der stabilen Version.
+
+## Neu in 1.13.0
+
+- [Freies HTML](Platzhalter-und-HTML) mit 50.000 Unicode-Zeichen,
+  erweiterten passiven SVG-/CSS-Möglichkeiten und präziser Quelltextdiagnose.
+- [Zentrale Administration](Dateien-und-Befehle#zentrale-administration)
+  für Bestand, Purge/Delete und JSON-Import/-Export je CMS.
+- [Kioskseiten](Seiten-und-Navigation#kioskseiten-seit-1130) mit kopierbarer
+  Live-URL; Navigationseinstellungen auf allen Seiten.
+- Besser lesbare Standardwidgets, ruhige SolarFlow-Zahlen und grafische
+  Anrufsymbole. Eigene Freehtml-Layouts werden nicht umgestaltet.
+- [Cache-Revalidierung und sichtbarer Browserstand](Updates-und-Versionen).
 
 ## Neu in 1.12.0
 

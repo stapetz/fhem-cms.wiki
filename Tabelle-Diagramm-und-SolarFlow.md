@@ -1,5 +1,11 @@
 # Tabelle, Diagramm und SolarFlow
 
+Seit 1.13.0 sind Standardwidget-Texte responsiv besser lesbar.
+SolarFlow verwendet ruhigere, weniger fette Kreiswerte mit getrennten
+Einheiten; die Solar-/Energieübersicht erhält eine ausgewogene
+Hierarchie für Bezeichnungen und Leistungswerte.
+Eigene Solardarstellungen im freien HTML werden nicht umgestaltet.
+
 ## Tabelle
 
 ![Screenshot des Tabellenwidgets mit Energiebeispielen](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-tabelle.png)

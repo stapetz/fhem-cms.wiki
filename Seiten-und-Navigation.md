@@ -34,6 +34,20 @@ Leere Seiten lassen sich über die Seitenverwaltung löschen.
 Interne LinkWidget-Verweise auf die Seite müssen vorher geändert oder entfernt
 werden. Die letzte verbleibende Seite kann nicht einfach entfernt werden.
 
+## Kioskseiten (seit 1.13.0)
+
+Navigationseinstellungen sind auf jeder Seite erreichbar.
+Je Seite **Im Kioskmodus anzeigen** aktivieren und speichern.
+Nach **Datei → Entwurf veröffentlichen** zeigt die Live-Seite keine
+CMS-Navigation. Im Editor bleibt sie erreichbar und farblich markiert.
+
+Die gewünschte Seite im Editor öffnen und unter
+**Bearbeiten → Seiteneinstellungen → Direkte Live-URL dieser Seite**
+den Button **Live-URL kopieren** nutzen. Die URL ohne `mode=edit` normal
+im Browser öffnen. Ein zusätzlicher Kioskparameter ist nicht nötig.
+Kiosk blendet die CMS-Navigation aus, schaltet den Browser aber nicht
+automatisch auf Vollbild. Es ist kein Zugriffsschutz.
+
 ## Ausrichtung und Größe
 
 - **Horizontal:** Die Navigationspunkte bilden eine Zeile.

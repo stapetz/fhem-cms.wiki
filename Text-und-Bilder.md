@@ -3,6 +3,11 @@
 Das Textwidget verbindet redaktionelle Inhalte mit Bildern und aktuellen
 FHEM-Werten. Geeignet für Raumüberschriften, Erklärungen, Tabellen und Anleitungen.
 
+Seit 1.13.0 erhält unformatierter Standardtext eine größere responsive
+Grundschrift. Explizite Formatierungen bereits vorhandener Inhalte werden
+durch diese CSS-Grundgröße nicht überschrieben; der bestehende Richtext-
+Import-/Speicherfilter bleibt unverändert.
+
 ![Textwidget mit Solax-Bild, formatiertem Text und Live-Werten](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-text.png?v=2)
 
 *Vom Anwender bereitgestellte Aufnahme: Bild und Text stehen nebeneinander,

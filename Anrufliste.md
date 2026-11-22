@@ -2,6 +2,13 @@
 
 Das Widget zeigt Anrufe eines FHEM-Devices vom Typ `FB_CALLLIST` an.
 
+Seit 1.13.0 nutzt die native Liste größere responsive Texte und lokale
+Grafiksymbole für eingehende, ausgehende und verpasste Anrufe.
+Die kompakte Spaltenüberschrift **Art** trägt die zugängliche Bezeichnung
+**Status**. Kleine Kacheln können weiterhin intern scrollen.
+Eigene Telefonlisten im freien HTML sind nicht dieses native Widget und
+werden durch dessen Gestaltung nicht verändert.
+
 ![Anruflisten-Widget mit Beispieldaten](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-anrufliste-1.8.0.png)
 
 *Widgetdarstellung mit ausschließlich erfundenen Anrufdaten.*

@@ -3,6 +3,29 @@
 Diese Seite dient der Administration. Für normale Inhaltsänderungen den
 grafischen Editor verwenden, nicht JSON-Dateien manuell verändern.
 
+## Zentrale Administration
+
+`/fhem/fhem-cms/admin.html` öffnet die Bestandsliste. Bei anderem
+FHEMWEB-Basispfad die Adresse entsprechend anpassen.
+Mit `attr CMS adminMenu 1` erscheint im CMS-Editor zusätzlich
+**Bearbeiten → Globale FHEM-CMS Administration**.
+Dieses Attribut gibt nur den Menülink frei; Zugriffsschutz erfolgt über FHEMWEB.
+
+Die obere Menüstruktur bleibt auf globale Aufgaben begrenzt:
+CMS-/Dateibestand, Purgen/Löschen und JSON-Transfer. Es gibt keinen globalen
+CMS-Auswahlselektor. Seiten- und Darstellungseinstellungen bleiben im CMS.
+
+- **JSON importieren/exportieren** steht in der jeweiligen CMS-Bestandszeile.
+  Unterstützt sind Schema 5 und 6. Export enthält den Entwurf, andernfalls
+  den Live-Stand; Medien sind nicht enthalten.
+- Import ersetzt nach Bestätigung ausschließlich den Entwurf.
+  Erst **Entwurf veröffentlichen** ändert die Live-Seiten.
+- **Purge + Delete** entfernt die ausgewählten CMS-Devices samt Daten
+  nach ausdrücklicher Bestätigung; vorher sichern.
+- **×** oben rechts oder `Esc` schließt die Seite, soweit der Browser dies
+  erlaubt. Bei blockiertem Schließen erscheint ein Hinweis; den Tab dann
+  selbst schließen. Ein offener Dialog hat bei Escape Vorrang.
+
 ## Wo liegen die Daten?
 
 Alle Pfade beziehen sich auf das FHEM-Modulverzeichnis (`<modpath>`).

@@ -72,6 +72,25 @@ Andere Filter wie `round(1)` bleiben erhalten.
 
 ## Freies HTML einrichten
 
+Seit 1.13.0 sind bis zu **50.000 Unicode-Zeichen** möglich. Auch leere
+Inhalte lassen sich speichern, ohne die Freeform-Geometrie zu verlieren.
+Bei Ablehnungen zeigt der Dialog Zeile/Spalte und einen begrenzten
+Codeausschnitt mit markierter Problemstelle. **Zur Stelle im Code**
+springt zur beanstandeten Stelle. **Geladene Codeprüfung** zeigt die
+tatsächliche Browserversion, unabhängig vom FHEM-Internal `VERSION`.
+
+Unterstützt sind SVG-Rechteckmaße, lokale `use`-/`clipPath`-/`mask`-Referenzen,
+Gradienten, Patterns sowie passive `animate`-Elemente für Geometrie, Farbe
+und Opazität. Für SVG-Geometrieanimationen `attributeType="XML"` verwenden.
+CSS unterstützt unter anderem Bewegungspfade und `content` für
+Pseudoelemente. Vollständige HTML-Blockkommentare in CSS werden akzeptiert.
+Numerische Readings können geeignete SVG-Geometrie und CSS-Werte dynamisch
+belegen, auch mit numerischem `default(0)`.
+
+Es bleibt eine geprüfte Positivliste: keine freie Skriptausführung oder
+Freigabe beliebiger externer SVG-Referenzen.
+Die Standardwidget-Typografie verändert eigene Freehtml-Layouts nicht.
+
 ![Screenshot des Widgets Freies HTML](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-html.png)
 
 *Echtes HTML-Widget mit fiktiven Live-Werten und eigener Inhaltsüberschrift;
