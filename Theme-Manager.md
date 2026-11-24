@@ -34,6 +34,19 @@ geändert, liefert die neue erste Seite das gemeinsame Bild; ohne Bild erscheint
 der Theme-Hintergrund. Verwendete Bilder sind im Assetmanager gegen Löschen
 geschützt.
 
+### Ausnahme für einen Floorplan (seit 1.14.0)
+
+Auf jeder Nicht-Startseite kann **Hintergrundvererbung von der Startseite
+überschreiben** aktiviert werden. Diese Seite verwendet dann ihr eigenes
+Bild, obwohl die übrigen Seiten weiter das gemeinsame Bild erben.
+Wird das eigene Bild entfernt, bleibt diese Seite bewusst ohne Bild.
+Das Ausschalten der Ausnahme stellt die Vererbung wieder her.
+
+So bleiben normale Seiten einheitlich, während ein Floorplan seinen
+Grundriss erhält. Die **Hintergrund-Abdunklung** ist pro Freeform-Seite
+einstellbar und liegt hinter den Widgets.
+[Die bebilderte Anleitung zeigt Auswahl und Einstellungen](Floorplan-Kueche).
+
 ## Liquid Glass einstellen
 
 Bei Liquid Glass steuern **Liquid-Effekt** und **Transparenz** Unschärfe,

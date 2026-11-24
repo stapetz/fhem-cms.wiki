@@ -40,6 +40,22 @@ auf eine Modulversion ohne Schema 6 reicht ein Code-Tag nicht aus:
 FHEM anhalten und den gesicherten Stand aus der Zeit vor Freeform zusammen
 mit der dazu passenden Modulversion wiederherstellen.
 
+## Interaktiver Floorplan mit Pins (seit 1.14.0)
+
+Auf Freeform-Seiten schaltet **Widgets als Pins darstellen** die kompakte
+Darstellung ein. Ausgewählte Readings stehen direkt auf dem Grundriss;
+die normale Widgetkarte wird erst für Details geöffnet. Prozentpositionen
+beziehen sich auf die sichtbare Bildfläche, nicht auf den gesamten Bildschirm.
+Einzelne Widgets dürfen normale Karten bleiben. Im mobilen Hochformat
+werden vollständige Karten in Leserichtung dargestellt.
+
+Im Editor Pins auswählen und verschieben oder ihre Prozentposition mit
+Tastatur-Feinjustierung einstellen. Bearbeitungswerkzeuge erscheinen erst
+nach Auswahl und bleiben mindestens 48 × 48 CSS-Pixel groß.
+
+[Floorplan Küche: von der neuen Navigationsseite bis zum fertigen
+Live-Grundriss, mit elf Screenshots](Floorplan-Kueche).
+
 ## Rasterdichte
 
 Mehr Spalten erlauben feinere Schritte für Positionen und Größen. Die

@@ -6,9 +6,23 @@ fhem-cms verbindet die Geräte und Readings von FHEM mit einem grafischen
 Seiteneditor. Aus Anzeigen, Bedienelementen, Texten, Bildern und Links entsteht
 eine persönliche Oberfläche für Rechner, Tablet und Smartphone.
 
-Dieses Wiki beschreibt die **stabile Version 1.13.0** mit Raster und
+Dieses Wiki beschreibt die **stabile Version 1.14.0** mit Raster und
 pixelgenauem Freeform-Layout (Schema 6). Entwicklungsfunktionen sind
 nicht automatisch Bestandteil der stabilen Version.
+
+## Neu in 1.14.0: der interaktive Floorplan
+
+- [Floorplan Küche – die vollständige Schritt-für-Schritt-Anleitung](Floorplan-Kueche)
+  mit elf echten Screenshots: neue Seite, Grundriss aus dem Assetmanager,
+  Temperatur, Thermostat und Schalter.
+- Kompakte Pins ordnen Livewerte direkt einem Raum zu; die vollständigen
+  Widgetkarten bleiben mit einem Tippen oder Halten erreichbar.
+- Bildbezogene Prozentpositionen erhalten die Raumzuordnung beim Skalieren.
+  Große Pin-Treffflächen und Bearbeitungswerkzeuge bleiben gut bedienbar.
+- Einzelne Seiten dürfen das gemeinsame Hintergrundbild überschreiben.
+  Normale Karten und andere Layouts bleiben parallel möglich.
+- Einheitliches Schließen-X in Dialogen und Widgets, konfigurierte
+  Pin-Icons ohne Ersatzsymbole und ausdrücklich auswählbare Pin-Readings.
 
 ## Neu in 1.13.0
 

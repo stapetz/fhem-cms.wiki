@@ -53,6 +53,19 @@ Ein anschließender Wechsel auf `main` ist kein garantierter Daten-Rollback.
 Bei geänderten Datenformaten kann eine vollständige zusammengehörige
 Sicherung erforderlich sein.
 
+## Version 1.14.0
+
+[Release 1.14.0](https://github.com/stapetz/fhem-cms/releases/tag/v1.14.0):
+interaktive Floorplans mit kompakten Livewert-Pins, bildbezogener Platzierung,
+Reading-Auswahl, vollständigen Widget-Popups und kurzen/langen Gesten.
+Dazu große Widget-Werkzeuge, einheitliche Schließen-X, Hintergrundausnahmen
+pro Seite und konfigurierte Pin-Icons ohne Ersatzsymbole.
+
+Die neue [Floorplan-Anleitung](Floorplan-Kueche) führt mit elf echten
+Screenshots durch den Aufbau. Bestehende Seiten werden nicht automatisch
+zu Pin-Seiten. Für einen Grundriss Freeform und Pin-Darstellung
+ausdrücklich aktivieren und im Entwurf prüfen.
+
 ## Version 1.13.0
 
 [Release 1.13.0](https://github.com/stapetz/fhem-cms/releases/tag/v1.13.0):

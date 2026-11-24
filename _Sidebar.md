@@ -14,6 +14,7 @@
 - [Seiten und Navigation](Seiten-und-Navigation)
 - [Theme-Manager und Hintergrundbilder](Theme-Manager)
 - [Layout und mobile Ansicht](Layout-und-mobile-Ansicht)
+- [Floorplan Küche: Schritt für Schritt](Floorplan-Kueche)
 - [Widgetübersicht](Widgets)
 - [Anrufliste](Anrufliste)
 - [DWD-Wetter](DWD-Wetter)
