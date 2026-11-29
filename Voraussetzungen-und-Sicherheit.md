@@ -1,81 +1,59 @@
 # Voraussetzungen und Sicherheit
 
-## Technische Voraussetzungen
+## Voraussetzungen
 
-- **FHEM 6.5 oder neuer.** Die Projektanleitung nennt Featurelevel 6.5 und
-  Perl 5.40 als getestete Umgebung, nicht als einzig mögliche Installation.
-- Ein laufendes **FHEMWEB**.
-- Ein aktueller Browser mit ES-Modulen, Web Components und HTML-Dialogen.
-- Schreibrechte für das Betriebssystem-Konto von FHEM in den
-  [CMS-Datenverzeichnissen](Dateien-und-Befehle).
-- Für Diagramme: passende Aufzeichnung in **DbLog oder FileLog**.
+- Ein laufendes FHEM mit erreichbar konfiguriertem FHEMWEB.
+- Ein aktueller Browser mit Unterstützung für moderne Weboberflächen.
+- Schreibrechte für das FHEM-Betriebssystemkonto auf die CMS-Datenverzeichnisse.
+- Für historische Graphen passende Aufzeichnungen in DbLog oder FileLog.
 
-Für den normalen FHEM-Einsatz müssen Anwender kein Node.js installieren und
-kein Frontend selbst bauen. Die Updatequelle liefert die benötigten Dateien.
+Für den normalen FHEM-Betrieb musst du weder Node.js installieren noch das
+Frontend selbst bauen. Die Updatequelle stellt Modul und Browserdateien
+gemeinsam bereit.
 
-## FHEMWEB ist die Sicherheitsgrenze
+## FHEMWEB schützt den Zugriff
 
-Das CMS nutzt die bestehende FHEMWEB-Sitzung und deren CSRF- und Rechteprüfung.
-Es gibt keine separate CMS-Anmeldung. Ohne wirksamen FHEMWEB-Zugriffsschutz
-können erreichbare Benutzer unter Umständen Geräte schalten und Inhalte ändern.
+Das CMS verwendet die bestehende FHEMWEB-Sitzung, CSRF-Prüfung und
+Geräteberechtigungen. Eine eigene CMS-Anmeldung oder Benutzerrollen gibt es
+nicht. Bearbeiter teilen sich den CMS-Entwurf; parallele Änderungen können
+miteinander in Konflikt geraten.
 
-**Weder eine ausgeblendete Navigation noch die Homepage ohne Editor ist eine
-Zugriffssperre.** Der Parameter `?mode=edit` ist nur eine Ansichtsumschaltung.
+**Der Ansichtsmodus und eine ausgeblendete Navigation sind kein Schutz.**
+Sichere FHEMWEB und gegebenenfalls den vorgeschalteten Reverse Proxy, bevor
+du das CMS außerhalb eines vertrauenswürdigen Netzes erreichbar machst.
+FHEMWEB nicht ungeschützt ins Internet freigeben.
 
-### Warum keine eigene Benutzerverwaltung?
+Prüfe insbesondere:
 
-Das CMS ist bewusst kein klassisches Mehrbenutzer-CMS, sondern ein
-leichtgewichtiges Frontend für schnell erstellte FHEM-Oberflächen samt
-redaktionellen Texten. Eigene Konten, Rollen und persönliche Entwürfe sind
-deshalb nicht Bestandteil des Kernumfangs. FHEMWEB übernimmt Anmeldung und
-Zugriffsrechte; alle berechtigten Bearbeiter teilen sich den CMS-Datenbestand
-und den Entwurf. Parallele Änderungen können Konflikte verursachen.
+- ob Anmeldung und Berechtigungen für das verwendete FHEMWEB-Device aktiv sind;
+- ob Benutzer nur die für sie erforderlichen FHEM-Geräte und Befehle erreichen;
+- ob Fernzugriffe ausschließlich über einen abgesicherten Transport erfolgen;
+- ob Proxy, Anmeldung und Verbindung nach einer Änderung weiterhin funktionieren.
 
-Eine eigene Berechtigungsweiterentwicklung wird getrennt in
-[Issue #181](https://github.com/stapetz/fhem-cms/issues/181) geplant.
-Das ist kein bereits vorhandener Schutz: Für den heutigen Betrieb müssen
-FHEMWEB und gegebenenfalls vorgeschaltete Komponenten wirksam abgesichert sein.
+Ein `allowed`-Device muss passend zu deiner FHEM- und WEB-Konfiguration
+eingerichtet werden. Eine einzelne Zuordnung ersetzt keine vollständige
+Zugriffskonfiguration; richte Anmeldung und Rechte nach der zu deiner
+Installation passenden FHEM-Dokumentation ein.
 
-Richte die FHEM-Anmeldung und die passenden Rechte ein, bevor du die
-Oberfläche produktiv oder außerhalb eines vertrauenswürdigen Netzes einsetzt.
-Die genaue Konfiguration hängt von deinen FHEMWEB- und `allowed`-Devices ab.
-Verwende dafür die zu deiner Installation passende FHEM-Dokumentation.
+## Live-Verbindung
 
-### Beispiel für die Zuordnung eines allowed-Devices
+Für schnelle Aktualisierungen nutzt das CMS bevorzugt eine WebSocket-
+Verbindung zum FHEMWEB-Inform-Endpunkt. Ein Reverse Proxy muss
+WebSocket-Upgrades und langlebige Verbindungen durchreichen. Ohne WebSocket
+bleibt die Oberfläche bedienbar und lädt Werte regelmäßig per HTTP neu.
+Schalte den FHEMWEB-Zugriffsschutz nicht ab, um eine Verbindung zu erzwingen.
 
-```text
-define allowedCMS allowed
-attr allowedCMS validFor WEB
-```
+## Medien und sensible Angaben
 
-Dieses Beispiel stellt **noch keine vollständige Anmeldung** her. Zugangsdaten
-und Rechte müssen zusätzlich korrekt eingerichtet werden. `WEB` ist hier ein
-Beispielname; bei mehreren FHEMWEB-Devices die tatsächliche Zuordnung prüfen.
-Basic-Auth-Zugangsdaten sind durch Base64 nicht verschlüsselt: für ungeschützte
-Netze einen geschützten Transport verwenden.
+Lade nur Dateien hoch, die für die berechtigten CMS-Nutzer bestimmt sind.
+Dokumente werden zum Download angeboten; eine Formatprüfung ersetzt keinen
+Virenscanner. EXIF-Metadaten von Bildern können Standort- und Geräteangaben
+enthalten. Entferne sensible Metadaten vor dem Upload, wenn sie nicht
+weitergegeben werden sollen.
 
-## Empfehlungen für den Betrieb
+Veröffentliche keine Passwörter, Tokens, privaten Adressen, internen Links
+oder unbereinigten Konfigurations- und Logdaten. Prüfe Gerätebefehle vor dem
+Einsatz: Schaltaktionen in der veröffentlichten Ansicht können reale Geräte
+bedienen.
 
-- FHEMWEB nicht ungeschützt ins Internet freigeben.
-- Zugangsdaten nicht in Links, Widgets, Screenshots oder öffentliche Issues eintragen.
-- Eine separate Nur-Lese-/Bearbeiterrollenverwaltung im CMS nicht voraussetzen:
-  zunächst sind CMS-Bearbeiter bei der Assetverwaltung gleichberechtigt.
-- Auf Tablets oder Wanddisplays die tatsächlich gewährten FHEM-Rechte prüfen.
-- Beim Verbindungsverlust keine erfolgreichen Schaltaktionen annehmen.
-
-## Dateien und Metadaten
-
-Dokumente werden nur als Download angeboten. Formatprüfung ersetzt keinen
-Virenscanner. Öffne nur vertrauenswürdige Dokumente.
-
-EXIF-Daten können Kamera-, Zeit- und **GPS-Informationen** enthalten. Das CMS liest
-sie lokal im Browser, entfernt sie aber nicht aus der Originaldatei. Entferne
-deshalb sensible Metadaten vor einem Upload, wenn andere Nutzer Zugriff erhalten.
-
-## Vor Änderungen sichern
-
-Vor Installation, Datenumstellung, Wiederherstellung und Versionswechsel eine
-zusammengehörige Sicherung von FHEM-Konfiguration, CMS-Daten, Medien und Code
-anlegen. Automatische CMS-Backups sichern nicht die komplette Installation.
-
-Weiter: [Installation](Installation)
+Weiter: [Installation](Installation) · [Administration](Administration)

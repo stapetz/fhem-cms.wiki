@@ -1,32 +1,14 @@
 # Installation
 
-Diese Anleitung installiert den **stabilen Stand aus `main`**.
-Die Befehle gehören in die FHEM-Befehlszeile, nicht in ein Betriebssystemterminal.
+Die folgenden Befehle gehören in die FHEM-Befehlszeile. Sie installieren den
+freigegebenen Stand aus dem stabilen Updatekanal.
 
-## 1. Voraussetzungen prüfen
+## 1. Vorbereiten
 
-Lies [Voraussetzungen und Sicherheit](Voraussetzungen-und-Sicherheit).
-Erstelle eine vollständige Sicherung deiner FHEM-Installation.
+Prüfe die [Voraussetzungen und Sicherheit](Voraussetzungen-und-Sicherheit)
+und sichere deine FHEM-Installation einschließlich CMS-Daten und Medien.
 
-### Empfehlung: WebSockets für zeitnahe Live-Werte
-
-Für möglichst unmittelbare Wertaktualisierungen empfehlen wir eine nutzbare
-WebSocket-Verbindung zum FHEMWEB-Inform-Endpunkt. Das CMS öffnet diese Verbindung
-selbst (`ws://` bei HTTP, `wss://` bei HTTPS). Ein Reverse Proxy muss
-WebSocket-Upgrades und langlebige Verbindungen zum FHEMWEB-Endpunkt weiterleiten.
-
-**WebSockets sind keine Pflichtvoraussetzung:** Ohne diese Verbindung bleibt das
-CMS bedienbar und liest Gerätewerte alle **30 Sekunden per HTTP-Polling** neu ein.
-Laden, Speichern und Gerätebefehle laufen über HTTP-Anfragen.
-Dieses Polling ist **kein FHEMWEB-Longpoll**; eine vorhandene Longpoll-Einstellung
-allein erfordert deshalb keine Umstellung von FHEMWEB.
-
-Nach dem Öffnen des CMS kannst du die Verbindung in den Browser-Entwicklerwerkzeugen
-unter **Netzwerk → WS** prüfen: `101 Switching Protocols` bestätigt den
-WebSocket-Verbindungsaufbau. Fehlt die Verbindung, Proxy, Anmeldung und Verbindung
-prüfen; den FHEMWEB-Zugriffsschutz nicht abschalten.
-
-## 2. Updatequelle hinzufügen und Dateien laden
+## 2. Updatequelle hinzufügen und laden
 
 ```text
 update add https://raw.githubusercontent.com/stapetz/fhem-cms/main/controls_fhem-cms.txt
@@ -34,10 +16,9 @@ update all https://raw.githubusercontent.com/stapetz/fhem-cms/main/controls_fhem
 shutdown restart
 ```
 
-Die Updateadresse zeigt bewusst auf eine **Controls-Datei**, nicht direkt auf
-eine `.pm`-Datei. Sie installiert das Modul und die zusammengehörigen
-Frontenddateien. `update add` registriert die Quelle; `update all` lädt sie.
-`shutdown restart` startet FHEM neu und unterbricht es entsprechend kurz.
+Die Controls-Datei lädt FHEM-Modul und zusammengehörige Frontenddateien.
+Direktes Aktualisieren einer einzelnen `.pm`-Datei lässt die benötigten
+Browserdateien außen vor.
 
 ## 3. CMS-Device anlegen
 
@@ -47,43 +28,24 @@ Nach dem Neustart:
 define CMS fhemcms
 ```
 
-`CMS` ist ein Beispielname. Wähle bei Bedarf einen anderen Namen und
-verwende ihn in allen folgenden Befehlen. Erlaubt sind Buchstaben,
-Ziffern, Punkt, Unterstrich und Bindestrich.
+`CMS` ist der frei gewählte FHEM-Name des Devices. Verwende den Namen auch in
+den Befehlen dieser Anleitung, wenn du einen anderen wählst. Speichere die
+FHEM-Konfiguration anschließend wie gewohnt.
 
-Das Device erscheint standardmäßig im Raum **FHEM CMS**.
-Die FHEM-Konfiguration anschließend wie üblich speichern.
+## 4. CMS öffnen
 
-## 4. Oberfläche öffnen
+- **CMS starten** öffnet den Editor.
+- **Zeige Homepage** öffnet die veröffentlichte Seite.
+- `get CMS url` zeigt den Homepagepfad.
 
-| Einstieg am Device | Zweck |
-|---|---|
-| **CMS starten** | Bearbeitungsmodus öffnen. |
-| **Zeige Homepage** | Veröffentlichten Stand öffnen. |
-| `get CMS url` | Relativen Pfad zur Homepage anzeigen. |
+Starte mit [Erste Schritte](Erste-Schritte) und wähle Geräte und Readings aus,
+die in deiner Installation vorhanden sind.
 
-Die Einbindung erfolgt unter deinem FHEMWEB-Pfad. Bei einem üblichen Webnamen
-`fhem` und Device `CMS` ist das beispielsweise:
+## Wenn bereits Daten vorhanden sind
 
-```text
-/fhem/fhem-cms/CMS/index.html
-/fhem/fhem-cms/CMS/index.html?mode=edit
-```
+Eine erneute Definition ist kein Reparaturweg für ein vorhandenes CMS.
+Fehlen Seiten oder werden Daten nicht geladen, sichere zuerst den Bestand und
+lies [Sicherungen und Umstellung](Sicherungen-und-Umstellung), bevor du
+Änderungen oder Löschungen ausführst.
 
-Host, Port, FHEMWEB-Webname und Device hängen von deiner Installation ab.
-Verwende bevorzugt die erzeugten Device-Links.
-
-## 5. Ergebnis kontrollieren
-
-- Das Device ist ohne Modul-Ladefehler definiert.
-- Der Editor öffnet sich.
-- Ein neues Device beginnt in **Schema 5 mit 12 Spalten**.
-- Die installierte Modulversion steht im Internal **VERSION** des Devices.
-- Empfohlen: Die WebSocket-Verbindung ist unter **Netzwerk → WS** sichtbar.
-  Ohne WebSocket bleiben Live-Werte mit HTTP-Polling im 30-Sekunden-Takt verfügbar.
-
-Vorhandene alte Daten werden nicht automatisch durch eine neue Startkonfiguration
-ersetzt. Wird eine fehlende oder beschädigte Konfiguration gemeldet, zuerst
-Sicherung und Pfade prüfen, nicht durch wiederholtes Definieren überschreiben.
-
-Weiter: [Erste Schritte](Erste-Schritte) · [Updates](Updates-und-Versionen)
+[Updates](Updates-und-Versionen) · [Fehlerhilfe](Fehlerhilfe-und-FAQ)

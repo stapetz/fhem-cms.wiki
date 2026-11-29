@@ -1,84 +1,49 @@
-# Erste Schritte: die erste eigene Seite
+# Erste Schritte: dein Dashboard aufbauen
 
-Voraussetzung: [Installation](Installation) abgeschlossen und mindestens ein
-FHEM-Device mit einem lesbaren Reading vorhanden.
+Du brauchst ein eingerichtetes [CMS-Device](Installation) und mindestens ein
+FHEM-Gerät mit auslesbarem Reading. Die folgenden Schritte führen vom leeren
+Entwurf zu einer veröffentlichbaren Startseite.
 
-## 1. Den Editor öffnen
+## 1. Editor öffnen
 
-Am CMS-Device **CMS starten** wählen. Die Werkzeugleiste enthält die Menüs
-**Datei**, **Bearbeiten** und **Ansicht**.
-Falls eine alte Installation **Jetzt umstellen** anbietet, zunächst die
-[Umstellungsanleitung](Sicherungen-und-Umstellung) lesen.
+Wähle am CMS-Device **CMS starten**. Im Bearbeitungsmodus stehen die Menüs
+**Datei**, **Bearbeiten**, **Einfügen** und **Ansicht** bereit. Bei einer
+angebotenen Umstellung alter Seitendaten lies zuerst
+[Sicherungen und Umstellung](Sicherungen-und-Umstellung).
 
-Bei einer neuen, leeren Konfiguration erscheint der **Einrichtungsassistent**:
+![Geräte- und Bildschirmvorschau](images/handbuch/device-preview.png)
 
-![Einrichtungsassistent mit Beispieldaten](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/einrichtungsassistent-start.png)
+## 2. Einen Live-Wert hinzufügen
 
-* **Mit leerer Startseite fortfahren:** Die Oberfläche selbst gestalten.
-* **Räume und Geräte auswählen:** Räume und Geräte auswählen, die Vorschau
-  prüfen und das Ergebnis ausdrücklich als Entwurf übernehmen.
-* **Magic - auf gut Glück:** Einen Entwurf aus erkannten Geräten erzeugen.
-  Magic berücksichtigt höchstens acht Räume mit je acht Widgets; nicht
-  erkannte Geräte können später von Hand ergänzt werden.
+1. Wähle **Einfügen → Widget hinzufügen → Wert**.
+2. Suche das passende FHEM-Gerät und wähle ein Reading.
+3. Vergib einen verständlichen Titel und, falls nötig, eine Einheit.
+4. Speichere das Widget.
 
-Der Assistent veröffentlicht keine Änderungen. Nach `purge` und Neuanlage
-eines Devices kann er erneut erscheinen. Erzeugte Bedienelemente können reale
-Geräte steuern. Die Abbildungen zeigen ausschließlich erfundene Testdaten.
+Die Kachel zeigt nun den aktuellen Wert des gewählten Readings. Einzelheiten
+zu Anzeigen und Bedienelementen findest du unter [Widgets](Widgets).
 
-![Raumauswahl mit Beispieldaten](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/einrichtungsassistent-raeume.png)
+## 3. Seite ergänzen und ordnen
 
-Die folgenden Schritte beschreiben den manuellen Ausbau mit leerer Startseite
-oder einer bereits bestehenden Einrichtung.
+Füge über **Einfügen** eine Textkachel oder weitere Widgets hinzu. Ziehe eine
+Kachel am Verschiebegriff an die gewünschte Stelle; mit dem Griff unten rechts
+passt du die Größe an. Für den Anfang ist das Rasterlayout der einfachste Weg.
+Die [Gestaltungsanleitung](Gestaltung-und-Medien) erklärt Layouts, Themes,
+Hintergründe und mobile Ansichten.
 
-## 2. Ein Wert-Widget hinzufügen
+## 4. Vorschau prüfen
 
-1. **Einfügen → Widget hinzufügen** öffnen.
-2. Das Widget **Wert** auswählen; die Widgetsuche hilft bei der Auswahl.
-3. Über die Geräteauswahl ein vorhandenes FHEM-Device suchen.
-4. Ein Reading auswählen, beispielsweise eine Temperatur.
-5. Einen Titel setzen, z. B. „Außentemperatur“.
-6. Passende Einheit eingeben, z. B. `°C`.
-7. Mit **Speichern** bestätigen.
+Öffne **Ansicht → Vorschau**, um den Entwurf ohne Editorwerkzeuge zu prüfen.
+Kontrolliere auf breiter und schmaler Ansicht, ob Titel und Inhalte lesbar
+bleiben. Die Vorschau veröffentlicht nichts.
 
-Device- und Reading-Namen sind Beispiele, keine automatisch angelegten
-Sensoren. Wähle die tatsächlichen Namen aus deiner FHEM-Installation.
+## 5. Veröffentlichen
 
-## 3. Größe und Position anpassen
+Wenn alles stimmt, wähle **Datei → Entwurf veröffentlichen**. Öffne
+**Zeige Homepage** oder lade eine bereits geöffnete Homepage neu.
 
-Das Widget am Punktgriff verschieben. Am Griff **unten rechts** skalieren.
-Beide Änderungen rasten im Seitenraster ein.
-Die Werkzeuge erscheinen auf Mausgeräten beim Überfahren oder Tastaturfokus,
-auf Touchgeräten ohne Hover dauerhaft.
+> **Bedienelemente können reale Geräte steuern.** Prüfe Gerät, Befehl und
+> FHEM-Rechte, bevor du eine Schaltaktion in der Live-Ansicht testest.
 
-Warte, bis die Speicherung abgeschlossen ist. Die Änderung liegt nun
-als **Entwurf** vor.
-
-## 4. Eine Überschrift ergänzen
-
-Ein **Textwidget** hinzufügen, eine Überschrift und einen kurzen Einleitungstext
-eingeben, speichern und oberhalb der Anzeige platzieren.
-Eine große Seitentitelzeile entsteht nicht automatisch; du gestaltest sie selbst.
-
-## 5. Vorschau prüfen
-
-Unter **Ansicht → Vorschau** den Entwurf ohne Bearbeitungswerkzeuge ansehen.
-Zusätzlich die Geräte-Vorschau für schmale und breite Ansichten verwenden.
-Die Vorschau veröffentlicht nichts.
-
-## 6. Veröffentlichen
-
-**Datei → Entwurf veröffentlichen** wählen.
-Danach **Zeige Homepage** öffnen oder eine bestehende Homepage neu laden.
-Jetzt sind die Änderungen auch dort sichtbar.
-
-> **Achtung bei Bedienelementen:** Eine Vorschau ist nicht automatisch ein
-> Simulationsmodus für angeschlossene Geräte. Zum gefahrlosen Experimentieren
-> Testdevices verwenden; Schaltaktionen in der Ansicht können reale Geräte betreffen.
-
-## Nächste Ausbauschritte
-
-- [Weitere Seiten anlegen](Seiten-und-Navigation)
-- [Theme und Titelausrichtung festlegen](Layout-und-mobile-Ansicht)
-- [Widgets kennenlernen](Widgets)
-- [Bilder und Dokumente verwalten](Assetmanager)
-- [Ein vollständiges Beispielprojekt nachbauen](Beispielprojekt)
+Weiter: [Editor und Veröffentlichung](Editor-und-Veroeffentlichen) ·
+[Seiten und Navigation](Seiten-und-Navigation) · [Widgets](Widgets)

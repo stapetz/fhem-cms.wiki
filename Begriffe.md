@@ -2,29 +2,17 @@
 
 | Begriff | Bedeutung |
 |---|---|
-| FHEM-Device | Ein in FHEM definiertes Gerät oder logisches Objekt. |
-| Reading | Ein Wert eines Devices, etwa `temperature`, `state` oder `battery`. Namen sind geräteabhängig. |
-| Set-Befehl | Ein vom Device angebotener Schreibbefehl, beispielsweise zum Schalten. |
-| CMS-Device | Ein FHEM-Device des Typs `fhemcms`, das eine eigene Oberfläche und eigene Daten verwaltet. |
-| Seite | Ein Bereich der Oberfläche, z. B. „Wohnen“ oder „Energie“. |
-| Widget / Kachel | Ein auf einer Seite platziertes Anzeige- oder Bedienelement. |
-| Navigation | Das gemeinsame Navigationswidget für die Seiten eines CMS-Devices. |
-| Live / Homepage | Die veröffentlichte Konfiguration der Oberfläche. |
-| Entwurf | Gespeicherte, aber noch nicht veröffentlichte Änderungen an Seiten und Widgets. |
-| Vorschau | Darstellung des Entwurfs ohne Editorwerkzeuge; nicht mit einer gefahrlosen Simulation aller Geräteaktionen gleichsetzen. |
-| Asset | Eine im CMS abgelegte Bild- oder Dokumentdatei. |
-| Stammordner | Oberste Ebene im Assetmanager. |
-| Schema 5 | Speicherformat für Rasterseiten. Die Schema-Version ist nicht die Modulversionsnummer. |
-| Schema 6 | Speicherformat für Freeform. Raster- und Freeform-Seiten können im selben CMS liegen. |
-| Rasterdichte | Anzahl der Spalten für das grafische Positionieren; kein festes Pixelmaß. |
-| Platzhalter | Ein Ausdruck wie `{{Garten:temperature}}`, der durch einen aktuellen Wert ersetzt wird. |
-| `main` | Veröffentlichter, stabiler Projektstand. |
-| `dev` | Entwicklungs- und Teststand; nicht automatisch für den produktiven Einsatz freigegeben. |
+| **CMS-Device** | FHEM-Device, das deine Seiten, Einstellungen und Medien verwaltet. |
+| **Reading** | Ein vom FHEM-Device bereitgestellter Wert oder Zustand. |
+| **Widget** | Anzeige, Bedienelement oder Inhaltskachel auf einer CMS-Seite. |
+| **Entwurf** | Noch nicht veröffentlichte Änderungen an Seiten und Widgets. |
+| **Live** | Der veröffentlichte Stand, den Besucher der Homepage sehen. |
+| **Vorschau** | Darstellung des Entwurfs ohne Editorwerkzeuge. |
+| **Asset** | Im Assetmanager verwaltete Bild- oder Dokumentdatei. |
+| **Rasterlayout** | Widgets an Rasterzellen ausrichten und in ihrer Größe anpassen. |
+| **Freiformlayout** | Widgets frei auf der Seitenfläche positionieren. |
+| **Floorplan** | Seite mit Grundrissbild und darauf angeordneten Geräte-Pins. |
+| **SYSMON** | FHEM-Device, das Systemwerte bereitstellt. |
+| **DbLog / FileLog** | FHEM-Quellen für gespeicherte Messwerte und historische Graphen. |
 
-## Beispiel
-
-`CMS` ist das CMS-Device. Auf dessen Seite „Garten“ liegt ein Wert-Widget.
-Dieses liest das Reading `temperature` des FHEM-Devices `Aussensensor`.
-Die drei Namen gehören zu unterschiedlichen Ebenen und müssen nicht identisch sein.
-
-[Zur Startseite](Home) · [Erste Schritte](Erste-Schritte)
+[Widgetübersicht](Widgets) · [Editor und Gruppen](Editor-und-Gruppen)

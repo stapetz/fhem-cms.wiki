@@ -1,85 +1,41 @@
-# Wert, Uhr und Status-Symbol
+# Wert, Uhr und Symbol
 
-## Wert: ein Reading im Mittelpunkt
+Diese Widgets liefern kompakte Anzeigen für aktuelle Werte und Zustände.
+Füge sie über **Einfügen → Widget hinzufügen** hinzu und wähle im Dialog
+Gerät und Reading aus deiner FHEM-Installation.
 
-![Screenshot des Wertwidgets mit Temperaturanzeige](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-wert.png)
+## Wert
 
-*Echtes Widget aus Version 1.6.1 mit fiktiven Beispieldaten im dunklen Theme.*
+![Wert-Widget](images/handbuch/widget-fhem-value.png)
+![Wert-Widget konfigurieren](images/handbuch/config-fhem-value.png)
 
-### Einstellungsdialog: Wert
+1. Wähle **Wert** und das FHEM-Gerät.
+2. Wähle das Reading, dessen Inhalt erscheinen soll.
+3. Vergib einen verständlichen Titel.
+4. Trage bei Bedarf eine Einheit ein, etwa `°C`, `W` oder `%`.
 
-![Einstellungsdialog des Wertwidgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-wert.png)
+Die Einheit ist eine Beschriftung und rechnet den Wert nicht um. Fehlt der
+Wert, zeigt das Widget einen Hinweis statt einer erfundenen Zahl.
 
-1. **Wert** hinzufügen.
-2. Device auswählen.
-3. Reading aus der Liste auswählen.
-4. Optional Titel, Einheit und Icon einstellen.
-5. Speichern und Größe im Seitenraster anpassen.
+## Uhr
 
-Das Widget zeigt den aktuellen Wert groß an; ein Icon steht davor und die
-Einheit dahinter. Bei fehlendem Wert erscheint ein Gedankenstrich.
-Es liest nur und sendet keine Gerätebefehle.
+![Uhr-Widget](images/handbuch/widget-fhem-clock.png)
+![Uhr-Widget konfigurieren](images/handbuch/config-fhem-clock.png)
 
-### Beispiel
+Wähle eine digitale oder analoge Anzeige. Aktiviere Datum und Wochentag,
+wenn sie in die Kachel gehören. Passe anschließend die Größe so an, dass
+Zeit- und Datumszeile gut lesbar sind.
 
-| Feld | Beispiel |
-|---|---|
-| Titel | Außentemperatur |
-| Device | Ein vorhandener Außensensor |
-| Reading | Dessen Temperaturreading |
-| Einheit | `°C` |
+## Symbol
 
-Die tatsächlichen Namen aus deiner FHEM-Installation auswählen.
-Für Gesamtenergie die Einheit des zugrunde liegenden Readings prüfen:
-`kWh` als Text ist keine automatische Wh-/kWh-Umrechnung.
+![Symbol-Widget](images/handbuch/widget-fhem-icon.png)
+![Symbol-Widget konfigurieren](images/handbuch/config-fhem-icon.png)
 
-## Uhr / Datum
+Wähle Gerät und Reading, danach ordne den relevanten Zuständen passende
+Symbole zu. Nutze die Symbolauswahl und kontrolliere in der Vorschau, ob
+auch nicht zugeordnete oder wechselnde Zustände verständlich bleiben.
 
-![Screenshot des Uhrwidgets mit Datum](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-uhr.png)
+Ein Symbol zeigt einen Zustand an; zum Schalten verwende ein
+[Schalter- oder Taster-Widget](Thermostat-und-Steuerung).
 
-*Beispiel der digitalen Uhr mit Datum; weitere Darstellungsvarianten sind einstellbar.*
-
-### Einstellungsdialog: Uhr
-
-![Einstellungsdialog des Uhrwidgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-uhr.png)
-
-Als digitale Uhr, digitale Uhr mit Datum oder Analoguhr darstellbar.
-Sekunden, Datum und Wochentag lassen sich ergänzend einblenden.
-
-Die Anzeige nutzt die **lokale Zeit des Browsers**, nicht ein beliebiges
-FHEM-Zeitreading. Bei falscher Zeit daher Uhrzeit und Zeitzone des
-Anzeigegeräts kontrollieren.
-
-## Status-Symbol
-
-![Screenshot des Statuswidgets mit Fenstersymbol](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/widget-status.png)
-
-*Echtes Statuswidget mit einem neutralen Beispielicon für ein geschlossenes Fenster.*
-
-### Einstellungsdialog: Status-Symbol
-
-![Einstellungsdialog des Statuswidgets](https://raw.githubusercontent.com/wiki/stapetz/fhem-cms/images/dialog-status.png)
-
-Ein Reading wird anhand von Zuordnungen in ein Symbol mit Farbe übersetzt.
-
-Beispiel für einen Fensterkontakt:
-
-| Tatsächlicher Readingwert | Gewünschte Bedeutung |
-|---|---|
-| `open` | Fenster offen, auffällige Farbe |
-| `closed` | Fenster geschlossen, ruhige Farbe |
-| andere Werte | Nicht zugeordnete Werte erscheinen als Text |
-
-Die Zuordnungen müssen den **exakten** Werten des Geräts entsprechen.
-Ein Sensor kann statt `open` etwa andere Begriffe oder Zahlen liefern.
-
-Das Status-Symbol ist eine Anzeige und löst keine Schaltaktion aus.
-
-## Gestaltungstipps
-
-- Status nicht ausschließlich über Farbe erklären; passende Icons/Titel nutzen.
-- Den längsten erwartbaren Wert ausprobieren.
-- Ähnliche Anzeigen auf einer Seite gleich groß gestalten.
-- Einheiten nicht zusätzlich im Readingtext und im Einheitenfeld doppeln.
-
-[Zur Widgetübersicht](Widgets) · [Steuerungswidgets](Thermostat-und-Steuerung)
+[Alle Widgets](Widgets) · [Systemstatus](Systemstatus-und-Eventmonitor)

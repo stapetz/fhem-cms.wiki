@@ -1,111 +1,47 @@
-# Sicherungen, Wiederherstellung und Umstellung
+# Sicherungen und Wiederherstellung
 
-## Was muss gesichert werden?
+Eine CMS-Sicherung sollte zugehörige FHEM-Konfiguration, Seiten, Entwurf,
+Sicherungen und Medien umfassen. Die im CMS angelegten Konfigurations-
+sicherungen enthalten keine Kopie der Medien und ersetzen kein externes
+Backup.
 
-Eine vollständige Sicherung umfasst zusammengehörig:
+## Vor Änderungen sichern
 
-- FHEM-Konfiguration,
-- CMS-Konfigurationen, Entwurf und Backups,
-- Bilder und Dokumente,
-- Modul und zugehörige Frontenddateien.
+Lege vor einer Aktualisierung, Datenübernahme, Wiederherstellung oder
+Löschung eine externe Sicherung an. Bewahre CMS-Konfigurationen und
+zugehörige Medien gemeinsam auf. Prüfe, dass du weißt, wie du die Dateien
+wiederherstellst.
 
-Eine reine Konfigurationssicherung enthält **keine Medien**.
-Auch die Wiederherstellung eines älteren Seitenbackups holt eine inzwischen
-gelöschte Assetdatei nicht zurück.
+## CMS-Sicherung wiederherstellen
 
-Die Pfade stehen unter [Dateien und Befehle](Dateien-und-Befehle).
-Für konsistente externe Sicherungen Schreibzugriffe vermeiden bzw. die
-FHEM-Instanz passend zu deinem Sicherungsverfahren anhalten.
+1. Öffne im Editor **Datei → Sicherungen / Wiederherstellung**.
+2. Wähle eine Sicherung und lasse sie prüfen.
+3. Vergleiche den gesicherten Stand mit der aktuellen Homepage.
+4. Sichere den aktuellen Zustand extern, bevor du fortfährst.
+5. Starte die Wiederherstellung bewusst und prüfe anschließend die Homepage.
 
-## Automatische Konfigurationsbackups
+Die Wiederherstellung ändert den Live-Stand. Ein vorhandener Entwurf kann
+die Aktion blockieren; entscheide vorher, ob du ihn veröffentlichen oder
+verwerfen willst. Eine Sicherung der Seiten stellt gelöschte Assets nicht
+wieder her.
 
-Beim Veröffentlichen wird der bisherige Live-Stand gesichert.
-Diese Sicherungen schützen Konfigurationen, ersetzen aber kein vollständiges
-Backup und keine Prüfung auf Wiederherstellbarkeit.
+## Ältere Seitendaten übernehmen
 
-## Wiederherstellung im aktuellen Editor
+Wenn der Editor eine Umstellung anbietet, erstelle zuerst eine vollständige
+externe Sicherung. Lies die Bestätigung aufmerksam und beachte, dass sich
+Positionen und Größen der Widgets ändern können. Prüfe danach jede Seite,
+Navigation und Widgetzuordnung im Entwurf. Die Umstellung veröffentlicht
+nicht automatisch.
 
-1. **Datei → Sicherungen / Wiederherstellung** öffnen.
-2. Gewünschtes Backup auswählen.
-3. **Backup prüfen** wählen.
-4. Live und Backup im Vergleich ansehen.
-5. Die geforderte externe Sicherung prüfen/bestätigen.
-6. **Backup wiederherstellen** ausführen.
+Bei Fehlern nicht mehrfach auf den Umstellungsbefehl klicken. Sichere
+Meldungen und Zustand prüfen und die [Fehlerhilfe](Fehlerhilfe-und-FAQ)
+verwenden.
 
-Ein vorhandener Entwurf muss für diese Wiederherstellung vorher veröffentlicht
-oder verworfen werden. Nicht unüberlegt veröffentlichen, nur um die Sperre zu lösen:
-entscheide fachlich, welcher Stand erhalten bleiben soll.
+## Vollständiger Rückweg
 
-**Eine ausgewählte Entwurfssicherung wird nicht automatisch als Entwurf
-wiederhergestellt.** Der Restore ersetzt den Live-Stand.
-Für einen vollständigen Rollback mit getrenntem Entwurf müssen beide
-Originaldateien aus den zugehörigen Sicherungen bei gestopptem FHEM
-wiederhergestellt werden.
+Für einen Versions- oder Datenrückweg müssen Modul, CMS-Daten und Medien
+zusammenpassen. Installiere nicht einfach ein älteres Modul über einen
+neueren Datenstand. Stelle den zuvor gesicherten, zusammengehörigen Zustand
+wieder her und kontrolliere ihn vor dem produktiven Einsatz.
 
-## Alte Layouts auf Schema 5 umstellen
-
-Neue CMS-Devices starten bereits in Schema 5.
-Bei alten Devices zeigt der Editor **Jetzt umstellen**.
-
-### Vorher
-
-- Vollständige externe Sicherung anlegen.
-- Alle beteiligten Browserfenster berücksichtigen.
-- Wissen, dass Positionen und Größen neu vergeben werden.
-
-### Ausführen
-
-**Jetzt umstellen** direkt im Editor wählen.
-Alternativ ist vorgesehen:
-
-```text
-set CMS layoutupgrade
-```
-
-Es gibt keine zusätzliche Rastervorschau, Sicherungscheckbox oder
-Einzelbestätigung im Umstellungsablauf. Deshalb vorher selbst sichern.
-Die separate Seite unter dem FHEMWEB-Pfad
-`fhem-cms/examples/migration-preview.html` bietet ebenfalls den Umstellungsbutton.
-Der historische Dateiname bedeutet nicht, dass die Aktion nur eine Vorschau ist.
-
-### Ergebnis
-
-- Alle Seiten werden auf Schema 5 mit 12 Spalten umgestellt.
-- Widgets und Einstellungen sowie beide Platzhalterformen bleiben erhalten.
-- Live und vorhandener Entwurf werden **getrennt** umgestellt.
-- Der Entwurf wird nicht automatisch veröffentlicht oder verworfen.
-- Die Navigation belegt die erste Rasterzeile.
-- Widgets werden in bisheriger Reihenfolge mit drei Kacheln je Zeile neu angeordnet.
-- Bilder/Dokumente werden nicht verändert.
-- Danach Positionen und Größen im Editor nacharbeiten.
-
-## Sicherungen und Journal bei der Umstellung
-
-Das Modul prüft beide Konfigurationen und erstellt bytegenaue Sicherungen.
-Die Dateinamen stehen im FHEM-Log bzw. auf der separaten Umstellungsseite.
-Ein `layout-upgrade.json`-Journal hält einen begonnenen Auftrag fest.
-
-Wird die Umstellung unterbrochen, bleiben Sicherungen erhalten. Zugriffe auf
-einen gemischten Layoutstand werden gesperrt; beim Neustart wird der Auftrag
-fortgesetzt. Extern veränderte oder ungültige Daten werden nicht blind überschrieben.
-
-Bei Fehlern zuerst Log, Journal und Sicherungen prüfen.
-Keine wiederholten direkten Dateischreibversuche starten.
-Die automatischen Sicherungen sind keine Garantie gegen Stromausfall oder
-gleichzeitige externe Schreiber.
-
-## Rückkehr zu einer älteren Modulversion
-
-Nicht lediglich eine ältere `.pm`-Datei installieren.
-Ältere Module können Schema 5 nicht sicher interpretieren.
-Für einen Versions-Rollback nur einen vollständigen, zusammengehörigen
-Code-, Asset- und Datenstand verwenden und zunächst isoliert testen.
-
-## Interne Befehle nicht als Anleitung verwenden
-
-`version5draft`, `migrationcommit` und weitere zustandsgebundene
-Transaktionsbefehle sind Schnittstellen der Oberfläche.
-Die alten direkten `config`-/`draft`-Schreibwege sind für Schema 5 nicht
-der unterstützte Bearbeitungsweg. Verwende die Dialoge.
-
-[Updates](Updates-und-Versionen) · [Fehlerhilfe](Fehlerhilfe-und-FAQ)
+[Administration](Administration) · [Dateien und Befehle](Dateien-und-Befehle)

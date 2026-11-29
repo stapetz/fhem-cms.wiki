@@ -1,37 +1,40 @@
-## fhem-cms
-
+# fhem-cms
 [Startseite](Home) · [Begriffe](Begriffe)
 
-### Kennenlernen und einrichten
-- [Idee und Funktionsumfang](Systemidee)
+### Starten
+- [Funktionsüberblick](Systemidee)
 - [Voraussetzungen und Sicherheit](Voraussetzungen-und-Sicherheit)
 - [Installation](Installation)
-- [Updates und Versionen](Updates-und-Versionen)
 - [Erste Schritte](Erste-Schritte)
+- [Updates](Updates-und-Versionen)
 
-### Oberfläche gestalten
-- [Editor und Veröffentlichen](Editor-und-Veroeffentlichen)
+### Gestalten
+- [Editor, Entwurf und Veröffentlichung](Editor-und-Veroeffentlichen)
+- [Raster, Freiform und Gruppen](Editor-und-Gruppen)
 - [Seiten und Navigation](Seiten-und-Navigation)
-- [Theme-Manager und Hintergrundbilder](Theme-Manager)
-- [Layout und mobile Ansicht](Layout-und-mobile-Ansicht)
-- [Floorplan Küche: Schritt für Schritt](Floorplan-Kueche)
-- [Widgetübersicht](Widgets)
-- [Anrufliste](Anrufliste)
-- [DWD-Wetter](DWD-Wetter)
-- [Wert, Uhr und Status](Wert-Uhr-und-Status)
-- [Thermostat und Steuerung](Thermostat-und-Steuerung)
-- [Tabelle, Diagramm, SolarFlow](Tabelle-Diagramm-und-SolarFlow)
-- [VolvoConnect: Fahrzeug und Modul](VolvoConnect-Widget)
-- [Text und Bilder](Text-und-Bilder)
-- [Platzhalter und HTML](Platzhalter-und-HTML)
-- [LinkWidget](LinkWidget)
+- [Themes, Layout und Medien](Gestaltung-und-Medien)
+- [Floorplan einrichten](Floorplan-Kueche)
+- [Text, Bilder und Links](Text-und-Bilder)
+- [Freies HTML und Bedingungen](Bedingungen-und-Freies-HTML)
 - [Assetmanager](Assetmanager)
 
-### Betrieb und Praxis
-- [Historische Daten](Historische-Daten)
-- [Sicherungen und Umstellung](Sicherungen-und-Umstellung)
+### Widgets
+- [Alle Widgets](Widgets)
+- [Wert, Uhr und Symbol](Wert-Uhr-und-Status)
+- [Thermostat und Steuerung](Thermostat-und-Steuerung)
+- [Tabelle und Solar](Tabelle-Diagramm-und-SolarFlow)
+- [Graphen und historische Daten](Graphen)
+- [Systemstatus und Eventmonitor](Systemstatus-und-Eventmonitor)
+- [Wetter](DWD-Wetter)
+- [Anrufliste](Anrufliste)
+- [VolvoConnect](VolvoConnect-Widget)
+- [LinkWidget](LinkWidget)
+
+### Verwalten und Hilfe
+- [Administration](Administration)
 - [Dateien und Befehle](Dateien-und-Befehle)
+- [Sicherungen und Umstellung](Sicherungen-und-Umstellung)
 - [Fehlerhilfe und FAQ](Fehlerhilfe-und-FAQ)
-- [Beispielprojekt](Beispielprojekt)
+- [Praxisaufbau](Beispielprojekt)
 
 [GitHub-Projekt](https://github.com/stapetz/fhem-cms)
