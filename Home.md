@@ -6,7 +6,7 @@ fhem-cms macht aus deinen FHEM-Geräten und ihren Live-Readings ein persönliche
 Dashboard. Ordne Anzeigen und Bedienelemente per Maus oder Touch an, ergänze
 Texte, Bilder und Links und prüfe jede Änderung, bevor du sie veröffentlichst.
 
-Dieses Handbuch beschreibt den stabilen Funktionsstand **1.15.0**.
+Dieses Handbuch beschreibt den stabilen Funktionsstand **1.16.0**.
 
 ![Dashboard im CMS](images/handbuch/dashboard.png)
 
@@ -48,7 +48,7 @@ bereitstellst.
 
 ## Schnell weiter
 
-- [Alle 20 Widgets und ihre Anleitungen](Widgets)
+- [Widgets und ihre Anleitungen](Widgets)
 - [Raster, freie Platzierung und Gruppen](Editor-und-Gruppen)
 - [Systemstatus und Live-Eventmonitor](Systemstatus-und-Eventmonitor)
 - [Graphen und historische Werte](Graphen)

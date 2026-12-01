@@ -23,6 +23,8 @@ Hinweise beachten.
 
 Die Navigation wird direkt über ihr Bearbeitungswerkzeug angepasst. Details
 stehen unter [Seiten und Navigation](Seiten-und-Navigation).
+Den Einrichtungsassistenten kannst du auch bei vorhandenen Seiten über
+**Einfügen → Einrichtungsassistent** erneut öffnen.
 
 ## Was wird wann gespeichert?
 
@@ -35,6 +37,9 @@ stehen unter [Seiten und Navigation](Seiten-und-Navigation).
 
 Prüfe die Vorschau, Gerätezuordnungen und Links, bevor du veröffentlichst.
 Danach die Homepage neu laden.
+Die Seitenvorschau kann wie die Seite bedient werden: Dabei können
+Geräteaktionen tatsächlich FHEM erreichen. Eine Konfigurationsvorschau im
+Widgetdialog sendet dagegen keine Gerätebefehle.
 
 ## Aktionen, die sofort gelten
 

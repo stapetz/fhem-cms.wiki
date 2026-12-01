@@ -28,6 +28,14 @@ an dem der aktuelle Zustand erkennbar ist. Lege fest, ob eine Beschriftung
 angezeigt werden soll. Teste das Verhalten erst in der Live-Ansicht und nur,
 wenn der Schaltvorgang unbedenklich ist.
 
+## Lichtsteuerung
+
+Wähle ein geeignetes Lichtgerät und ordne ein Statusreading sowie die
+angebotenen Ein- und Ausschaltbefehle zu. Wenn das Gerät passende Readings
+und Set-Befehle bereitstellt, kannst du zusätzlich Helligkeit, Farbe,
+Weißton und Presets konfigurieren. Prüfe die Zuordnungen vor dem Speichern;
+die verfügbaren Funktionen hängen vom Gerät ab.
+
 ## Taster
 
 ![Taster-Widget](images/handbuch/widget-fhem-button.png)

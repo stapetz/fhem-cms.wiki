@@ -1,4 +1,4 @@
-# Widgets: alle 20 Möglichkeiten
+# Widgets und ihre Möglichkeiten
 
 Widgets verbinden deine Seite mit FHEM oder ergänzen sie um Inhalte. Öffne
 **Einfügen → Widget hinzufügen**, um einen Typ auszuwählen. Mit
@@ -21,6 +21,10 @@ passende Widgets vorschlagen lassen.
 | **FHEM- und Systemstatus** (`system-monitor`) | Zeigt FHEM-Erreichbarkeit, Systemwerte und Logstatus. | Quelle und Detailansicht: [Systemstatus](Systemstatus-und-Eventmonitor). |
 | **Anrufliste** (`fhem-calllist`) | Listet Anrufe mit ausgewählten Informationen. | FB_CALLLIST konfigurieren: [Anrufliste](Anrufliste). |
 
+Die kompakten Smart Cards zeigen je nach Auswahl Sensorwerte, Kontaktzustände,
+Batterie, Gerätestatus oder Raumklima. Wähle die passenden Geräte und Readings
+und prüfe die Anzeige in der Widgetvorschau.
+
 ## Geräte bedienen
 
 | Widget | Aufgabe | Einrichtung und Anleitung |
@@ -30,6 +34,7 @@ passende Widgets vorschlagen lassen.
 | **Taster** (`fhem-button`) | Sendet einen festgelegten Gerätebefehl. | Befehl und Beschriftung: [Taster](Thermostat-und-Steuerung#taster). |
 | **Regler** (`fhem-slider`) | Ändert einen Zahlenwert über einen Schieberegler. | Befehl, Reading und Wertebereich: [Regler](Thermostat-und-Steuerung#regler). |
 | **Wert auswählen** (`fhem-select`) | Setzt einen Eintrag aus einer begrenzten Werteliste. | Dropdown oder Schaltflächen: [Auswahl](Thermostat-und-Steuerung#wert-auswählen). |
+| **Lichtsteuerung** (`fhem-light`) | Steuert ein geeignetes Licht mit Helligkeit und optional Farbe oder Weißton. | Readings und angebotene Befehle zuordnen: [Lichtsteuerung](Thermostat-und-Steuerung#lichtsteuerung). |
 
 ## Inhalte und Navigation
 
@@ -52,5 +57,7 @@ passende Widgets vorschlagen lassen.
 Wähle nur Readings und Befehle, die dein Gerät tatsächlich bereitstellt.
 Bei Bedienelementen prüfe in FHEM, was ein Befehl bewirkt. Das CMS legt keine
 Geräte oder Readings an und ergänzt keine fehlenden Logdaten.
+Widgetdialoge bieten eine Vorschau; optional lassen sich Titel und Untertitel
+anzeigen. Die Konfigurationsvorschau sendet keine Gerätebefehle.
 
 [Erste Schritte](Erste-Schritte) · [Editor und Gruppen](Editor-und-Gruppen)
