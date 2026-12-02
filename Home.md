@@ -6,7 +6,19 @@ fhem-cms macht aus deinen FHEM-Geräten und ihren Live-Readings ein persönliche
 Dashboard. Ordne Anzeigen und Bedienelemente per Maus oder Touch an, ergänze
 Texte, Bilder und Links und prüfe jede Änderung, bevor du sie veröffentlichst.
 
-Dieses Handbuch beschreibt den stabilen Funktionsstand **1.16.0**.
+Dieses Handbuch beschreibt den stabilen Funktionsstand **1.18.0**.
+
+## Neu: Einrichtung und Bildgalerie
+
+- [Einrichtungsassistent](Einrichtungsassistent): Magic oder geführte Auswahl
+  mit echten Widgetvorschauen, Zielgerät, Theme und Layoutdichte.
+- [Bild anzeigen / Slideshow](Bild-anzeigen-und-Slideshow): Einzelbilder,
+  dynamische Ordner, unabhängige Bildfolgen und übersichtliche Bildauswahl.
+- Beide Anleitungen enthalten mehrere Screenshots und einen animierten
+  Rundgang mit **2,5 Sekunden je Ansicht**. Alle Beispiele sind neutral.
+- Navigation direkt am Element skalieren; Assetrichtlinien je CMS in der
+  globalen Administration verwalten; Energiequellen mit expliziten Einheiten
+  und Flussrichtungen konfigurieren.
 
 ![Dashboard im CMS](images/handbuch/dashboard.png)
 

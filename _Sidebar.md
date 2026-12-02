@@ -6,6 +6,7 @@
 - [Voraussetzungen und Sicherheit](Voraussetzungen-und-Sicherheit)
 - [Installation](Installation)
 - [Erste Schritte](Erste-Schritte)
+- [Einrichtungsassistent mit Bildstrecke](Einrichtungsassistent)
 - [Updates](Updates-und-Versionen)
 
 ### Gestalten
@@ -15,6 +16,7 @@
 - [Themes, Layout und Medien](Gestaltung-und-Medien)
 - [Floorplan einrichten](Floorplan-Kueche)
 - [Text, Bilder und Links](Text-und-Bilder)
+- [Bild anzeigen / Slideshow mit Bildstrecke](Bild-anzeigen-und-Slideshow)
 - [Freies HTML und Bedingungen](Bedingungen-und-Freies-HTML)
 - [Assetmanager](Assetmanager)
 

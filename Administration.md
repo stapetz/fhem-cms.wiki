@@ -41,6 +41,14 @@ In der Zeile eines CMS-Devices stehen **JSON exportieren** und
 Konfigurationsdateien können Gerätenamen, Links, Readings und private
 Informationen enthalten. Teile Exporte nicht unbereinigt.
 
+## Assetmanager je CMS verwalten
+
+Bei jedem aktiven, nicht gesperrten CMS öffnet **Assetmanager verwalten**
+ein eigenes Popup. Dort stehen erlaubte Dateitypen und Grenzen für Bilder,
+Dokumente sowie den Gesamtspeicher. Diese administrativen Optionen sind aus
+dem normalen Assetmanager entfernt. Änderungen gelten nur für das gewählte
+CMS; Bestätigungen und Fehler im Popup beachten.
+
 ## Historische Datenquellen prüfen
 
 Die Administration stellt die ermittelten Logquellen für die Auswahl

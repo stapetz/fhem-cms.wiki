@@ -41,6 +41,7 @@ und prüfe die Anzeige in der Widgetvorschau.
 | Widget | Aufgabe | Einrichtung und Anleitung |
 |---|---|---|
 | **Textbaustein** (`text`) | Zeigt formatierten Text, Bilder und Tabellen. | Inhalte erstellen: [Text, Bilder und Links](Text-und-Bilder). |
+| **Bild anzeigen / Slideshow** (`fhem-slideshow`) | Einzelbild oder Bildfolge aus lokalen Assets und Ordnern. | [Bildgalerie mit Screenshots und GIF](Bild-anzeigen-und-Slideshow). |
 | **Freies HTML** (`fhem-html`) | Gestaltet eigene Inhalte und bindet Live-Readings ein. | Editorhilfe, Bedingungen und sichere Einbettung: [Freies HTML](Bedingungen-und-Freies-HTML). |
 | **LinkWidget** (`fhem-link`) | Öffnet CMS-Seiten, Webseiten oder Dateien über Kacheln. | Ziele und Darstellung: [LinkWidget](LinkWidget). |
 

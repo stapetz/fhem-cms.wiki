@@ -2,6 +2,12 @@
 
 Der Assetmanager verwaltet Bilder und Dokumente, die du in Texten,
 Linkkacheln und Seiteneinstellungen verwenden möchtest.
+Auch [Bild anzeigen / Slideshow](Bild-anzeigen-und-Slideshow) nutzt diesen
+gemeinsamen Dialog. Die Mehrfachauswahl zeigt Thumbnails, Wiedergabenummern,
+Dateinamen und Ordnerpfade; Sortieren ändert nur die Auswahlreihenfolge.
+
+Dateitypen und Größenlimits werden nicht hier geändert, sondern je aktivem
+CMS unter **globale CMS-Administration → Assetmanager verwalten**.
 
 ![Assetmanager](images/handbuch/assetmanager.png)
 
