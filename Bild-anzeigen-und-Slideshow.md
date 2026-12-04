@@ -4,8 +4,8 @@ Ein Lieblingsbild dauerhaft anzeigen oder mehrere Bilder automatisch wechseln
 lassen: Beides übernimmt dasselbe Widget unter
 **Einfügen → Widget hinzufügen → Bild anzeigen / Slideshow**.
 
-Diese Anleitung beschreibt Version **1.18.0**. Die Aufnahmen zeigen echte
-CMS-Komponenten mit selbst erstellten, neutralen Beispielbildern.
+Die Aufnahmen zeigen echte CMS-Komponenten mit selbst erstellten, neutralen
+Beispielbildern.
 
 ## Kurzer Rundgang
 
@@ -44,13 +44,14 @@ keinen Wechseltimer.
 
 ## Hintergrundfarbe und Transparenz
 
-Öffne das Farbfeld. Das durchgestrichene Feld innerhalb der Farbauswahl
-steht für **Transparent**. Daneben öffnet **Farbe wählen** den nativen
-Farbwähler. Eine zusätzliche Transparenz-Checkbox gibt es nicht.
+Das Feld **Hintergrundfarbe** öffnet direkt den nativen Farbwähler.
+Mit **Transparent** lässt sich der Hintergrund durchsichtig schalten.
+Eine gewählte Farbe schaltet Transparenz aus; beim erneuten Aktivieren bleibt
+die zuletzt ausgewählte Farbe erhalten.
 Ein transparenter Hintergrund ist besonders bei **Vollständig** sichtbar,
 wenn Bild und Kachel unterschiedliche Seitenverhältnisse haben.
 
-![Integrierte transparente Farbauswahl](images/slideshow/04-farbauswahl.png)
+![Hintergrundfarbe und Transparenz im Slideshow-Dialog](images/slideshow/04-farbauswahl.png)
 
 ## Bildauswahl verstehen und sortieren
 

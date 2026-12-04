@@ -13,7 +13,7 @@ CMS unter **globale CMS-Administration → Assetmanager verwalten**.
 
 ## Dateien und Ordner verwalten
 
-Öffne **Datei → Assetmanager**. Lege Ordner an, öffne den gewünschten
+Öffne **Bearbeiten → Assetmanager**. Lege Ordner an, öffne den gewünschten
 Zielordner und lade Dateien per Dateiauswahl oder Drag-and-drop hoch. Du
 kannst mehrere Dateien gemeinsam hinzufügen.
 

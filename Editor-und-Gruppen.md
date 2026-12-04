@@ -35,6 +35,29 @@ einen vorhandenen Aufbau als Ausgangspunkt verwenden möchtest.
 Die Layoutwahl erfolgt in den Seiteneinstellungen. Prüfe die Vorschau nach
 einem Layoutwechsel und ordne bei Bedarf die Widgets neu.
 
+## Widgets in Containern
+
+![Ausgewähltes Widget in einer Container-Testanordnung](images/container/direkt-bearbeiten.png)
+
+Mit **Einfügen → Container hinzufügen** legst du einen Container an. Der
+Eckstift markiert ihn und zeigt seine Aktionsleiste; deren Stift öffnet die
+Einstellungen. Ist ein Container ausgewählt, beziehen sich die Aktionen im
+Menü **Einfügen** auf seinen Inhalt, andernfalls auf die Seite.
+
+Ein ausgewähltes Widget lässt sich direkt in einen Container, innerhalb
+desselben, in einen anderen Container oder zurück auf die Seite ziehen.
+Bestehende Kinder weichen aus; beim Herausziehen rücken betroffene Kinder
+nach oben. An sichtbaren Bildschirm- und Containerrändern scrollt der Inhalt
+beim Ziehen. Die Ziehpunkte ändern die Größe eines ausgewählten Kindes.
+Für tastaturbedienbare Positionierung steht zusätzlich der Strukturgriff
+**↕** mit einem Dialog zur Verfügung.
+
+Kinder derselben Inhaltsfläche lassen sich gemeinsam auswählen und
+verschieben. Über Containergrenzen müssen sie einzeln bewegt werden.
+Auf Grundrissseiten ist das Verschieben zwischen Container und Seitenfläche
+derzeit nicht verfügbar. Im Smartphone-Hochformat erscheinen die Kinder
+untereinander.
+
 ## Mehrere Widgets gruppieren
 
 Auf Freiformseiten kannst du mehrere Widgets auswählen und gemeinsam bewegen.

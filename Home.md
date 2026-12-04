@@ -6,9 +6,18 @@ fhem-cms macht aus deinen FHEM-Geräten und ihren Live-Readings ein persönliche
 Dashboard. Ordne Anzeigen und Bedienelemente per Maus oder Touch an, ergänze
 Texte, Bilder und Links und prüfe jede Änderung, bevor du sie veröffentlichst.
 
-Dieses Handbuch beschreibt den stabilen Funktionsstand **1.18.0**.
+Dieses Handbuch beschreibt den stabilen Funktionsstand **1.19.0**.
 
-## Neu: Einrichtung und Bildgalerie
+## Neu: Container und Anzeigeinstrument
+
+- [Container](Editor-und-Gruppen#widgets-in-containern) ordnen verschachtelte
+  Widgets an und unterstützen direktes Ziehen zwischen Container und Seite.
+- Das [Anzeigeinstrument](Wert-Uhr-und-Status#anzeigeinstrument) zeigt
+  numerische Readings als Balken oder Halbkreis, ohne Geräte zu schalten.
+- Device- und Readingfelder öffnen die Suche direkt; Widgets und Texteditor
+  verwenden den nativen Farbwähler.
+
+## Einrichtung und Bildgalerie
 
 - [Einrichtungsassistent](Einrichtungsassistent): Magic oder geführte Auswahl
   mit echten Widgetvorschauen, Zielgerät, Theme und Layoutdichte.

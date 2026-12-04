@@ -1,4 +1,4 @@
-# Wert, Uhr und Symbol
+# Wert, Anzeigeinstrument, Uhr und Symbol
 
 Diese Widgets liefern kompakte Anzeigen für aktuelle Werte und Zustände.
 Füge sie über **Einfügen → Widget hinzufügen** hinzu und wähle im Dialog
@@ -16,6 +16,21 @@ Gerät und Reading aus deiner FHEM-Installation.
 
 Die Einheit ist eine Beschriftung und rechnet den Wert nicht um. Fehlt der
 Wert, zeigt das Widget einen Hinweis statt einer erfundenen Zahl.
+
+## Anzeigeinstrument
+
+![Anzeigeinstrument als Balken und Halbkreis mit neutralen Beispielwerten](images/anzeigeinstrument/darstellung.png)
+
+Wähle **Anzeigeinstrument** und ein Device mit einem numerischen Reading.
+Im Dialog bestimmst du Balken oder Halbkreis, Minimum und Maximum, eine
+optionale Einheit sowie die Farben des Verlaufs. Liegt der Messwert außerhalb
+des eingestellten Bereichs, bleibt sein tatsächlicher Wert sichtbar; nur die
+grafische Füllung endet am Rand. Fehlende oder ungültige Werte und bekannte
+Offline- oder veraltete Zustände werden angezeigt.
+
+Der Farbverlauf hat keine automatische Sicherheits- oder Warnbedeutung.
+Das Anzeigeinstrument ist rein lesend und sendet keine Gerätebefehle; ein
+schreibender Rundregler ist noch nicht enthalten.
 
 ## Uhr
 

@@ -35,7 +35,7 @@ Querformat.
 
 ## Assetmanager: Bilder und Dokumente
 
-Öffne den Assetmanager über **Datei → Assetmanager**. Lege Ordner für deine
+Öffne den Assetmanager über **Bearbeiten → Assetmanager**. Lege Ordner für deine
 Medien an, lade Dateien in den gewünschten Zielordner und wähle sie dann im
 Text- oder LinkWidget aus. Mehrere Dateien lassen sich gemeinsam hochladen.
 

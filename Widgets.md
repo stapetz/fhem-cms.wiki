@@ -7,11 +7,21 @@ passende Widgets vorschlagen lassen.
 
 ![Widgetauswahl im Editor](images/handbuch/widget-auswahl.png)
 
+## Device und Reading auswählen
+
+Ein Klick auf ein Device- oder Readingfeld öffnet die zugehörige Auswahl
+direkt. Die Reading-Suche erscheint unter dem Feld und findet auch Teile
+eines Namens; mehrere Suchwörter müssen alle vorkommen. Abbrechen behält die
+bisherige Auswahl. Bei geeigneten Widgets lassen sich Device, Reading und
+Einheit gemeinsam wählen; fachliche Einschränkungen bleiben erhalten.
+Einheiten können aus Vorschlägen gewählt oder frei eingegeben werden.
+
 ## Anzeigen und Zeit
 
 | Widget | Aufgabe | Einrichtung und Anleitung |
 |---|---|---|
 | **Wert** (`fhem-value`) | Zeigt ein Reading mit Titel und optionaler Einheit. | Reading und Einheit wählen: [Wert, Uhr und Symbol](Wert-Uhr-und-Status#wert). |
+| **Anzeigeinstrument** (`fhem-gauge`) | Zeigt ein numerisches Reading als Balken oder Halbkreis. | Bereich, Einheit und Verlauf: [Anzeigeinstrument](Wert-Uhr-und-Status#anzeigeinstrument). |
 | **Uhr** (`fhem-clock`) | Zeigt Uhrzeit und wahlweise Datum und Wochentag. | Darstellungsoptionen: [Uhr](Wert-Uhr-und-Status#uhr). |
 | **Symbol** (`fhem-icon`) | Wählt ein Symbol passend zum Readingzustand. | Zustände und Symbole festlegen: [Symbol](Wert-Uhr-und-Status#symbol). |
 | **Tabelle** (`fhem-table`) | Stellt Readingwerte in beschrifteten Zeilen zusammen. | Geräte, Readings und Einheiten: [Tabelle und Solar](Tabelle-Diagramm-und-SolarFlow#tabelle). |
@@ -41,6 +51,7 @@ und prüfe die Anzeige in der Widgetvorschau.
 | Widget | Aufgabe | Einrichtung und Anleitung |
 |---|---|---|
 | **Textbaustein** (`text`) | Zeigt formatierten Text, Bilder und Tabellen. | Inhalte erstellen: [Text, Bilder und Links](Text-und-Bilder). |
+| **Container** (`fhem-container`) | Ordnet Widgets in Kopf-, Inhalts- und Fußbereich an. | Platzierung und Verschieben: [Container](Editor-und-Gruppen#widgets-in-containern). |
 | **Bild anzeigen / Slideshow** (`fhem-slideshow`) | Einzelbild oder Bildfolge aus lokalen Assets und Ordnern. | [Bildgalerie mit Screenshots und GIF](Bild-anzeigen-und-Slideshow). |
 | **Freies HTML** (`fhem-html`) | Gestaltet eigene Inhalte und bindet Live-Readings ein. | Editorhilfe, Bedingungen und sichere Einbettung: [Freies HTML](Bedingungen-und-Freies-HTML). |
 | **LinkWidget** (`fhem-link`) | Öffnet CMS-Seiten, Webseiten oder Dateien über Kacheln. | Ziele und Darstellung: [LinkWidget](LinkWidget). |

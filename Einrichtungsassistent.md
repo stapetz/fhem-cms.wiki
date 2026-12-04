@@ -6,7 +6,7 @@ lässt Räume, Geräte und Darstellungen einzeln auswählen.
 
 Die Screenshots zeigen echte CMS-Komponenten mit neutralen Beispieldaten.
 Es wurden weder Geräte geschaltet noch eine produktive Konfiguration verändert.
-Die Anleitung gehört zum Funktionsumfang von Version **1.18.0**.
+Der beschriebene Assistent ist seit Version **1.18.0** verfügbar.
 
 ## Ablauf als Animation
 
