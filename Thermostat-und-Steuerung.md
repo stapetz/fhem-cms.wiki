@@ -18,6 +18,33 @@ Die Zuordnung hängt vom jeweiligen FHEM-Gerät ab. Fehlende Betriebsarten oder
 Readings erscheinen nicht automatisch; verwende die passenden Einträge aus
 deinem Gerät.
 
+### Entwicklungsstand (`dev`)
+
+Der folgende Thermostatdialog ist im Entwicklungszweig `dev` verfügbar und
+noch nicht Teil einer stabilen Veröffentlichung:
+
+- **Standard** verwendet erkannte Quellen. Unter **Erweitert** lassen sich
+   Ist- und Solltemperatur, Luftfeuchtigkeit, Betriebsart, Batterie und bis zu
+   20 Ventile getrennten Devices und Readings zuordnen. Dummys sind auswählbar;
+   ein noch fehlendes Reading kann mit Warnung eingetragen werden und bleibt
+   bis zum Eintreffen unbekannt.
+- Sollwert und Betriebsart können über getrennte Set-Devices und angebotene
+   Befehle gesteuert werden. Für freie Sollwertbefehle ohne Zahlenbereich
+   lassen sich Minimum, Maximum und Schrittweite ausdrücklich eintragen.
+   Bekannte Wertebereiche des Geräts haben Vorrang. Unpassende oder fehlende
+   Befehle sperren die entsprechende Steuerung.
+- Über **Ventil hinzufügen** lassen sich weitere Ventile ergänzen. Optional
+   erhält jedes eine eigene Beschriftung; sonst erscheint der Alias des
+   Quell-Devices oder dessen Name. Das X entfernt die Ventilzeile beziehungsweise
+   eine optionale Anzeige aus dem Widget, nicht das Device oder Reading in FHEM.
+- Die größere Vorschau ist inaktiv und sendet keine Gerätebefehle. Hilfe und
+   Dokumentationslink stehen darunter. Über die Griffe im Dialogkopf lässt sich
+   der Dialog mit Maus, Touch oder Pfeiltasten verschieben und vergrößern oder
+   verkleinern; die Widgetposition bleibt unverändert.
+
+Prüfe die Zuordnungen zunächst im Entwurf. Geräteaktionen außerhalb der
+inaktiven Konfigurationsvorschau können reale Geräte steuern.
+
 ## Schalter
 
 ![Schalter-Widget](images/handbuch/widget-fhem-switch.png)
