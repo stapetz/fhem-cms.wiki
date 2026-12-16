@@ -87,6 +87,8 @@ werden nur für bestätigte Gerätebeziehungen gezeichnet.
 Taster, Schieberegler und diskrete Wertauswahl bieten im Entwicklungszweig
 `dev` einen gemeinsamen Dialog für Device und erlaubten Set-Befehl. Beim
 Schieberegler bleibt das Reading separat. Die Auswahl ändert nur den Entwurf
-und sendet keine Gerätebefehle.
+und sendet keine Gerätebefehle. Diagramme wählen Device und geloggtes Reading
+gemeinsam aus der gewählten Logquelle; fehlende Logdaten oder Ladefehler
+verhindern die Übernahme.
 
 [Erste Schritte](Erste-Schritte) · [Editor und Gruppen](Editor-und-Gruppen)
