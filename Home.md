@@ -9,7 +9,7 @@ Node-/Backend-Server sind erforderlich. Ordne Anzeigen und Bedienelemente per
 Maus oder Touch an, ergänze Texte, Bilder und Links und prüfe jede Änderung,
 bevor du sie veröffentlichst.
 
-Dieses Handbuch beschreibt den stabilen Funktionsstand **1.19.0**.
+Dieses Handbuch beschreibt den stabilen Funktionsstand **1.57.4**.
 
 ## Neu: Container und Anzeigeinstrument
 

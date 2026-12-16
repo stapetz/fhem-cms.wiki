@@ -1,8 +1,8 @@
 # Updates einspielen
 
-Aktueller dokumentierter Stand: **1.19.0** mit
-[Containern](Editor-und-Gruppen#widgets-in-containern) und
-[Anzeigeinstrument](Wert-Uhr-und-Status#anzeigeinstrument).
+Aktueller dokumentierter Stand: **1.57.4** mit Netzwerkkarte,
+Systemstatus, neuen Widgetdialogen mit Vorschau, [Containern](Editor-und-Gruppen#widgets-in-containern)
+und [Anzeigeinstrument](Wert-Uhr-und-Status#anzeigeinstrument).
 
 Aktualisiere fhem-cms über die Controls-Datei. Sie enthält das FHEM-Modul
 und die dazugehörigen Frontenddateien.
