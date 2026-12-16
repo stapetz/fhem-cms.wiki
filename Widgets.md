@@ -79,6 +79,14 @@ Inventar normal. Wird ein FritzSmart-Device gefunden, öffnet das Infosymbol
 die FRITZ!Box-Informationen. Im Bearbeitungsmodus führt die Bestätigung zu
 den Widgeteinstellungen; die Verknüpfung wird erst beim Speichern des
 Widgetdialogs in den Entwurf übernommen. Im Lesemodus bleibt der Hinweis
-informativ.
+informativ. Bestätigte Dienste erscheinen in den Gerätekacheln mit lokalem
+Logo oder einem Kürzel aus dem bestätigten App-Typ. Die Legende zeigt sichtbare
+Linienmuster für LAN, WLAN, Powerline und unbekannte Verbindungstypen. Kanten
+werden nur für bestätigte Gerätebeziehungen gezeichnet.
+
+Taster, Schieberegler und diskrete Wertauswahl bieten im Entwicklungszweig
+`dev` einen gemeinsamen Dialog für Device und erlaubten Set-Befehl. Beim
+Schieberegler bleibt das Reading separat. Die Auswahl ändert nur den Entwurf
+und sendet keine Gerätebefehle.
 
 [Erste Schritte](Erste-Schritte) · [Editor und Gruppen](Editor-und-Gruppen)
