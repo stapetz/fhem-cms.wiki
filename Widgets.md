@@ -82,7 +82,12 @@ Widgetdialogs in den Entwurf übernommen. Im Lesemodus bleibt der Hinweis
 informativ. Bestätigte Dienste erscheinen in den Gerätekacheln mit lokalem
 Logo oder einem Kürzel aus dem bestätigten App-Typ. Die Legende zeigt sichtbare
 Linienmuster für LAN, WLAN, Powerline und unbekannte Verbindungstypen. Kanten
-werden nur für bestätigte Gerätebeziehungen gezeichnet.
+werden nur für bestätigte Gerätebeziehungen gezeichnet. Statuswort und Punkt
+stehen oben rechts; lange Namen bleiben innerhalb der Gerätekachel. Ein Klick
+auf ein Dienstsymbol öffnet die bestätigte URL im konfigurierten Startmodus.
+Routerdetails zu einer bekannten Mesh-UID werden erst beim Öffnen der
+Gerätedetails gezielt nachgeladen. Bei der nutzerinitiierten Diensterkennung
+zeigt der Dialog einen zentrierten Spinner.
 
 Taster, Schieberegler und diskrete Wertauswahl bieten im Entwicklungszweig
 `dev` einen gemeinsamen Dialog für Device und erlaubten Set-Befehl. Beim
@@ -90,5 +95,9 @@ Schieberegler bleibt das Reading separat. Die Auswahl ändert nur den Entwurf
 und sendet keine Gerätebefehle. Diagramme wählen Device und geloggtes Reading
 gemeinsam aus der gewählten Logquelle; Graph-Datenreihen verwenden dasselbe
 Muster. Fehlende Logdaten oder Ladefehler verhindern die Übernahme.
+SolarFlow verwendet den gemeinsamen Device-/Reading-Dialog im Mehrgeräte-Modus
+für jedes Feld. Im Ein-Device-Modus wird die gemeinsame Quelle separat gewählt.
+Alle Widgetdialoge zeigen außerdem ihre inaktive Vorschau mit der registrierten
+Beschreibung; beim LinkWidget liegen Titel und Titeloption in „Allgemein“.
 
 [Erste Schritte](Erste-Schritte) · [Editor und Gruppen](Editor-und-Gruppen)
