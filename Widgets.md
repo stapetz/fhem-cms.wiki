@@ -87,7 +87,8 @@ stehen oben rechts; lange Namen bleiben innerhalb der Gerätekachel. Ein Klick
 auf ein Dienstsymbol öffnet die bestätigte URL im konfigurierten Startmodus.
 Routerdetails zu einer bekannten Mesh-UID werden erst beim Öffnen der
 Gerätedetails gezielt nachgeladen. Bei der nutzerinitiierten Diensterkennung
-zeigt der Dialog einen zentrierten Spinner.
+zeigt der Dialog einen zentrierten Spinner. Nach einem vorübergehenden Fehler
+beim FHEM-Neustart versucht die Karte begrenzt erneut, die Meshdaten zu laden.
 
 Taster, Schieberegler und diskrete Wertauswahl bieten im Entwicklungszweig
 `dev` einen gemeinsamen Dialog für Device und erlaubten Set-Befehl. Beim
