@@ -72,4 +72,13 @@ Geräte oder Readings an und ergänzt keine fehlenden Logdaten.
 Widgetdialoge bieten eine Vorschau; optional lassen sich Titel und Untertitel
 anzeigen. Die Konfigurationsvorschau sendet keine Gerätebefehle.
 
+## Entwicklungsstand (`dev`)
+
+Die Netzwerkkarte zeigt erfasste Geräte; vor dem ersten Scan ist ein leeres
+Inventar normal. Wird ein FritzSmart-Device gefunden, öffnet das Infosymbol
+die FRITZ!Box-Informationen. Im Bearbeitungsmodus führt die Bestätigung zu
+den Widgeteinstellungen; die Verknüpfung wird erst beim Speichern des
+Widgetdialogs in den Entwurf übernommen. Im Lesemodus bleibt der Hinweis
+informativ.
+
 [Erste Schritte](Erste-Schritte) · [Editor und Gruppen](Editor-und-Gruppen)
