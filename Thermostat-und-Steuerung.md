@@ -27,20 +27,23 @@ noch nicht Teil einer stabilen Veröffentlichung:
    Ist- und Solltemperatur, Luftfeuchtigkeit, Betriebsart, Batterie und bis zu
    20 Ventile getrennten Devices und Readings zuordnen. Dummys sind auswählbar;
    ein noch fehlendes Reading kann mit Warnung eingetragen werden und bleibt
-   bis zum Eintreffen unbekannt.
+   bis zum Eintreffen unbekannt. Die gemeinsame Suche bietet Gerätefilter und
+   nennt das Feld, für das Device und Reading ausgewählt werden.
 - Sollwert und Betriebsart können über getrennte Set-Devices und angebotene
-   Befehle gesteuert werden. Für freie Sollwertbefehle ohne Zahlenbereich
+   Befehle gesteuert werden. Device und Set-Befehl werden gemeinsam gewählt.
+   Für freie Sollwertbefehle ohne Zahlenbereich
    lassen sich Minimum, Maximum und Schrittweite ausdrücklich eintragen.
    Bekannte Wertebereiche des Geräts haben Vorrang. Unpassende oder fehlende
    Befehle sperren die entsprechende Steuerung.
-- Über **Ventil hinzufügen** lassen sich weitere Ventile ergänzen. Optional
+- Über **Ventil hinzufügen** lassen sich weitere Ventile ergänzen und mit den
+   Pfeilen sortieren. Optional
    erhält jedes eine eigene Beschriftung; sonst erscheint der Alias des
    Quell-Devices oder dessen Name. Das X entfernt die Ventilzeile beziehungsweise
    eine optionale Anzeige aus dem Widget, nicht das Device oder Reading in FHEM.
-- Die größere Vorschau ist inaktiv und sendet keine Gerätebefehle. Hilfe und
-   Dokumentationslink stehen darunter. Über die Griffe im Dialogkopf lässt sich
-   der Dialog mit Maus, Touch oder Pfeiltasten verschieben und vergrößern oder
-   verkleinern; die Widgetposition bleibt unverändert.
+- Die größere Vorschau ist inaktiv, wächst bei zusätzlichen Inhalten mit und
+   sendet keine Gerätebefehle. Hilfe und Dokumentationslink stehen darunter.
+   Luftfeuchtigkeit erscheint unter der Isttemperatur; interne Scrollleisten
+   und die bisherigen Dialoggriffe zum Verschieben und Skalieren entfallen.
 
 Prüfe die Zuordnungen zunächst im Entwurf. Geräteaktionen außerhalb der
 inaktiven Konfigurationsvorschau können reale Geräte steuern.
