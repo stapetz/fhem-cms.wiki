@@ -2,14 +2,16 @@
 
 ## Voraussetzungen
 
-- Ein laufendes FHEM mit erreichbar konfiguriertem FHEMWEB.
+- Eine laufende FHEM-Installation mit erreichbar konfiguriertem FHEMWEB.
 - Ein aktueller Browser mit Unterstützung für moderne Weboberflächen.
 - Schreibrechte für das FHEM-Betriebssystemkonto auf die CMS-Datenverzeichnisse.
 - Für historische Graphen passende Aufzeichnungen in DbLog oder FileLog.
 
-Für den normalen FHEM-Betrieb musst du weder Node.js installieren noch das
-Frontend selbst bauen. Die Updatequelle stellt Modul und Browserdateien
-gemeinsam bereit.
+fhem-cms integriert sich direkt in die vorhandene FHEM-/FHEMWEB-Umgebung.
+Du brauchst keine zusätzliche Datenbank, keinen eigenen Webserver und keinen
+weiteren Node-/Backend-Server. Für den normalen FHEM-Betrieb musst du weder
+Node.js installieren noch das Frontend selbst bauen. Die Updatequelle stellt
+Modul und Browserdateien gemeinsam bereit.
 
 ## FHEMWEB schützt den Zugriff
 

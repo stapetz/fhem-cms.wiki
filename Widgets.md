@@ -28,6 +28,7 @@ Einheiten können aus Vorschlägen gewählt oder frei eingegeben werden.
 | **Diagramm** (`fhem-chart`) | Zeigt den Verlauf eines einzelnen Readings. | Quelle und Zeitraum: [Graphen](Graphen#diagramm-ein-reading). |
 | **Graph** (`fhem-graph`) | Vergleicht mehrere historische Datenreihen. | Reihe, Diagrammart und Anzeige: [Graphen](Graphen#graph-mehrere-datenreihen). |
 | **Wetter** (`weather`) | Zeigt aktuelles Wetter, Vorhersage und verfügbare Warnungen. | Datenquelle wählen: [Wetter](DWD-Wetter). |
+| **Netzwerkkarte** (`network-map`) | Zeigt Geräte, bestätigte Verbindungen und Dienstlinks. | Netzwerk, Hierarchie und Dienste: [Netzwerkkarte](Netzwerkkarte). |
 | **FHEM- und Systemstatus** (`system-monitor`) | Zeigt FHEM-Erreichbarkeit, Systemwerte und Logstatus. | Quelle und Detailansicht: [Systemstatus](Systemstatus-und-Eventmonitor). |
 | **Anrufliste** (`fhem-calllist`) | Listet Anrufe mit ausgewählten Informationen. | FB_CALLLIST konfigurieren: [Anrufliste](Anrufliste). |
 
@@ -72,7 +73,9 @@ Geräte oder Readings an und ergänzt keine fehlenden Logdaten.
 Widgetdialoge bieten eine Vorschau; optional lassen sich Titel und Untertitel
 anzeigen. Die Konfigurationsvorschau sendet keine Gerätebefehle.
 
-## Entwicklungsstand (`dev`)
+## Netzwerkkarte und Systemstatus
+
+![Netzwerkkarte und Systemstatus](images/handbuch/netzwerk-system.png)
 
 Die Netzwerkkarte zeigt erfasste Geräte; vor dem ersten Scan ist ein leeres
 Inventar normal. Wird ein FritzSmart-Device gefunden, öffnet das Infosymbol
@@ -90,8 +93,8 @@ Gerätedetails gezielt nachgeladen. Bei der nutzerinitiierten Diensterkennung
 zeigt der Dialog einen zentrierten Spinner. Nach einem vorübergehenden Fehler
 beim FHEM-Neustart versucht die Karte begrenzt erneut, die Meshdaten zu laden.
 
-Taster, Schieberegler und diskrete Wertauswahl bieten im Entwicklungszweig
-`dev` einen gemeinsamen Dialog für Device und erlaubten Set-Befehl. Beim
+Taster, Schieberegler und diskrete Wertauswahl bieten einen gemeinsamen Dialog
+für Device und erlaubten Set-Befehl. Beim
 Schieberegler bleibt das Reading separat. Die Auswahl ändert nur den Entwurf
 und sendet keine Gerätebefehle. Diagramme wählen Device und geloggtes Reading
 gemeinsam aus der gewählten Logquelle; Graph-Datenreihen verwenden dasselbe
@@ -99,6 +102,11 @@ Muster. Fehlende Logdaten oder Ladefehler verhindern die Übernahme.
 SolarFlow verwendet den gemeinsamen Device-/Reading-Dialog im Mehrgeräte-Modus
 für jedes Feld. Im Ein-Device-Modus wird die gemeinsame Quelle separat gewählt.
 Alle Widgetdialoge zeigen außerdem ihre inaktive Vorschau mit der registrierten
-Beschreibung; beim LinkWidget liegen Titel und Titeloption in „Allgemein“.
+Beschreibung. Die Vorschau steht rechts neben dem Formular, die Hilfe folgt direkt
+ darunter und das Close-X bleibt getrennt davon. Auf Smartphones folgt die Vorschau
+unter dem Formular.
+
+![Widgetdialog mit Vorschau](images/handbuch/widgetdialog-thermostat.png)
+Beim LinkWidget liegen Titel und Titeloption in „Allgemein“.
 
 [Erste Schritte](Erste-Schritte) · [Editor und Gruppen](Editor-und-Gruppen)

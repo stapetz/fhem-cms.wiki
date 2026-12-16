@@ -2,9 +2,12 @@
 
 **Gestalte eine klare Smart-Home-Oberfläche, ohne HTML-Kenntnisse zu brauchen.**
 
-fhem-cms macht aus deinen FHEM-Geräten und ihren Live-Readings ein persönliches
-Dashboard. Ordne Anzeigen und Bedienelemente per Maus oder Touch an, ergänze
-Texte, Bilder und Links und prüfe jede Änderung, bevor du sie veröffentlichst.
+fhem-cms integriert sich direkt in eine bestehende FHEM-/FHEMWEB-Umgebung und
+macht aus deinen FHEM-Geräten und ihren Live-Readings ein persönliches
+Dashboard. Keine zusätzliche Datenbank, kein eigener Webserver und kein weiterer
+Node-/Backend-Server sind erforderlich. Ordne Anzeigen und Bedienelemente per
+Maus oder Touch an, ergänze Texte, Bilder und Links und prüfe jede Änderung,
+bevor du sie veröffentlichst.
 
 Dieses Handbuch beschreibt den stabilen Funktionsstand **1.19.0**.
 

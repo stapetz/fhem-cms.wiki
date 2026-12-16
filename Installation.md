@@ -17,8 +17,10 @@ shutdown restart
 ```
 
 Die Controls-Datei lädt FHEM-Modul und zusammengehörige Frontenddateien.
-Direktes Aktualisieren einer einzelnen `.pm`-Datei lässt die benötigten
-Browserdateien außen vor.
+fhem-cms läuft direkt in der bestehenden FHEM-/FHEMWEB-Installation; es werden
+keine zusätzliche Datenbank, kein eigener Webserver und kein weiterer
+Node-/Backend-Server eingerichtet. Direktes Aktualisieren einer einzelnen
+`.pm`-Datei lässt die benötigten Browserdateien außen vor.
 
 ## 3. CMS-Device anlegen
 

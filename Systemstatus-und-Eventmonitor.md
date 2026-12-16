@@ -5,6 +5,8 @@
 ![Systemstatus-Widget](images/handbuch/widget-system-monitor.png)
 ![Systemstatus-Widget konfigurieren](images/handbuch/config-system-monitor.png)
 
+![Netzwerkkarte und Systemstatus in der Demo](images/handbuch/netzwerk-system.png)
+
 Das Widget zeigt den Status einer FHEM-Abfrage, ausgewählte Systemwerte und
 Informationen zu vorhandenen Log-Devices. Systemkennzahlen kommen aus einem
 zugänglichen SYSMON-Device; wähle es in der Widgetkonfiguration bewusst als

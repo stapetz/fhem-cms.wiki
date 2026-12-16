@@ -26,6 +26,7 @@
 - [Thermostat und Steuerung](Thermostat-und-Steuerung)
 - [Tabelle und Solar](Tabelle-Diagramm-und-SolarFlow)
 - [Graphen und historische Daten](Graphen)
+- [Netzwerkkarte](Netzwerkkarte)
 - [Systemstatus und Eventmonitor](Systemstatus-und-Eventmonitor)
 - [Wetter](DWD-Wetter)
 - [Anrufliste](Anrufliste)
